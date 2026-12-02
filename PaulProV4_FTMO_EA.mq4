@@ -32,6 +32,7 @@ input double         RiskPercentPerTrade     = 0.75;                    // Risk 
 input double         FixedRiskUSD            = 750.0;                   // Fixed Risk USD (if UsePercentageRisk = false)
 input double         MaxDailyLossPct         = 4.50;                    // FTMO Guardian Daily Loss Circuit Breaker (%)
 input double         MaxTotalLossPct         = 9.00;                    // FTMO Guardian Max Total Drawdown Breaker (%)
+input int            MaxAtRiskTrades         = 4;                       // Max Simultaneous At-Risk Trades (Stage 0; 4x0.75% = 3.0% Cap)
 input double         InitialAccountBaseline  = 0.0;                     // Initial Prop Account Size (0 = Auto AccountBalance)
 
 input string         Sep2                    = "=== [2] 4-GATE ENGINE PARAMETERS (H4) ===";
@@ -710,6 +711,36 @@ int FindOpenTradeTicket()
   }
 
 //+------------------------------------------------------------------+
+//| Count Active Portfolio Trades Still Carrying Downside Risk       |
+//| (Stage 0 only: trades with SL already locked >= BE are free)     |
+//+------------------------------------------------------------------+
+int CountAtRiskPortfolioTrades()
+  {
+   int riskCount = 0;
+   for(int i = OrdersTotal() - 1; i >= 0; i--)
+     {
+      if(OrderSelect(i, SELECT_BY_POS, MODE_TRADES))
+        {
+         if(OrderMagicNumber() == MagicNumber)
+           {
+            int oType = OrderType();
+            if(oType == OP_BUY)
+              {
+               if(OrderStopLoss() == 0.0 || OrderStopLoss() < OrderOpenPrice())
+                  riskCount++;
+              }
+            else if(oType == OP_SELL)
+              {
+               if(OrderStopLoss() == 0.0 || OrderStopLoss() > OrderOpenPrice())
+                  riskCount++;
+              }
+           }
+        }
+     }
+   return riskCount;
+  }
+
+//+------------------------------------------------------------------+
 //| Calculate H4 Bars Elapsed Since Last Trade Closed on This Symbol |
 //+------------------------------------------------------------------+
 int GetH4BarsSinceLastExit()
@@ -1044,9 +1075,16 @@ void Evaluate4GatesAndExecute(bool allowExecution,
    lotOut   = CalculateExactLotSize(rDist);
    g4PassOut = (atr14 > 0.0 && rDist > 0.0 && lotOut >= MarketInfo(Symbol(), MODE_MINLOT));
 
-   // --- EXECUTE ORDER IF ALL 4 GATES PASS ---
+   // --- EXECUTE ORDER IF ALL 4 GATES PASS & PORTFOLIO RISK SLOTS AVAILABLE ---
    if(allowExecution && g1PassOut && g2PassOut && g3PassOut && g4PassOut)
      {
+      int currentRiskSlots = CountAtRiskPortfolioTrades();
+      if(MaxAtRiskTrades > 0 && currentRiskSlots >= MaxAtRiskTrades)
+        {
+         Print("[PORTFOLIO RISK CAP] Skipped ", Symbol(), " ", dirStrOut, " - At-Risk Trades (",
+               currentRiskSlots, "/", MaxAtRiskTrades, ") reached FTMO 3.0% simultaneous risk cap.");
+         return;
+        }
       int cmd = isBullRegime ? OP_BUY : OP_SELL;
       string cmt = "PaulV4|" + DoubleToString(rDist, Digits);
       color arrowClr = isBullRegime ? clrLime : clrRed;
@@ -1131,8 +1169,8 @@ void UpdateHUD()
    int curStage   = GlobalVariableCheck(GetGVKey("Stage")) ? (int)GlobalVariableGet(GetGVKey("Stage")) : 0;
 
    DrawHudLine(0, "=== PAUL FTMO PRO V4.1 : INSTITUTIONAL COMMAND HUD (" + Symbol() + " H4) ===", clrGold, 10);
-   DrawHudLine(1, StringFormat("Account Equity: $%.2f | Daily DD: %.2f%% (Max %.1f%%) | Guardian: %s",
-               AccountEquity(), dailyLossPct, MaxDailyLossPct, (guardianOk ? "ACTIVE [OK]" : "HALTED [!]")),
+   DrawHudLine(1, StringFormat("Account Equity: $%.2f | Daily DD: %.2f%% | Risk Slots: %d/%d | Guardian: %s",
+               AccountEquity(), dailyLossPct, CountAtRiskPortfolioTrades(), MaxAtRiskTrades, (guardianOk ? "ACTIVE [OK]" : "HALTED [!]")),
                (guardianOk ? clrAqua : clrRed));
    DrawHudLine(2, "----------------------------------------------------------------------", clrDimGray);
    DrawHudLine(3, StringFormat("[GATE 1] Macro + COT     : %s | Dir: %s | %s",

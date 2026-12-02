@@ -452,15 +452,17 @@ def update_forward_demo_ledger(live_states, execute_live_fix=False, dry_run=Fals
             remaining_open_trades.append(tr)
 
     # -------------------------------------------------------------
-    # 2. CHECK FOR NEW ENTRY_NOW SIGNALS & EXECUTE ON CTRADER ATOMICALLY
+    # 2. CHECK FOR NEW ENTRY_NOW SIGNALS (WITH MAX 4 AT-RISK SLOTS CAP)
     # -------------------------------------------------------------
+    MAX_AT_RISK_TRADES = 4
     existing_open_syms = {t['symbol'] for t in remaining_open_trades}
     for s in live_states:
         sym = s['symbol']
         sig = s['overall_signal']
         tk = s['planned_ticket']
 
-        if sym not in existing_open_syms and sig in ('ENTRY_NOW', 'EXECUTE_NOW'):
+        at_risk_count = sum(1 for t in remaining_open_trades if t.get('stage', 'OPEN') == 'OPEN')
+        if sym not in existing_open_syms and sig in ('ENTRY_NOW', 'EXECUTE_NOW') and at_risk_count < MAX_AT_RISK_TRADES:
             new_ticket_id = f"DEMO-{len(closed_trades) + len(remaining_open_trades) + 1001}"
             new_trade = {
                 'ticket_id': new_ticket_id,
