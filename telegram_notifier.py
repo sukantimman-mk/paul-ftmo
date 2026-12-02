@@ -280,10 +280,35 @@ def publish_cot_bridge_to_telegram(bot_token, live_states):
         rep_date = ""
         pub_date = ""
         next_pub_date = ""
+        def _build_desc(max_weeks=4, int_idx=False):
+            p_list = []
+            for s in live_states:
+                tag = sym_to_tag.get(s.get('symbol', ''))
+                cot = s.get('cot', {})
+                if tag and cot:
+                    hist = cot.get('history_52w', [])[:max_weeks]
+                    w_strs = []
+                    if hist:
+                        for w in hist:
+                            wn = int(w.get('noncomm_net', 0))
+                            wc = int(w.get('noncomm_chg', 0))
+                            wi = float(w.get('cot_idx', 50.0))
+                            idx_s = f"{int(round(wi))}" if int_idx else f"{wi:.1f}"
+                            w_strs.append(f"{wn},{wc},{idx_s}")
+                    else:
+                        r_net = int(cot.get('raw_net', 0))
+                        r_chg = int(cot.get('raw_chg_net', 0))
+                        r_idx = float(cot.get('raw_cot_idx', 50.0))
+                        idx_s = f"{int(round(r_idx))}" if int_idx else f"{r_idx:.1f}"
+                        w_strs.append(f"{r_net},{r_chg},{idx_s}")
+                    p_list.append(f"{tag}:" + ";".join(w_strs))
+            if not p_list:
+                return ""
+            return f"COT_SYNC|{rep_date},{pub_date},{next_pub_date}|" + "|".join(p_list) + "|"
+
         for s in live_states:
-            tag = sym_to_tag.get(s.get('symbol', ''))
             cot = s.get('cot', {})
-            if tag and cot:
+            if cot:
                 if not rep_date and cot.get('report_date'):
                     rep_date = str(cot['report_date'])
                 if not pub_date and cot.get('published_friday'):
@@ -293,23 +318,15 @@ def publish_cot_bridge_to_telegram(bot_token, live_states):
                         next_pub_date = (dt_pub + timedelta(days=7)).strftime('%Y-%m-%d')
                     except Exception:
                         next_pub_date = ""
-                hist = cot.get('history_52w', [])[:4]
-                w_strs = []
-                if hist:
-                    for w in hist:
-                        wn = int(w.get('noncomm_net', 0))
-                        wc = int(w.get('noncomm_chg', 0))
-                        wi = float(w.get('cot_idx', 50.0))
-                        w_strs.append(f"{wn},{wc},{wi:.1f}")
-                else:
-                    r_net = int(cot.get('raw_net', 0))
-                    r_chg = int(cot.get('raw_chg_net', 0))
-                    r_idx = float(cot.get('raw_cot_idx', 50.0))
-                    w_strs.append(f"{r_net},{r_chg},{r_idx:.1f}")
-                parts.append(f"{tag}:" + ";".join(w_strs))
-        if not parts:
+
+        # Enforce Telegram Bot API 512-character description limit permanently
+        desc = _build_desc(max_weeks=4, int_idx=False)
+        if len(desc) > 512:
+            desc = _build_desc(max_weeks=4, int_idx=True)
+        if len(desc) > 512:
+            desc = _build_desc(max_weeks=3, int_idx=False)
+        if not desc:
             return
-        desc = f"COT_SYNC|{rep_date},{pub_date},{next_pub_date}|" + "|".join(parts) + "|"
         url = f"https://api.telegram.org/bot{bot_token}/setMyDescription"
         encoded = urllib.parse.urlencode({'description': desc}).encode('utf-8')
         req = urllib.request.Request(url, data=encoded, headers={'User-Agent': 'PaulFTMOBot/4.1'})

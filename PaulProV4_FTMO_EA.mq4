@@ -64,6 +64,7 @@ input bool           SendH4SummaryFromMT4    = true;                    // Send 
 
 //--- Global State Variables
 datetime g_lastBarTimeH4       = 0;
+datetime g_lastHudUpdateLocal  = 0;
 double   g_dailyStartEquity    = 0.0;
 int      g_lastResetDayOfYear  = -1;
 bool     g_dailyHalted         = false;
@@ -227,12 +228,17 @@ int OnInit()
      }
    g_symbolBlocked = false;
 
-   // 2. Initialize or restore Daily Starting Equity at 00:00 UTC
+   // 2. Initialize or restore Daily Starting Equity at 00:00 UTC & Anchor Current H4 Bar (Prevent Mid-Bar Entry After VPS Reboot)
    SyncDailyEquityReset();
+   g_lastBarTimeH4 = iTime(Symbol(), PERIOD_H4, 0);
+   g_lastTrackedTicket = FindOpenTradeTicket();
 
    // 3. Render initial On-Chart HUD
    if(ShowOnChartHUD)
+     {
       UpdateHUD();
+      g_lastHudUpdateLocal = TimeLocal();
+     }
 
    // 4. Send 1-Time Live Connection Confirmation from MT4 VPS to Telegram (deduplicated across 6 charts)
    if(EnableTelegramAlerts)
@@ -842,10 +848,13 @@ void ManageOpenPosition(int ticket)
    double lock2Price = NormalizeDouble(isBuy ? (entryPrice + Stage2LockR * rDist) : (entryPrice - Stage2LockR * rDist), Digits);
    double tp2Price   = NormalizeDouble(isBuy ? (entryPrice + FullTargetR * rDist) : (entryPrice - FullTargetR * rDist), Digits);
 
-   // --- STAGE 1 TRIGGER (+1.5R): Move SL to +0.3R (and 50% Partial Close if Hybrid Mode) ---
+   double stopLevelDist = MarketInfo(Symbol(), MODE_STOPLEVEL) * Point;
+
+   // --- STAGE 1 TRIGGER (+1.5R): Move SL to +0.3R (and 50% Partial Close ONCE if Hybrid Mode) ---
    if(curStage == 0 && currentR >= Stage1TriggerR)
      {
-      if(ProfitLockMode == EXIT_HYBRID_50_50)
+      bool partialAlreadyDone = (GlobalVariableCheck(GetGVKey("PartialDone")) && GlobalVariableGet(GetGVKey("PartialDone")) > 0.5);
+      if(ProfitLockMode == EXIT_HYBRID_50_50 && !partialAlreadyDone)
         {
          double minLot  = MarketInfo(Symbol(), MODE_MINLOT);
          double lotStep = MarketInfo(Symbol(), MODE_LOTSTEP);
@@ -859,17 +868,30 @@ void ManageOpenPosition(int ticket)
             bool closedHalf = OrderClose(ticket, halfLots, closePrice, SlippagePoints, clrAqua);
             if(closedHalf)
               {
+               GlobalVariableSet(GetGVKey("PartialDone"), 1.0);
                Print("[STAGE 1 HYBRID 50% CLOSE] Closed ", DoubleToString(halfLots, 2),
                      " lots at +1.5R (", DoubleToString(closePrice, Digits), ") on ", Symbol());
                ticket = FindOpenTradeTicket();
+               if(ticket > 0)
+                  g_lastTrackedTicket = ticket;
                if(ticket < 0 || !OrderSelect(ticket, SELECT_BY_TICKET, MODE_TRADES))
                   return;
               }
+            else
+              {
+               Print("[STAGE 1 PARTIAL CLOSE RETRY] OrderClose error ", GetLastError(), " on ", Symbol());
+               return;
+              }
+           }
+         else
+           {
+            GlobalVariableSet(GetGVKey("PartialDone"), 1.0);
            }
         }
 
+      bool slValid1 = isBuy ? ((Bid - lock1Price) > stopLevelDist + Point) : ((lock1Price - Ask) > stopLevelDist + Point);
       bool slNeedsUpdate = isBuy ? (OrderStopLoss() < lock1Price - Point) : (OrderStopLoss() == 0 || OrderStopLoss() > lock1Price + Point);
-      if(slNeedsUpdate)
+      if(slNeedsUpdate && slValid1)
         {
          bool modOk = OrderModify(OrderTicket(), OrderOpenPrice(), lock1Price, tp2Price, 0, clrLime);
          if(modOk)
@@ -887,8 +909,12 @@ void ManageOpenPosition(int ticket)
                                              DoubleToString(tp2Price, Digits),
                                              AccountEquity(), AccountNumber()));
            }
+         else
+           {
+            Print("[STAGE 1 SL MODIFY RETRY] Error ", GetLastError(), " on ", Symbol());
+           }
         }
-      else
+      else if(!slNeedsUpdate)
         {
          GlobalVariableSet(GetGVKey("Stage"), 1.0);
         }
@@ -897,8 +923,9 @@ void ManageOpenPosition(int ticket)
    // --- STAGE 2 TRIGGER (+2.5R): Move SL to +1.5R (Big Profit Lock) ---
    if(curStage <= 1 && currentR >= Stage2TriggerR)
      {
+      bool slValid2 = isBuy ? ((Bid - lock2Price) > stopLevelDist + Point) : ((lock2Price - Ask) > stopLevelDist + Point);
       bool slNeedsUpdate2 = isBuy ? (OrderStopLoss() < lock2Price - Point) : (OrderStopLoss() == 0 || OrderStopLoss() > lock2Price + Point);
-      if(slNeedsUpdate2)
+      if(slNeedsUpdate2 && slValid2)
         {
          bool modOk2 = OrderModify(OrderTicket(), OrderOpenPrice(), lock2Price, tp2Price, 0, clrGold);
          if(modOk2)
@@ -916,8 +943,12 @@ void ManageOpenPosition(int ticket)
                                              DoubleToString(tp2Price, Digits),
                                              AccountEquity(), AccountNumber()));
            }
+         else
+           {
+            Print("[STAGE 2 SL MODIFY RETRY] Error ", GetLastError(), " on ", Symbol());
+           }
         }
-      else
+      else if(!slNeedsUpdate2)
         {
          GlobalVariableSet(GetGVKey("Stage"), 2.0);
         }
@@ -1026,6 +1057,7 @@ void Evaluate4GatesAndExecute(bool allowExecution,
          g_lastTrackedTicket = newTicket;
          GlobalVariableSet(GetGVKey("RDist"), rDist);
          GlobalVariableSet(GetGVKey("Stage"), 0.0);
+         GlobalVariableSet(GetGVKey("PartialDone"), 0.0);
          Print("[PAUL PRO V4 ORDER EXECUTED] #", newTicket, " ", dirStrOut, " ", DoubleToString(lotOut, 2),
                " Lots on ", Symbol(), " @ ", DoubleToString(entryOut, Digits),
                " | Initial SL: ", DoubleToString(slOut, Digits),
@@ -1178,20 +1210,21 @@ void OnTick()
    // 2. Manage Any Open Position on Every Tick (Immediate Stage 1 & Stage 2 SL Locking)
    int openTicket = FindOpenTradeTicket();
    CheckAndNotifyClosedTrade(openTicket);
+
+   datetime currentBarTimeH4 = iTime(Symbol(), PERIOD_H4, 0);
+   bool isNewBarH4 = (currentBarTimeH4 != g_lastBarTimeH4);
+   if(isNewBarH4)
+      g_lastBarTimeH4 = currentBarTimeH4;
+
    if(openTicket > 0)
      {
       ManageOpenPosition(openTicket);
-      if(ShowOnChartHUD)
-         UpdateHUD();
-      return;
+      if(isNewBarH4)
+         CheckAndSendMT4PortfolioSummary(currentBarTimeH4);
      }
-
-   // 3. Evaluate New Trade Entries Strictly Once Per H4 Bar Close
-   datetime currentBarTimeH4 = iTime(Symbol(), PERIOD_H4, 0);
-   if(currentBarTimeH4 != g_lastBarTimeH4)
+   else if(isNewBarH4)
      {
-      g_lastBarTimeH4 = currentBarTimeH4;
-
+      // 3. Evaluate New Trade Entries Strictly Once Per Completed H4 Bar
       if(guardianOk)
         {
          bool g1 = false, g2 = false, g3 = false, g4 = false;
@@ -1203,7 +1236,11 @@ void OnTick()
       CheckAndSendMT4PortfolioSummary(currentBarTimeH4);
      }
 
-   if(ShowOnChartHUD)
+   // 4. Throttled HUD Redraw (Max once every 5s or on new H4 bar -> saves 95% VPS CPU long-term)
+   if(ShowOnChartHUD && (isNewBarH4 || (TimeLocal() - g_lastHudUpdateLocal) >= 5))
+     {
       UpdateHUD();
+      g_lastHudUpdateLocal = TimeLocal();
+     }
   }
 //+------------------------------------------------------------------+
