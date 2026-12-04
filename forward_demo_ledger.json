@@ -7,7 +7,7 @@
   "initial_balance": 100000.0,
   "current_balance": 100000.0,
   "current_equity": 100000.0,
-  "floating_pnl_usd": 0,
+  "floating_pnl_usd": 0.0,
   "net_profit_usd": 0.0,
   "net_return_pct": 0.0,
   "high_water_mark": 100000.0,
@@ -16,7 +16,7 @@
   "risk_per_trade_usd": 750.0,
   "fee_per_trade_r": 0.04,
   "started_at_utc": "2026-11-27T01:56:11.542763+00:00",
-  "last_updated_utc": "2026-12-03T18:01:17.056103+00:00",
+  "last_updated_utc": "2026-12-04T10:13:00.760349+00:00",
   "ftmo_rules": {
     "max_daily_loss_pct": 5.0,
     "max_total_loss_pct": 10.0,
@@ -36,6 +36,31 @@
     "profit_factor": 0.0,
     "total_realized_r": 0
   },
-  "open_trades": [],
+  "open_trades": [
+    {
+      "ticket_id": "DEMO-1001",
+      "symbol": "GC=F",
+      "name": "Gold (XAU/USD)",
+      "dir": "SELL",
+      "entry_time": "2026-12-04T10:13:00.760230+00:00",
+      "entry": 3654.3,
+      "lots": 0.11,
+      "sl": 3722.34,
+      "current_sl": 3722.34,
+      "initial_sl": 3722.34,
+      "tp1": 3552.24,
+      "lock1": 3633.89,
+      "stage2": 3484.2,
+      "lock2": 3552.24,
+      "tp2": 3416.16,
+      "risk_dist": 68.03999999999996,
+      "atr_mult": 1.5,
+      "stage": "OPEN",
+      "units_remaining": 1.0,
+      "current_price": 3654.3,
+      "floating_r": 0.0,
+      "floating_usd": 0.0
+    }
+  ],
   "closed_trades": []
 }
