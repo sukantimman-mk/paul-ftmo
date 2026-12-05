@@ -5,23 +5,23 @@
     "dec": 2,
     "last_bar_utc": "2026-12-04 20:00 UTC",
     "session_label": "Off-Session (20:00 UTC | รอแท่ง 11/15/19/23 น. ไทย)",
-    "latest_price": 3820.1,
+    "latest_price": 3783.3,
     "weekly_trend": "BEARISH",
     "planned_dir": "SELL",
-    "ema50": 3696.09,
-    "ema200": 3859.06,
+    "ema50": 3694.65,
+    "ema200": 3858.69,
     "atr14": 52.02,
     "bos_high": 3814.0,
     "bos_low": 3653.9,
     "bos_trigger_level": 3653.9,
-    "h4_rsi": 66.0,
+    "h4_rsi": 61.6,
     "overall_signal": "WAIT_PULLBACK",
-    "overall_badge": "⏳ รอราคาย่อแตะเส้นฟ้า EMA50 (3696.09)",
+    "overall_badge": "⏳ รอราคาย่อแตะเส้นฟ้า EMA50 (3694.65)",
     "gates": {
       "g1_pass": false,
       "g1_price_ok": false,
       "g1_cot_ok": true,
-      "g1_text": "EMA50 (3696.09) < EMA200 (3859.06) | ราคา (3820.1) ยังไม่ผ่าน EMA50 | COT Net +157,349 (Δ -8,783 | Idx 3.2%)",
+      "g1_text": "EMA50 (3694.65) < EMA200 (3858.69) | ราคา (3783.3) ยังไม่ผ่าน EMA50 | COT Net +157,349 (Δ -8,783 | Idx 3.2%)",
       "g2_pass": false,
       "g2_touched_ema": true,
       "g2_cooldown_ok": false,
@@ -31,7 +31,7 @@
       "g3_bos_ok": false,
       "g3_rsi_ok": false,
       "g3_session_ok": false,
-      "g3_text": "จุดเบรก 3-Bar Low = 3653.9 | H4 RSI(14) = 66.0 (กรอบ 32–55)"
+      "g3_text": "จุดเบรก 3-Bar Low = 3653.9 | H4 RSI(14) = 61.6 (กรอบ 32–55)"
     },
     "planned_ticket": {
       "dir": "SELL",
@@ -1386,10 +1386,10 @@
         3810.4,
         3821.8,
         3783.3,
-        3820.1,
-        66.0,
-        3696.09,
-        3859.06
+        3783.3,
+        61.6,
+        3694.65,
+        3858.69
       ]
     ]
   },
