@@ -7,7 +7,7 @@
   "initial_balance": 100000.0,
   "current_balance": 99220.0,
   "current_equity": 99220.0,
-  "floating_pnl_usd": 0,
+  "floating_pnl_usd": 0.0,
   "net_profit_usd": -780.0,
   "net_return_pct": -0.78,
   "high_water_mark": 100000.0,
@@ -16,7 +16,7 @@
   "risk_per_trade_usd": 750.0,
   "fee_per_trade_r": 0.04,
   "started_at_utc": "2026-11-27T01:56:11.542763+00:00",
-  "last_updated_utc": "2026-12-08T23:28:17.927685+00:00",
+  "last_updated_utc": "2026-12-09T11:02:29.534320+00:00",
   "ftmo_rules": {
     "max_daily_loss_pct": 5.0,
     "max_total_loss_pct": 10.0,
@@ -36,7 +36,32 @@
     "profit_factor": 0.0,
     "total_realized_r": -1.04
   },
-  "open_trades": [],
+  "open_trades": [
+    {
+      "ticket_id": "DEMO-1002",
+      "symbol": "USDJPY=X",
+      "name": "USD / Japanese Yen",
+      "dir": "BUY",
+      "entry_time": "2026-12-09T11:02:29.534216+00:00",
+      "entry": 161.215,
+      "lots": 2.83,
+      "sl": 160.801,
+      "current_sl": 160.801,
+      "initial_sl": 160.801,
+      "tp1": 161.836,
+      "lock1": 161.339,
+      "stage2": 162.25,
+      "lock2": 161.836,
+      "tp2": 162.664,
+      "risk_dist": 0.4140000000000157,
+      "atr_mult": 1.5,
+      "stage": "OPEN",
+      "units_remaining": 1.0,
+      "current_price": 161.215,
+      "floating_r": 0.0,
+      "floating_usd": 0.0
+    }
+  ],
   "closed_trades": [
     {
       "ticket_id": "DEMO-1001",
