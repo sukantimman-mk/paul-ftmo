@@ -1,5 +1,5 @@
 // CFTC COT Institutional Data (Paul FTMO Pro Edition - 52-Week History)
-window.COT_INDICES = {"AUSTRALIAN DOLLAR": {"net": -95822, "min52": -184828, "max52": 85644, "idx52": 32.9, "min3y": -184828, "max3y": 85644, "idx3y": 32.9, "weeks": 110}, "ETHER CASH SETTLED": {"net": 1802, "min52": 436, "max52": 5281, "idx52": 28.2, "min3y": -1554, "max3y": 5281, "idx3y": 49.1, "weeks": 110}, "BITCOIN": {"net": -226, "min52": -734, "max52": 3904, "idx52": 11.0, "min3y": -2486, "max3y": 3904, "idx3y": 35.4, "weeks": 110}, "SO AFRICAN RAND": {"net": 14207, "min52": 2837, "max52": 17200, "idx52": 79.2, "min3y": -3812, "max3y": 30793, "idx3y": 52.1, "weeks": 110}, "NZ DOLLAR": {"net": -52069, "min52": -65189, "max52": 10518, "idx52": 17.3, "min3y": -65189, "max3y": 10518, "idx3y": 17.3, "weeks": 110}, "BRAZILIAN REAL": {"net": 16486, "min52": 16486, "max52": 72813, "idx52": 0.0, "min3y": -38494, "max3y": 82558, "idx3y": 45.4, "weeks": 110}, "EURO FX": {"net": -82516, "min52": -157791, "max52": 180305, "idx52": 22.3, "min3y": -157791, "max3y": 180305, "idx3y": 22.3, "weeks": 110}, "USD INDEX": {"net": 11746, "min52": -6418, "max52": 22499, "idx52": 62.8, "min3y": -16347, "max3y": 22499, "idx3y": 72.3, "weeks": 110}, "JAPANESE YEN": {"net": 40557, "min52": -163412, "max52": 139718, "idx52": 67.3, "min3y": -163412, "max3y": 179212, "idx3y": 59.5, "weeks": 110}, "BRITISH POUND": {"net": -10735, "min52": -106964, "max52": -10735, "idx52": 100.0, "min3y": -106964, "max3y": 56050, "idx3y": 59.0, "weeks": 110}, "SILVER": {"net": 12627, "min52": 12627, "max52": 36352, "idx52": 0.0, "min3y": 12627, "max3y": 67174, "idx3y": 0.0, "weeks": 110}, "GOLD": {"net": 160260, "min52": 151238, "max52": 251238, "idx52": 9.0, "min3y": 151238, "max3y": 302508, "idx3y": 6.0, "weeks": 110}, "CANADIAN DOLLAR": {"net": -105031, "min52": -179095, "max52": 36159, "idx52": 34.4, "min3y": -183566, "max3y": 36159, "idx3y": 35.7, "weeks": 110}, "SWISS FRANC": {"net": -20487, "min52": -44198, "max52": -4035, "idx52": 59.0, "min3y": -44198, "max3y": -4035, "idx3y": 59.0, "weeks": 110}, "MEXICAN PESO": {"net": 21134, "min52": 10701, "max52": 109301, "idx52": 10.6, "min3y": -1544, "max3y": 109301, "idx3y": 20.5, "weeks": 110}};
+window.COT_INDICES = {"AUSTRALIAN DOLLAR": {"net": -95822, "min52": -184828, "max52": 85644, "idx52": 32.9, "min3y": -184828, "max3y": 85644, "idx3y": 32.9, "weeks": 110}, "ETHER CASH SETTLED": {"net": 1802, "min52": 436, "max52": 5281, "idx52": 28.2, "min3y": -1554, "max3y": 5281, "idx3y": 49.1, "weeks": 110}, "BITCOIN": {"net": -226, "min52": -734, "max52": 3904, "idx52": 11.0, "min3y": -2486, "max3y": 3904, "idx3y": 35.4, "weeks": 110}, "SO AFRICAN RAND": {"net": 14207, "min52": 2837, "max52": 17200, "idx52": 79.2, "min3y": -3812, "max3y": 30793, "idx3y": 52.1, "weeks": 110}, "NZ DOLLAR": {"net": -52069, "min52": -65189, "max52": 10518, "idx52": 17.3, "min3y": -65189, "max3y": 10518, "idx3y": 17.3, "weeks": 110}, "BRAZILIAN REAL": {"net": 16486, "min52": 16486, "max52": 72813, "idx52": 0.0, "min3y": -38494, "max3y": 82558, "idx3y": 45.4, "weeks": 110}, "EURO FX": {"net": -82516, "min52": -157791, "max52": 180305, "idx52": 22.3, "min3y": -157791, "max3y": 180305, "idx3y": 22.3, "weeks": 110}, "USD INDEX": {"net": 11746, "min52": -6418, "max52": 22499, "idx52": 62.8, "min3y": -16347, "max3y": 22499, "idx3y": 72.3, "weeks": 110}, "JAPANESE YEN": {"net": 40557, "min52": -163412, "max52": 139718, "idx52": 67.3, "min3y": -163412, "max3y": 179212, "idx3y": 59.5, "weeks": 110}, "SILVER": {"net": 12627, "min52": 12627, "max52": 36352, "idx52": 0.0, "min3y": 12627, "max3y": 67174, "idx3y": 0.0, "weeks": 110}, "GOLD": {"net": 160260, "min52": 151238, "max52": 251238, "idx52": 9.0, "min3y": 151238, "max3y": 302508, "idx3y": 6.0, "weeks": 110}, "CANADIAN DOLLAR": {"net": -105031, "min52": -179095, "max52": 36159, "idx52": 34.4, "min3y": -183566, "max3y": 36159, "idx3y": 35.7, "weeks": 110}, "SWISS FRANC": {"net": -20487, "min52": -44198, "max52": -4035, "idx52": 59.0, "min3y": -44198, "max3y": -4035, "idx3y": 59.0, "weeks": 110}, "MEXICAN PESO": {"net": 21134, "min52": 10701, "max52": 109301, "idx52": 10.6, "min3y": -1544, "max3y": 109301, "idx3y": 20.5, "weeks": 110}, "BRITISH POUND": {"net": -10735, "min52": -106964, "max52": -10735, "idx52": 100.0, "min3y": -106964, "max3y": 56050, "idx3y": 59.0, "weeks": 110}};
 window.COT_DATA = {
   "metadata": {
     "title": "CFTC COT Institutional Money Flow Matrix (Paul FTMO Pro Edition)",
@@ -9,7 +9,7 @@ window.COT_DATA = {
     "report_date": "2026-12-08",
     "iso_week": 50,
     "published_at": "2026-12-11",
-    "last_updated": "2026-12-12 23:57:47",
+    "last_updated": "2026-12-13 13:09:17",
     "weeks_tracked": [
       "2026-12-08",
       "2026-12-01",
@@ -158,16 +158,6 @@ window.COT_DATA = {
       "idx3y": 59.5,
       "weeks": 110
     },
-    "BRITISH POUND": {
-      "net": -10735,
-      "min52": -106964,
-      "max52": -10735,
-      "idx52": 100.0,
-      "min3y": -106964,
-      "max3y": 56050,
-      "idx3y": 59.0,
-      "weeks": 110
-    },
     "SILVER": {
       "net": 12627,
       "min52": 12627,
@@ -216,6 +206,16 @@ window.COT_DATA = {
       "min3y": -1544,
       "max3y": 109301,
       "idx3y": 20.5,
+      "weeks": 110
+    },
+    "BRITISH POUND": {
+      "net": -10735,
+      "min52": -106964,
+      "max52": -10735,
+      "idx52": 100.0,
+      "min3y": -106964,
+      "max3y": 56050,
+      "idx3y": 59.0,
       "weeks": 110
     }
   },
