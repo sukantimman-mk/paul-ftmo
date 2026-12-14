@@ -6,23 +6,23 @@
   "currency": "USD",
   "initial_balance": 100000.0,
   "current_balance": 99220.0,
-  "current_equity": 99882.02,
-  "floating_pnl_usd": 662.02,
-  "net_profit_usd": -117.98,
-  "net_return_pct": -0.12,
+  "current_equity": 100066.89,
+  "floating_pnl_usd": 846.89,
+  "net_profit_usd": 66.89,
+  "net_return_pct": 0.07,
   "high_water_mark": 100114.93,
   "max_drawdown_pct": 0.95,
   "risk_per_trade_pct": 0.75,
   "risk_per_trade_usd": 750.0,
   "fee_per_trade_r": 0.04,
   "started_at_utc": "2026-11-27T01:56:11.542763+00:00",
-  "last_updated_utc": "2026-12-13T13:10:06.934525+00:00",
+  "last_updated_utc": "2026-12-14T06:19:51.632111+00:00",
   "ftmo_rules": {
     "max_daily_loss_pct": 5.0,
     "max_total_loss_pct": 10.0,
     "profit_target_step1_pct": 10.0,
     "current_daily_drawdown_pct": 0.0,
-    "current_total_drawdown_pct": 0.23,
+    "current_total_drawdown_pct": 0.05,
     "status": "PASSING_HEALTHY"
   },
   "stats": {
@@ -57,9 +57,9 @@
       "atr_mult": 1.5,
       "stage": "OPEN",
       "units_remaining": 1.0,
-      "current_price": 161.37,
-      "floating_r": 0.37,
-      "floating_usd": 280.8
+      "current_price": 161.407,
+      "floating_r": 0.46,
+      "floating_usd": 347.83
     },
     {
       "ticket_id": "DEMO-1003",
@@ -81,9 +81,9 @@
       "atr_mult": 1.5,
       "stage": "OPEN",
       "units_remaining": 1.0,
-      "current_price": 3743.7,
-      "floating_r": 0.19,
-      "floating_usd": 141.22
+      "current_price": 3731.6,
+      "floating_r": 0.35,
+      "floating_usd": 259.06
     },
     {
       "ticket_id": "DEMO-1004",
