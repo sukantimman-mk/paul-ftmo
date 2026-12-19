@@ -3,48 +3,48 @@
     "symbol": "GC=F",
     "name": "Gold (XAU/USD)",
     "dec": 2,
-    "last_bar_utc": "2026-12-18 16:00 UTC",
-    "session_label": "🇺🇸 New York Institutional Session (16:00 UTC | 23:00 น. ไทย)",
-    "latest_price": 3671.9,
+    "last_bar_utc": "2026-12-18 20:00 UTC",
+    "session_label": "Off-Session (20:00 UTC | รอแท่ง 11/15/19/23 น. ไทย)",
+    "latest_price": 3675.1,
     "weekly_trend": "BEARISH",
     "planned_dir": "SELL",
-    "ema50": 3711.09,
-    "ema200": 3801.11,
-    "atr14": 31.32,
-    "bos_high": 3698.5,
+    "ema50": 3709.67,
+    "ema200": 3799.85,
+    "atr14": 29.01,
+    "bos_high": 3693.8,
     "bos_low": 3644.2,
     "bos_trigger_level": 3644.2,
-    "h4_rsi": 49.1,
+    "h4_rsi": 58.8,
     "overall_signal": "ACTIVE_OPEN",
-    "overall_badge": "🔥 ถือออเดอร์ SELL อยู่ (-0.13R)",
+    "overall_badge": "🔥 ถือออเดอร์ SELL อยู่ (-0.2R)",
     "gates": {
       "g1_pass": true,
       "g1_price_ok": true,
       "g1_cot_ok": true,
-      "g1_text": "EMA50 (3711.09) < EMA200 (3801.11) | ราคา (3671.9) อยู่ใต้ EMA50 | COT Net +167,713 (Δ +7,453 | Idx 16.5%)",
+      "g1_text": "EMA50 (3709.67) < EMA200 (3799.85) | ราคา (3675.1) อยู่ใต้ EMA50 | COT Net +167,713 (Δ +7,453 | Idx 16.5%)",
       "g2_pass": false,
       "g2_touched_ema": true,
       "g2_cooldown_ok": false,
-      "g2_bars_since_exit": 63,
-      "g2_text": "ย่อแตะ EMA50 แล้วใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 63 แท่ง H4",
+      "g2_bars_since_exit": 64,
+      "g2_text": "ย่อแตะ EMA50 แล้วใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 64 แท่ง H4",
       "g3_pass": false,
       "g3_bos_ok": false,
-      "g3_rsi_ok": true,
-      "g3_session_ok": true,
-      "g3_text": "จุดเบรก 3-Bar Low = 3644.2 | H4 RSI(14) = 49.1 (กรอบ 32–55)"
+      "g3_rsi_ok": false,
+      "g3_session_ok": false,
+      "g3_text": "จุดเบรก 3-Bar Low = 3644.2 | H4 RSI(14) = 58.8 (กรอบ 32–55)"
     },
     "planned_ticket": {
       "dir": "SELL",
       "entry": 3644.2,
-      "sl": 3691.18,
-      "tp1": 3573.73,
-      "lock1": 3630.11,
-      "stage2": 3526.75,
-      "lock2": 3573.73,
-      "tp2": 3479.77,
-      "risk_dist": 46.98,
+      "sl": 3687.71,
+      "tp1": 3578.93,
+      "lock1": 3631.15,
+      "stage2": 3535.41,
+      "lock2": 3578.93,
+      "tp2": 3491.9,
+      "risk_dist": 43.52,
       "atr_mult": 1.5,
-      "lots_100k": 0.16
+      "lots_100k": 0.17
     },
     "cot": {
       "contract": "GOLD",
@@ -67,6 +67,16 @@
       "dxy_idx": 82.7,
       "verdict": "🛡️ COT Neutral / Non-Extreme (35%–65%): ไม่อยู่โซนตึงตัวสุดขีด เทรดตามการเบรกโครงสร้าง H4 BOS",
       "history_52w": [
+        {
+          "date": "2026-12-16",
+          "noncomm_net": 168557,
+          "noncomm_chg": 844,
+          "comm_net": -190375,
+          "comm_chg": -982,
+          "nonrept_net": 21818,
+          "nonrept_chg": 138,
+          "cot_idx": 17.3
+        },
         {
           "date": "2026-12-14",
           "noncomm_net": 167713,
@@ -576,16 +586,6 @@
           "nonrept_net": 44073,
           "nonrept_chg": 1247,
           "cot_idx": 49.5
-        },
-        {
-          "date": "2025-12-23",
-          "noncomm_net": 240700,
-          "noncomm_chg": 6722,
-          "comm_net": -283526,
-          "comm_chg": -9168,
-          "nonrept_net": 42826,
-          "nonrept_chg": 2446,
-          "cot_idx": 56.3
         }
       ]
     },
@@ -600,21 +600,11 @@
       "stage": "OPEN",
       "entry_time": "2026-12-18T14:53:44.821079+00:00",
       "e_idx_live": 0,
-      "floating_r": -0.13,
-      "floating_usd": -95.0,
+      "floating_r": -0.2,
+      "floating_usd": -147.41,
       "lots_100k": 0.16
     },
     "live_candles": [
-      [
-        "2026-12-01 20:00",
-        3641.8,
-        3644.7,
-        3618.1,
-        3619.4,
-        43.6,
-        3669.34,
-        3887.48
-      ],
       [
         "2026-12-02 00:00",
         3619.5,
@@ -1404,6 +1394,16 @@
         49.1,
         3711.09,
         3801.11
+      ],
+      [
+        "2026-12-18 20:00",
+        3671.8,
+        3677.3,
+        3664.3,
+        3675.1,
+        58.8,
+        3709.67,
+        3799.85
       ]
     ]
   },
@@ -1411,48 +1411,48 @@
     "symbol": "USDJPY=X",
     "name": "USD / Japanese Yen",
     "dec": 3,
-    "last_bar_utc": "2026-12-18 16:00 UTC",
-    "session_label": "🇺🇸 New York Institutional Session (16:00 UTC | 23:00 น. ไทย)",
-    "latest_price": 161.665,
+    "last_bar_utc": "2026-12-18 20:00 UTC",
+    "session_label": "Off-Session (20:00 UTC | รอแท่ง 11/15/19/23 น. ไทย)",
+    "latest_price": 161.779,
     "weekly_trend": "BULLISH",
     "planned_dir": "BUY",
-    "ema50": 161.467,
-    "ema200": 160.173,
-    "atr14": 0.346,
+    "ema50": 161.48,
+    "ema200": 160.189,
+    "atr14": 0.339,
     "bos_high": 161.773,
-    "bos_low": 160.774,
+    "bos_low": 161.121,
     "bos_trigger_level": 161.773,
-    "h4_rsi": 42.7,
+    "h4_rsi": 41.6,
     "overall_signal": "SETUP_ARMED",
     "overall_badge": "⚡ เตรียมพร้อม! รอเบรก High 161.773",
     "gates": {
       "g1_pass": true,
       "g1_price_ok": true,
       "g1_cot_ok": true,
-      "g1_text": "EMA50 (161.467) > EMA200 (160.173) | ราคา (161.665) ยืนเหนือ EMA50 | COT Net -14,778 (Δ +25,779 | Idx 41.2%)",
+      "g1_text": "EMA50 (161.48) > EMA200 (160.189) | ราคา (161.779) ยืนเหนือ EMA50 | COT Net -14,778 (Δ +25,779 | Idx 41.2%)",
       "g2_pass": true,
       "g2_touched_ema": true,
       "g2_cooldown_ok": true,
-      "g2_bars_since_exit": 40,
-      "g2_text": "ย่อแตะ EMA50 แล้วใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 40 แท่ง H4",
+      "g2_bars_since_exit": 41,
+      "g2_text": "ย่อแตะ EMA50 แล้วใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 41 แท่ง H4",
       "g3_pass": false,
-      "g3_bos_ok": false,
+      "g3_bos_ok": true,
       "g3_rsi_ok": false,
-      "g3_session_ok": true,
-      "g3_text": "จุดเบรก 3-Bar High = 161.773 | H4 RSI(14) = 42.7 (กรอบ 45–68)"
+      "g3_session_ok": false,
+      "g3_text": "จุดเบรก 3-Bar High = 161.773 | H4 RSI(14) = 41.6 (กรอบ 45–68)"
     },
     "planned_ticket": {
       "dir": "BUY",
-      "entry": 161.773,
-      "sl": 161.254,
-      "tp1": 162.552,
-      "lock1": 161.929,
-      "stage2": 163.071,
-      "lock2": 162.552,
-      "tp2": 163.589,
-      "risk_dist": 0.519,
+      "entry": 161.779,
+      "sl": 161.27,
+      "tp1": 162.542,
+      "lock1": 161.932,
+      "stage2": 163.05,
+      "lock2": 162.542,
+      "tp2": 163.559,
+      "risk_dist": 0.509,
       "atr_mult": 1.5,
-      "lots_100k": 2.26
+      "lots_100k": 2.3
     },
     "cot": {
       "contract": "JAPANESE YEN",
@@ -1475,6 +1475,16 @@
       "dxy_idx": 82.7,
       "verdict": "⚡ COT Flow Shift: กองทุนเริ่มปรับพอร์ตเพิ่มสถานะเข้าหาฝั่งที่เทรด (Weekly Δ Net หนุน)",
       "history_52w": [
+        {
+          "date": "2026-12-16",
+          "noncomm_net": 4824,
+          "noncomm_chg": -9954,
+          "comm_net": 4367,
+          "comm_chg": 9938,
+          "nonrept_net": -9191,
+          "nonrept_chg": 16,
+          "cot_idx": 55.5
+        },
         {
           "date": "2026-12-14",
           "noncomm_net": 14778,
@@ -1984,31 +1994,11 @@
           "nonrept_net": 5008,
           "nonrept_chg": 327,
           "cot_idx": 20.8
-        },
-        {
-          "date": "2025-12-23",
-          "noncomm_net": 1223,
-          "noncomm_chg": 4165,
-          "comm_net": -5904,
-          "comm_chg": -1160,
-          "nonrept_net": 4681,
-          "nonrept_chg": -3005,
-          "cot_idx": 14.7
         }
       ]
     },
     "active_open_trade": null,
     "live_candles": [
-      [
-        "2026-12-01 12:00",
-        159.799,
-        160.271,
-        159.766,
-        160.265,
-        80.6,
-        159.402,
-        158.775
-      ],
       [
         "2026-12-01 16:00",
         160.266,
@@ -2798,6 +2788,16 @@
         42.7,
         161.467,
         160.173
+      ],
+      [
+        "2026-12-18 20:00",
+        161.665,
+        161.874,
+        161.664,
+        161.779,
+        41.6,
+        161.48,
+        160.189
       ]
     ]
   },
@@ -2805,48 +2805,48 @@
     "symbol": "USDCAD=X",
     "name": "USD / Canadian Dollar",
     "dec": 4,
-    "last_bar_utc": "2026-12-18 16:00 UTC",
-    "session_label": "🇺🇸 New York Institutional Session (16:00 UTC | 23:00 น. ไทย)",
-    "latest_price": 1.4419,
+    "last_bar_utc": "2026-12-18 20:00 UTC",
+    "session_label": "Off-Session (20:00 UTC | รอแท่ง 11/15/19/23 น. ไทย)",
+    "latest_price": 1.4423,
     "weekly_trend": "BULLISH",
     "planned_dir": "BUY",
-    "ema50": 1.4395,
-    "ema200": 1.4281,
-    "atr14": 0.0028,
+    "ema50": 1.4396,
+    "ema200": 1.4282,
+    "atr14": 0.0026,
     "bos_high": 1.445,
-    "bos_low": 1.4404,
+    "bos_low": 1.4407,
     "bos_trigger_level": 1.445,
-    "h4_rsi": 34.9,
+    "h4_rsi": 31.3,
     "overall_signal": "ACTIVE_OPEN",
-    "overall_badge": "🔥 ถือออเดอร์ BUY อยู่ (-0.63R)",
+    "overall_badge": "🔥 ถือออเดอร์ BUY อยู่ (-0.54R)",
     "gates": {
       "g1_pass": true,
       "g1_price_ok": true,
       "g1_cot_ok": true,
-      "g1_text": "EMA50 (1.4395) > EMA200 (1.4281) | ราคา (1.4419) ยืนเหนือ EMA50 | COT Net +122,048 (Δ +17,017 | Idx 73.5%)",
+      "g1_text": "EMA50 (1.4396) > EMA200 (1.4282) | ราคา (1.4423) ยืนเหนือ EMA50 | COT Net +122,048 (Δ +17,017 | Idx 73.5%)",
       "g2_pass": false,
       "g2_touched_ema": true,
       "g2_cooldown_ok": false,
-      "g2_bars_since_exit": 41,
-      "g2_text": "ย่อแตะ EMA50 แล้วใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 41 แท่ง H4",
+      "g2_bars_since_exit": 42,
+      "g2_text": "ย่อแตะ EMA50 แล้วใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 42 แท่ง H4",
       "g3_pass": false,
       "g3_bos_ok": false,
       "g3_rsi_ok": false,
-      "g3_session_ok": true,
-      "g3_text": "จุดเบรก 3-Bar High = 1.445 | H4 RSI(14) = 34.9 (กรอบ 45–68)"
+      "g3_session_ok": false,
+      "g3_text": "จุดเบรก 3-Bar High = 1.445 | H4 RSI(14) = 31.3 (กรอบ 45–68)"
     },
     "planned_ticket": {
       "dir": "BUY",
       "entry": 1.445,
-      "sl": 1.4408,
-      "tp1": 1.4513,
-      "lock1": 1.4463,
-      "stage2": 1.4555,
-      "lock2": 1.4513,
-      "tp2": 1.4597,
-      "risk_dist": 0.0042,
+      "sl": 1.4411,
+      "tp1": 1.4508,
+      "lock1": 1.4462,
+      "stage2": 1.4547,
+      "lock2": 1.4508,
+      "tp2": 1.4587,
+      "risk_dist": 0.0039,
       "atr_mult": 1.5,
-      "lots_100k": 1.79
+      "lots_100k": 1.92
     },
     "cot": {
       "contract": "CANADIAN DOLLAR",
@@ -2869,6 +2869,16 @@
       "dxy_idx": 82.7,
       "verdict": "✅ COT Aligned + Momentum: กองทุน Hedge Funds ถือครองสุทธิฝั่งเดียวกับออเดอร์ และสะสมสัญญาเพิ่ม",
       "history_52w": [
+        {
+          "date": "2026-12-16",
+          "noncomm_net": -126089,
+          "noncomm_chg": -4041,
+          "comm_net": 134058,
+          "comm_chg": 4852,
+          "nonrept_net": -7969,
+          "nonrept_chg": -811,
+          "cot_idx": 24.6
+        },
         {
           "date": "2026-12-14",
           "noncomm_net": -122048,
@@ -3378,16 +3388,6 @@
           "nonrept_net": 4423,
           "nonrept_chg": 5820,
           "cot_idx": 100.0
-        },
-        {
-          "date": "2025-12-23",
-          "noncomm_net": -55793,
-          "noncomm_chg": 30847,
-          "comm_net": 57190,
-          "comm_chg": -35048,
-          "nonrept_net": -1397,
-          "nonrept_chg": 4201,
-          "cot_idx": 97.9
         }
       ]
     },
@@ -3402,21 +3402,11 @@
       "stage": "OPEN",
       "entry_time": "2026-12-18T14:53:44.821079+00:00",
       "e_idx_live": 0,
-      "floating_r": -0.63,
-      "floating_usd": -475.61,
+      "floating_r": -0.54,
+      "floating_usd": -402.44,
       "lots_100k": 1.85
     },
     "live_candles": [
-      [
-        "2026-12-01 12:00",
-        1.4258,
-        1.4277,
-        1.4232,
-        1.425,
-        56.8,
-        1.4266,
-        1.4191
-      ],
       [
         "2026-12-01 16:00",
         1.425,
@@ -4206,6 +4196,16 @@
         34.9,
         1.4395,
         1.4281
+      ],
+      [
+        "2026-12-18 20:00",
+        1.442,
+        1.4428,
+        1.441,
+        1.4423,
+        31.3,
+        1.4396,
+        1.4282
       ]
     ]
   },
@@ -4213,48 +4213,48 @@
     "symbol": "USDCHF=X",
     "name": "USD / Swiss Franc",
     "dec": 4,
-    "last_bar_utc": "2026-12-18 16:00 UTC",
-    "session_label": "🇺🇸 New York Institutional Session (16:00 UTC | 23:00 น. ไทย)",
-    "latest_price": 0.8681,
+    "last_bar_utc": "2026-12-18 20:00 UTC",
+    "session_label": "Off-Session (20:00 UTC | รอแท่ง 11/15/19/23 น. ไทย)",
+    "latest_price": 0.8693,
     "weekly_trend": "BULLISH",
     "planned_dir": "BUY",
-    "ema50": 0.864,
-    "ema200": 0.8478,
-    "atr14": 0.0027,
+    "ema50": 0.8642,
+    "ema200": 0.848,
+    "atr14": 0.0026,
     "bos_high": 0.8703,
-    "bos_low": 0.8648,
+    "bos_low": 0.8654,
     "bos_trigger_level": 0.8703,
-    "h4_rsi": 42.7,
+    "h4_rsi": 42.8,
     "overall_signal": "WAIT_PULLBACK",
-    "overall_badge": "⏳ รอราคาย่อแตะเส้นฟ้า EMA50 (0.864)",
+    "overall_badge": "⏳ รอราคาย่อแตะเส้นฟ้า EMA50 (0.8642)",
     "gates": {
       "g1_pass": true,
       "g1_price_ok": true,
       "g1_cot_ok": true,
-      "g1_text": "EMA50 (0.864) > EMA200 (0.8478) | ราคา (0.8681) ยืนเหนือ EMA50 | COT Net +23,708 (Δ +3,221 | Idx 49.0%)",
+      "g1_text": "EMA50 (0.8642) > EMA200 (0.848) | ราคา (0.8693) ยืนเหนือ EMA50 | COT Net +23,708 (Δ +3,221 | Idx 49.0%)",
       "g2_pass": false,
       "g2_touched_ema": false,
       "g2_cooldown_ok": true,
-      "g2_bars_since_exit": 110,
+      "g2_bars_since_exit": 111,
       "g2_text": "ยังไม่แตะ EMA50 ใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 99 แท่ง H4",
       "g3_pass": false,
       "g3_bos_ok": false,
       "g3_rsi_ok": false,
-      "g3_session_ok": true,
-      "g3_text": "จุดเบรก 3-Bar High = 0.8703 | H4 RSI(14) = 42.7 (กรอบ 45–68)"
+      "g3_session_ok": false,
+      "g3_text": "จุดเบรก 3-Bar High = 0.8703 | H4 RSI(14) = 42.8 (กรอบ 45–68)"
     },
     "planned_ticket": {
       "dir": "BUY",
       "entry": 0.8703,
-      "sl": 0.8662,
-      "tp1": 0.8764,
+      "sl": 0.8664,
+      "tp1": 0.8761,
       "lock1": 0.8715,
-      "stage2": 0.8804,
-      "lock2": 0.8764,
-      "tp2": 0.8845,
-      "risk_dist": 0.004,
+      "stage2": 0.88,
+      "lock2": 0.8761,
+      "tp2": 0.884,
+      "risk_dist": 0.0039,
       "atr_mult": 1.5,
-      "lots_100k": 1.85
+      "lots_100k": 1.92
     },
     "cot": {
       "contract": "SWISS FRANC",
@@ -4277,6 +4277,16 @@
       "dxy_idx": 82.7,
       "verdict": "✅ COT Aligned + Momentum: กองทุน Hedge Funds ถือครองสุทธิฝั่งเดียวกับออเดอร์ และสะสมสัญญาเพิ่ม",
       "history_52w": [
+        {
+          "date": "2026-12-16",
+          "noncomm_net": -20840,
+          "noncomm_chg": 2868,
+          "comm_net": 30499,
+          "comm_chg": -3999,
+          "nonrept_net": -9659,
+          "nonrept_chg": 1131,
+          "cot_idx": 58.2
+        },
         {
           "date": "2026-12-14",
           "noncomm_net": -23708,
@@ -4786,31 +4796,11 @@
           "nonrept_net": 1829,
           "nonrept_chg": 1196,
           "cot_idx": 0.0
-        },
-        {
-          "date": "2025-12-23",
-          "noncomm_net": -43989,
-          "noncomm_chg": -5082,
-          "comm_net": 43356,
-          "comm_chg": 2986,
-          "nonrept_net": 633,
-          "nonrept_chg": 2096,
-          "cot_idx": 0.0
         }
       ]
     },
     "active_open_trade": null,
     "live_candles": [
-      [
-        "2026-12-01 12:00",
-        0.8406,
-        0.8482,
-        0.8403,
-        0.8462,
-        78.4,
-        0.8376,
-        0.8318
-      ],
       [
         "2026-12-01 16:00",
         0.8462,
@@ -5600,6 +5590,16 @@
         42.7,
         0.864,
         0.8478
+      ],
+      [
+        "2026-12-18 20:00",
+        0.8681,
+        0.8695,
+        0.868,
+        0.8693,
+        42.8,
+        0.8642,
+        0.848
       ]
     ]
   },
@@ -5607,48 +5607,48 @@
     "symbol": "GBPUSD=X",
     "name": "British Pound / USD",
     "dec": 4,
-    "last_bar_utc": "2026-12-18 16:00 UTC",
-    "session_label": "🇺🇸 New York Institutional Session (16:00 UTC | 23:00 น. ไทย)",
-    "latest_price": 1.2786,
+    "last_bar_utc": "2026-12-18 20:00 UTC",
+    "session_label": "Off-Session (20:00 UTC | รอแท่ง 11/15/19/23 น. ไทย)",
+    "latest_price": 1.277,
     "weekly_trend": "BEARISH",
     "planned_dir": "SELL",
-    "ema50": 1.2861,
-    "ema200": 1.305,
-    "atr14": 0.0031,
-    "bos_high": 1.2817,
+    "ema50": 1.2857,
+    "ema200": 1.3047,
+    "atr14": 0.003,
+    "bos_high": 1.2808,
     "bos_low": 1.2766,
     "bos_trigger_level": 1.2766,
-    "h4_rsi": 59.4,
+    "h4_rsi": 57.7,
     "overall_signal": "WAIT_PULLBACK",
-    "overall_badge": "⏳ รอราคาย่อแตะเส้นฟ้า EMA50 (1.2861)",
+    "overall_badge": "⏳ รอราคาย่อแตะเส้นฟ้า EMA50 (1.2857)",
     "gates": {
       "g1_pass": true,
       "g1_price_ok": true,
       "g1_cot_ok": true,
-      "g1_text": "EMA50 (1.2861) < EMA200 (1.305) | ราคา (1.2786) อยู่ใต้ EMA50 | COT Net -13,380 (Δ -2,645 | Idx 97.3%)",
+      "g1_text": "EMA50 (1.2857) < EMA200 (1.3047) | ราคา (1.277) อยู่ใต้ EMA50 | COT Net -13,380 (Δ -2,645 | Idx 97.3%)",
       "g2_pass": false,
       "g2_touched_ema": false,
       "g2_cooldown_ok": true,
-      "g2_bars_since_exit": 14,
-      "g2_text": "ยังไม่แตะ EMA50 ใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 14 แท่ง H4",
+      "g2_bars_since_exit": 15,
+      "g2_text": "ยังไม่แตะ EMA50 ใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 15 แท่ง H4",
       "g3_pass": false,
       "g3_bos_ok": false,
       "g3_rsi_ok": false,
-      "g3_session_ok": true,
-      "g3_text": "จุดเบรก 3-Bar Low = 1.2766 | H4 RSI(14) = 59.4 (กรอบ 32–55)"
+      "g3_session_ok": false,
+      "g3_text": "จุดเบรก 3-Bar Low = 1.2766 | H4 RSI(14) = 57.7 (กรอบ 32–55)"
     },
     "planned_ticket": {
       "dir": "SELL",
       "entry": 1.2766,
-      "sl": 1.2812,
-      "tp1": 1.2696,
+      "sl": 1.2811,
+      "tp1": 1.2698,
       "lock1": 1.2752,
-      "stage2": 1.265,
-      "lock2": 1.2696,
-      "tp2": 1.2603,
-      "risk_dist": 0.0046,
+      "stage2": 1.2653,
+      "lock2": 1.2698,
+      "tp2": 1.2609,
+      "risk_dist": 0.0045,
       "atr_mult": 1.5,
-      "lots_100k": 1.61
+      "lots_100k": 1.67
     },
     "cot": {
       "contract": "BRITISH POUND",
@@ -5671,6 +5671,16 @@
       "dxy_idx": 82.7,
       "verdict": "✅ COT Aligned + Momentum: กองทุน Hedge Funds ถือครองสุทธิฝั่งเดียวกับออเดอร์ และสะสมสัญญาเพิ่ม",
       "history_52w": [
+        {
+          "date": "2026-12-16",
+          "noncomm_net": -10105,
+          "noncomm_chg": 3275,
+          "comm_net": 27160,
+          "comm_chg": -2923,
+          "nonrept_net": -17055,
+          "nonrept_chg": -352,
+          "cot_idx": 100.0
+        },
         {
           "date": "2026-12-14",
           "noncomm_net": -13380,
@@ -6180,31 +6190,11 @@
           "nonrept_net": -1276,
           "nonrept_chg": 1181,
           "cot_idx": 41.4
-        },
-        {
-          "date": "2025-12-23",
-          "noncomm_net": -41199,
-          "noncomm_chg": 7299,
-          "comm_net": 43656,
-          "comm_chg": -6753,
-          "nonrept_net": -2457,
-          "nonrept_chg": -546,
-          "cot_idx": 35.9
         }
       ]
     },
     "active_open_trade": null,
     "live_candles": [
-      [
-        "2026-12-01 12:00",
-        1.3071,
-        1.3076,
-        1.3012,
-        1.303,
-        27.0,
-        1.3103,
-        1.3226
-      ],
       [
         "2026-12-01 16:00",
         1.3027,
@@ -6994,6 +6984,16 @@
         59.4,
         1.2861,
         1.305
+      ],
+      [
+        "2026-12-18 20:00",
+        1.2786,
+        1.2786,
+        1.2764,
+        1.277,
+        57.7,
+        1.2857,
+        1.3047
       ]
     ]
   },
@@ -7001,48 +7001,48 @@
     "symbol": "EURUSD=X",
     "name": "Euro / USD",
     "dec": 4,
-    "last_bar_utc": "2026-12-18 16:00 UTC",
-    "session_label": "🇺🇸 New York Institutional Session (16:00 UTC | 23:00 น. ไทย)",
-    "latest_price": 1.0687,
+    "last_bar_utc": "2026-12-18 20:00 UTC",
+    "session_label": "Off-Session (20:00 UTC | รอแท่ง 11/15/19/23 น. ไทย)",
+    "latest_price": 1.0671,
     "weekly_trend": "BEARISH",
     "planned_dir": "SELL",
-    "ema50": 1.0761,
-    "ema200": 1.0924,
-    "atr14": 0.0025,
-    "bos_high": 1.0748,
+    "ema50": 1.0757,
+    "ema200": 1.0922,
+    "atr14": 0.0024,
+    "bos_high": 1.0731,
     "bos_low": 1.0672,
     "bos_trigger_level": 1.0672,
-    "h4_rsi": 44.3,
+    "h4_rsi": 45.5,
     "overall_signal": "WAIT_PULLBACK",
-    "overall_badge": "⏳ รอราคาย่อแตะเส้นฟ้า EMA50 (1.0761)",
+    "overall_badge": "⏳ รอราคาย่อแตะเส้นฟ้า EMA50 (1.0757)",
     "gates": {
       "g1_pass": true,
       "g1_price_ok": true,
       "g1_cot_ok": true,
-      "g1_text": "EMA50 (1.0761) < EMA200 (1.0924) | ราคา (1.0687) อยู่ใต้ EMA50 | COT Net -75,755 (Δ +6,761 | Idx 24.3%)",
+      "g1_text": "EMA50 (1.0757) < EMA200 (1.0922) | ราคา (1.0671) อยู่ใต้ EMA50 | COT Net -75,755 (Δ +6,761 | Idx 24.3%)",
       "g2_pass": false,
       "g2_touched_ema": false,
       "g2_cooldown_ok": true,
-      "g2_bars_since_exit": 82,
-      "g2_text": "ยังไม่แตะ EMA50 ใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 82 แท่ง H4",
+      "g2_bars_since_exit": 83,
+      "g2_text": "ยังไม่แตะ EMA50 ใน 10 แท่งล่าสุด | เว้นระยะห่างไม้เก่า 83 แท่ง H4",
       "g3_pass": false,
-      "g3_bos_ok": false,
+      "g3_bos_ok": true,
       "g3_rsi_ok": true,
-      "g3_session_ok": true,
-      "g3_text": "จุดเบรก 3-Bar Low = 1.0672 | H4 RSI(14) = 44.3 (กรอบ 32–55)"
+      "g3_session_ok": false,
+      "g3_text": "จุดเบรก 3-Bar Low = 1.0672 | H4 RSI(14) = 45.5 (กรอบ 32–55)"
     },
     "planned_ticket": {
       "dir": "SELL",
-      "entry": 1.0672,
-      "sl": 1.0709,
-      "tp1": 1.0616,
-      "lock1": 1.0661,
-      "stage2": 1.0578,
-      "lock2": 1.0616,
-      "tp2": 1.0541,
-      "risk_dist": 0.0037,
+      "entry": 1.0671,
+      "sl": 1.0707,
+      "tp1": 1.0617,
+      "lock1": 1.066,
+      "stage2": 1.0581,
+      "lock2": 1.0617,
+      "tp2": 1.0545,
+      "risk_dist": 0.0036,
       "atr_mult": 1.5,
-      "lots_100k": 2.0
+      "lots_100k": 2.08
     },
     "cot": {
       "contract": "EURO FX",
@@ -7065,6 +7065,16 @@
       "dxy_idx": 82.7,
       "verdict": "✅ COT Macro Aligned: ยอดถือครองสุทธิของกองทุนใหญ่อยู่ฝั่งเดียวกับทิศทางเทรด",
       "history_52w": [
+        {
+          "date": "2026-12-16",
+          "noncomm_net": -80294,
+          "noncomm_chg": -4539,
+          "comm_net": 42462,
+          "comm_chg": 292,
+          "nonrept_net": 37832,
+          "nonrept_chg": 4247,
+          "cot_idx": 22.9
+        },
         {
           "date": "2026-12-14",
           "noncomm_net": -75755,
@@ -7574,31 +7584,11 @@
           "nonrept_net": 54161,
           "nonrept_chg": 4574,
           "cot_idx": 98.9
-        },
-        {
-          "date": "2025-12-23",
-          "noncomm_net": 159891,
-          "noncomm_chg": 14988,
-          "comm_net": -209478,
-          "comm_chg": -13421,
-          "nonrept_net": 49587,
-          "nonrept_chg": -1567,
-          "cot_idx": 100.0
         }
       ]
     },
     "active_open_trade": null,
     "live_candles": [
-      [
-        "2026-12-01 12:00",
-        1.0923,
-        1.0924,
-        1.0855,
-        1.0878,
-        23.9,
-        1.0954,
-        1.1089
-      ],
       [
         "2026-12-01 16:00",
         1.0875,
@@ -8388,6 +8378,16 @@
         44.3,
         1.0761,
         1.0924
+      ],
+      [
+        "2026-12-18 20:00",
+        1.0688,
+        1.0688,
+        1.0667,
+        1.0671,
+        45.5,
+        1.0757,
+        1.0922
       ]
     ]
   }
