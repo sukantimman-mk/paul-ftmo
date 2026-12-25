@@ -1,6 +1,6 @@
 {
-  "_last_summary_slot": "2026-12-25_12UTC",
-  "_last_market_bar_utc": "2026-12-25 08:00 UTC",
+  "_last_summary_slot": "2026-12-25_20UTC",
+  "_last_market_bar_utc": "2026-12-25 16:00 UTC",
   "GC=F": {
     "pair_key": "SETUP_ARMED|2026-12-24 16:00 UTC",
     "stage_key": "NONE|"
@@ -10,7 +10,7 @@
     "stage_key": "OPEN|2026-12-23T11:22:09.314090+00:00"
   },
   "USDCAD=X": {
-    "pair_key": "WAIT_PULLBACK|2026-12-25 08:00 UTC",
+    "pair_key": "WAIT_PULLBACK|2026-12-25 16:00 UTC",
     "stage_key": "NONE|"
   },
   "USDCHF=X": {
