@@ -9,7 +9,7 @@ window.COT_DATA = {
     "report_date": "2026-12-21",
     "iso_week": 52,
     "published_at": "2026-12-24",
-    "last_updated": "2026-12-27 15:15:23",
+    "last_updated": "2026-12-27 20:32:10",
     "weeks_tracked": [
       "2026-12-21",
       "2026-12-16",
