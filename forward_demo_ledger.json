@@ -7,7 +7,7 @@
   "initial_balance": 100000.0,
   "current_balance": 104515.0,
   "current_equity": 104515.0,
-  "floating_pnl_usd": 0,
+  "floating_pnl_usd": 0.0,
   "net_profit_usd": 4515.0,
   "net_return_pct": 4.52,
   "high_water_mark": 104515.0,
@@ -16,7 +16,7 @@
   "risk_per_trade_usd": 750.0,
   "fee_per_trade_r": 0.04,
   "started_at_utc": "2026-11-27T01:56:11.542763+00:00",
-  "last_updated_utc": "2026-12-29T12:18:15.174695+00:00",
+  "last_updated_utc": "2026-12-29T22:08:36.916808+00:00",
   "ftmo_rules": {
     "max_daily_loss_pct": 5.0,
     "max_total_loss_pct": 10.0,
@@ -36,7 +36,32 @@
     "profit_factor": 3.89,
     "total_realized_r": 6.02
   },
-  "open_trades": [],
+  "open_trades": [
+    {
+      "ticket_id": "DEMO-1008",
+      "symbol": "GBPUSD=X",
+      "name": "British Pound / USD",
+      "dir": "SELL",
+      "entry_time": "2026-12-29T22:08:36.916693+00:00",
+      "entry": 1.273,
+      "lots": 2.08,
+      "sl": 1.2766,
+      "current_sl": 1.2766,
+      "initial_sl": 1.2766,
+      "tp1": 1.2676,
+      "lock1": 1.2719,
+      "stage2": 1.264,
+      "lock2": 1.2676,
+      "tp2": 1.2604,
+      "risk_dist": 0.0036000000000000476,
+      "atr_mult": 1.5,
+      "stage": "OPEN",
+      "units_remaining": 1.0,
+      "current_price": 1.273,
+      "floating_r": 0.0,
+      "floating_usd": 0.0
+    }
+  ],
   "closed_trades": [
     {
       "ticket_id": "DEMO-1001",
