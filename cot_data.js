@@ -1,16 +1,17 @@
 // CFTC COT Institutional Data (Paul FTMO Pro Edition - 52-Week History)
-window.COT_INDICES = {"AUSTRALIAN DOLLAR": {"net": -99527, "min52": -184828, "max52": 85644, "idx52": 31.5, "min3y": -184828, "max3y": 85644, "idx3y": 31.5, "weeks": 110}, "ETHER CASH SETTLED": {"net": 1606, "min52": 436, "max52": 5281, "idx52": 24.1, "min3y": -1554, "max3y": 5281, "idx3y": 46.2, "weeks": 110}, "BITCOIN": {"net": 739, "min52": -1075, "max52": 3904, "idx52": 36.4, "min3y": -2486, "max3y": 3904, "idx3y": 50.5, "weeks": 110}, "SO AFRICAN RAND": {"net": -660, "min52": -660, "max52": 17200, "idx52": 0.0, "min3y": -3812, "max3y": 29682, "idx3y": 9.4, "weeks": 110}, "NZ DOLLAR": {"net": -45021, "min52": -65189, "max52": 10518, "idx52": 26.6, "min3y": -65189, "max3y": 10518, "idx3y": 26.6, "weeks": 110}, "BRAZILIAN REAL": {"net": 20488, "min52": 16486, "max52": 72813, "idx52": 7.1, "min3y": -38494, "max3y": 82558, "idx3y": 48.7, "weeks": 110}, "EURO FX": {"net": -83079, "min52": -157791, "max52": 180305, "idx52": 22.1, "min3y": -157791, "max3y": 180305, "idx3y": 22.1, "weeks": 110}, "SILVER": {"net": 11837, "min52": 11837, "max52": 32060, "idx52": 0.0, "min3y": 11837, "max3y": 67174, "idx3y": 0.0, "weeks": 110}, "GOLD": {"net": 169813, "min52": 151238, "max52": 251238, "idx52": 18.6, "min3y": 151238, "max3y": 302508, "idx3y": 12.3, "weeks": 110}, "CANADIAN DOLLAR": {"net": -138684, "min52": -179095, "max52": 36159, "idx52": 18.8, "min3y": -182055, "max3y": 36159, "idx3y": 19.9, "weeks": 110}, "SWISS FRANC": {"net": -21578, "min52": -43392, "max52": -4035, "idx52": 55.4, "min3y": -44198, "max3y": -4035, "idx3y": 56.3, "weeks": 110}, "MEXICAN PESO": {"net": -25755, "min52": -25755, "max52": 109301, "idx52": 0.0, "min3y": -25755, "max3y": 109301, "idx3y": 0.0, "weeks": 110}, "BRITISH POUND": {"net": -20938, "min52": -106964, "max52": -10105, "idx52": 88.8, "min3y": -106964, "max3y": 51634, "idx3y": 54.2, "weeks": 110}, "JAPANESE YEN": {"net": 17512, "min52": -163412, "max52": 139718, "idx52": 59.7, "min3y": -163412, "max3y": 179212, "idx3y": 52.8, "weeks": 110}, "USD INDEX": {"net": 18371, "min52": -6418, "max52": 22499, "idx52": 85.7, "min3y": -16347, "max3y": 22499, "idx3y": 89.4, "weeks": 110}};
+window.COT_INDICES = {"AUSTRALIAN DOLLAR": {"net": -99802, "min52": -184828, "max52": 85644, "idx52": 31.4, "min3y": -184828, "max3y": 85644, "idx3y": 31.4, "weeks": 110}, "ETHER CASH SETTLED": {"net": 3017, "min52": 436, "max52": 5281, "idx52": 53.3, "min3y": -1554, "max3y": 5281, "idx3y": 66.9, "weeks": 110}, "BITCOIN": {"net": 2523, "min52": -1075, "max52": 3904, "idx52": 72.3, "min3y": -2486, "max3y": 3904, "idx3y": 78.4, "weeks": 110}, "SO AFRICAN RAND": {"net": -880, "min52": -880, "max52": 17200, "idx52": 0.0, "min3y": -3812, "max3y": 29436, "idx3y": 8.8, "weeks": 110}, "NZ DOLLAR": {"net": -43524, "min52": -65189, "max52": 10518, "idx52": 28.6, "min3y": -65189, "max3y": 10518, "idx3y": 28.6, "weeks": 110}, "BRAZILIAN REAL": {"net": 16671, "min52": 16486, "max52": 72813, "idx52": 0.3, "min3y": -38494, "max3y": 82558, "idx3y": 45.6, "weeks": 110}, "SILVER": {"net": 11237, "min52": 11237, "max52": 32060, "idx52": 0.0, "min3y": 11237, "max3y": 67174, "idx3y": 0.0, "weeks": 110}, "GOLD": {"net": 166059, "min52": 151238, "max52": 251238, "idx52": 14.8, "min3y": 151238, "max3y": 302508, "idx3y": 9.8, "weeks": 110}, "CANADIAN DOLLAR": {"net": -141473, "min52": -179095, "max52": 36159, "idx52": 17.5, "min3y": -182055, "max3y": 36159, "idx3y": 18.6, "weeks": 110}, "SWISS FRANC": {"net": -20361, "min52": -43392, "max52": -4035, "idx52": 58.5, "min3y": -44198, "max3y": -4035, "idx3y": 59.4, "weeks": 110}, "MEXICAN PESO": {"net": -24062, "min52": -25755, "max52": 107153, "idx52": 1.3, "min3y": -25755, "max3y": 109301, "idx3y": 1.3, "weeks": 110}, "BRITISH POUND": {"net": -8437, "min52": -106964, "max52": -8437, "idx52": 100.0, "min3y": -106964, "max3y": 51634, "idx3y": 62.1, "weeks": 110}, "JAPANESE YEN": {"net": 466, "min52": -163412, "max52": 139718, "idx52": 54.1, "min3y": -163412, "max3y": 179212, "idx3y": 47.8, "weeks": 110}, "USD INDEX": {"net": 17927, "min52": -6418, "max52": 22499, "idx52": 84.2, "min3y": -16347, "max3y": 22499, "idx3y": 88.2, "weeks": 110}, "EURO FX": {"net": -85679, "min52": -157791, "max52": 180305, "idx52": 21.3, "min3y": -157791, "max3y": 180305, "idx3y": 21.3, "weeks": 110}};
 window.COT_DATA = {
   "metadata": {
     "title": "CFTC COT Institutional Money Flow Matrix (Paul FTMO Pro Edition)",
     "source": "U.S. Commodity Futures Trading Commission (CFTC) - Legacy Futures Only",
     "cftc_api_endpoint": "https://publicreporting.cftc.gov/resource/6dca-aqww.json",
     "cftc_web_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-    "report_date": "2026-12-21",
-    "iso_week": 52,
-    "published_at": "2026-12-24",
-    "last_updated": "2026-12-30 15:58:01",
+    "report_date": "2026-12-28",
+    "iso_week": 53,
+    "published_at": "2026-12-31",
+    "last_updated": "2026-12-30 21:58:01",
     "weeks_tracked": [
+      "2026-12-28",
       "2026-12-21",
       "2026-12-16",
       "2026-12-14",
@@ -62,160 +63,159 @@ window.COT_DATA = {
       "2026-01-27",
       "2026-01-20",
       "2026-01-13",
-      "2026-01-06",
-      "2025-12-30"
+      "2026-01-06"
     ],
     "total_assets_tracked": 15
   },
   "cot_indices": {
     "AUSTRALIAN DOLLAR": {
-      "net": -99527,
+      "net": -99802,
       "min52": -184828,
       "max52": 85644,
-      "idx52": 31.5,
+      "idx52": 31.4,
       "min3y": -184828,
       "max3y": 85644,
-      "idx3y": 31.5,
+      "idx3y": 31.4,
       "weeks": 110
     },
     "ETHER CASH SETTLED": {
-      "net": 1606,
+      "net": 3017,
       "min52": 436,
       "max52": 5281,
-      "idx52": 24.1,
+      "idx52": 53.3,
       "min3y": -1554,
       "max3y": 5281,
-      "idx3y": 46.2,
+      "idx3y": 66.9,
       "weeks": 110
     },
     "BITCOIN": {
-      "net": 739,
+      "net": 2523,
       "min52": -1075,
       "max52": 3904,
-      "idx52": 36.4,
+      "idx52": 72.3,
       "min3y": -2486,
       "max3y": 3904,
-      "idx3y": 50.5,
+      "idx3y": 78.4,
       "weeks": 110
     },
     "SO AFRICAN RAND": {
-      "net": -660,
-      "min52": -660,
+      "net": -880,
+      "min52": -880,
       "max52": 17200,
       "idx52": 0.0,
       "min3y": -3812,
-      "max3y": 29682,
-      "idx3y": 9.4,
+      "max3y": 29436,
+      "idx3y": 8.8,
       "weeks": 110
     },
     "NZ DOLLAR": {
-      "net": -45021,
+      "net": -43524,
       "min52": -65189,
       "max52": 10518,
-      "idx52": 26.6,
+      "idx52": 28.6,
       "min3y": -65189,
       "max3y": 10518,
-      "idx3y": 26.6,
+      "idx3y": 28.6,
       "weeks": 110
     },
     "BRAZILIAN REAL": {
-      "net": 20488,
+      "net": 16671,
       "min52": 16486,
       "max52": 72813,
-      "idx52": 7.1,
+      "idx52": 0.3,
       "min3y": -38494,
       "max3y": 82558,
-      "idx3y": 48.7,
-      "weeks": 110
-    },
-    "EURO FX": {
-      "net": -83079,
-      "min52": -157791,
-      "max52": 180305,
-      "idx52": 22.1,
-      "min3y": -157791,
-      "max3y": 180305,
-      "idx3y": 22.1,
+      "idx3y": 45.6,
       "weeks": 110
     },
     "SILVER": {
-      "net": 11837,
-      "min52": 11837,
+      "net": 11237,
+      "min52": 11237,
       "max52": 32060,
       "idx52": 0.0,
-      "min3y": 11837,
+      "min3y": 11237,
       "max3y": 67174,
       "idx3y": 0.0,
       "weeks": 110
     },
     "GOLD": {
-      "net": 169813,
+      "net": 166059,
       "min52": 151238,
       "max52": 251238,
-      "idx52": 18.6,
+      "idx52": 14.8,
       "min3y": 151238,
       "max3y": 302508,
-      "idx3y": 12.3,
+      "idx3y": 9.8,
       "weeks": 110
     },
     "CANADIAN DOLLAR": {
-      "net": -138684,
+      "net": -141473,
       "min52": -179095,
       "max52": 36159,
-      "idx52": 18.8,
+      "idx52": 17.5,
       "min3y": -182055,
       "max3y": 36159,
-      "idx3y": 19.9,
+      "idx3y": 18.6,
       "weeks": 110
     },
     "SWISS FRANC": {
-      "net": -21578,
+      "net": -20361,
       "min52": -43392,
       "max52": -4035,
-      "idx52": 55.4,
+      "idx52": 58.5,
       "min3y": -44198,
       "max3y": -4035,
-      "idx3y": 56.3,
+      "idx3y": 59.4,
       "weeks": 110
     },
     "MEXICAN PESO": {
-      "net": -25755,
+      "net": -24062,
       "min52": -25755,
-      "max52": 109301,
-      "idx52": 0.0,
+      "max52": 107153,
+      "idx52": 1.3,
       "min3y": -25755,
       "max3y": 109301,
-      "idx3y": 0.0,
+      "idx3y": 1.3,
       "weeks": 110
     },
     "BRITISH POUND": {
-      "net": -20938,
+      "net": -8437,
       "min52": -106964,
-      "max52": -10105,
-      "idx52": 88.8,
+      "max52": -8437,
+      "idx52": 100.0,
       "min3y": -106964,
       "max3y": 51634,
-      "idx3y": 54.2,
+      "idx3y": 62.1,
       "weeks": 110
     },
     "JAPANESE YEN": {
-      "net": 17512,
+      "net": 466,
       "min52": -163412,
       "max52": 139718,
-      "idx52": 59.7,
+      "idx52": 54.1,
       "min3y": -163412,
       "max3y": 179212,
-      "idx3y": 52.8,
+      "idx3y": 47.8,
       "weeks": 110
     },
     "USD INDEX": {
-      "net": 18371,
+      "net": 17927,
       "min52": -6418,
       "max52": 22499,
-      "idx52": 85.7,
+      "idx52": 84.2,
       "min3y": -16347,
       "max3y": 22499,
-      "idx3y": 89.4,
+      "idx3y": 88.2,
+      "weeks": 110
+    },
+    "EURO FX": {
+      "net": -85679,
+      "min52": -157791,
+      "max52": 180305,
+      "idx52": 21.3,
+      "min3y": -157791,
+      "max3y": 180305,
+      "idx3y": 21.3,
       "weeks": 110
     }
   },
@@ -229,24 +229,43 @@ window.COT_DATA = {
       "market_name": "GOLD - COMMODITY EXCHANGE INC.",
       "cftc_code": "088691",
       "commodity_group": "NATURAL RESOURCES",
-      "latest_date": "2026-12-21",
-      "net_position": 169813,
-      "prev_net_position": 168557,
-      "weekly_change": 1256,
-      "change_noncomm_long": 2193,
-      "change_noncomm_short": 937,
+      "latest_date": "2026-12-28",
+      "net_position": 166059,
+      "prev_net_position": 169813,
+      "weekly_change": -3754,
+      "change_noncomm_long": -7749,
+      "change_noncomm_short": -3995,
       "min_52w": 151238,
       "max_52w": 251238,
-      "cot_index_52w": 18.6,
-      "cot_index_3y": 12.3,
+      "cot_index_52w": 14.8,
+      "cot_index_3y": 9.8,
       "bias": "BULLISH",
       "intensity": "STRONG",
-      "flow": "ACCUMULATING LONG (สถาบันเร่งซื้อสะสม)",
-      "tactical_state": "TREND CONTINUATION",
-      "latest_long": 219516,
-      "latest_short": 49703,
-      "open_interest": 370718,
+      "flow": "PROFIT-TAKING (สถาบันเริ่มรินปิดทำกำไร)",
+      "tactical_state": "PULLBACK RISK",
+      "latest_long": 211767,
+      "latest_short": 45708,
+      "open_interest": 370175,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 370175,
+        "change_open_interest": -543,
+        "noncomm_long": 211767,
+        "noncomm_short": 45708,
+        "noncomm_spread": 58572,
+        "noncomm_net": 166059,
+        "change_noncomm_long": -7749,
+        "change_noncomm_short": -3995,
+        "comm_long": 56770,
+        "comm_short": 246755,
+        "comm_net": -189985,
+        "change_comm_long": 3095,
+        "change_comm_short": 883,
+        "nonrept_long": 43066,
+        "nonrept_short": 19140,
+        "nonrept_net": 23926
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 370718,
         "change_open_interest": 5397,
@@ -265,32 +284,7 @@ window.COT_DATA = {
         "nonrept_short": 19772,
         "nonrept_net": 22384
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 365321,
-        "change_open_interest": 501,
-        "noncomm_long": 217323,
-        "noncomm_short": 48766,
-        "noncomm_spread": 55748,
-        "noncomm_net": 168557,
-        "change_noncomm_long": 522,
-        "change_noncomm_short": -322,
-        "comm_long": 50879,
-        "comm_short": 241254,
-        "comm_net": -190375,
-        "change_comm_long": 967,
-        "change_comm_short": 1949,
-        "nonrept_long": 41371,
-        "nonrept_short": 19553,
-        "nonrept_net": 21818
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": 227632,
-          "long": 274435,
-          "short": 46803
-        },
         {
           "date": "2026-01-13",
           "net": 251238,
@@ -596,9 +590,25 @@ window.COT_DATA = {
           "net": 169813,
           "long": 219516,
           "short": 49703
+        },
+        {
+          "date": "2026-12-28",
+          "net": 166059,
+          "long": 211767,
+          "short": 45708
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 166059,
+          "noncomm_chg": -3754,
+          "comm_net": -189985,
+          "comm_chg": 2212,
+          "nonrept_net": 23926,
+          "nonrept_chg": 1542,
+          "cot_idx": 14.8
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 169813,
@@ -628,19 +638,19 @@ window.COT_DATA = {
           "nonrept_net": 21680,
           "nonrept_chg": 677,
           "cot_idx": 16.5
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 160260,
-          "noncomm_chg": 9022,
-          "comm_net": -181263,
-          "comm_chg": -9673,
-          "nonrept_net": 21003,
-          "nonrept_chg": 651,
-          "cot_idx": 9.0
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 166059,
+          "noncomm_chg": -3754,
+          "comm_net": -189985,
+          "comm_chg": 2212,
+          "nonrept_net": 23926,
+          "nonrept_chg": 1542,
+          "cot_idx": 14.8
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 169813,
@@ -1150,19 +1160,953 @@ window.COT_DATA = {
           "nonrept_net": 45868,
           "nonrept_chg": 1465,
           "cot_idx": 63.7
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 227632,
-          "noncomm_chg": -3541,
-          "comm_net": -272035,
-          "comm_chg": 3211,
-          "nonrept_net": 44403,
-          "nonrept_chg": 330,
-          "cot_idx": 47.0
         }
       ],
       "rank": 1
+    },
+    {
+      "code": "USD",
+      "name": "US Dollar Index",
+      "flag": "🇺🇸",
+      "contract": "USD INDEX",
+      "category": "Major FX",
+      "market_name": "USD INDEX - ICE FUTURES U.S.",
+      "cftc_code": "098662",
+      "commodity_group": "FINANCIAL INSTRUMENTS",
+      "latest_date": "2026-12-28",
+      "net_position": 17927,
+      "prev_net_position": 18371,
+      "weekly_change": -444,
+      "change_noncomm_long": -1254,
+      "change_noncomm_short": -810,
+      "min_52w": -6418,
+      "max_52w": 22499,
+      "cot_index_52w": 84.2,
+      "cot_index_3y": 88.2,
+      "bias": "BULLISH",
+      "intensity": "NEUTRAL",
+      "flow": "NEUTRAL FLOW (สถาบันดูเชิง)",
+      "tactical_state": "RANGING",
+      "latest_long": 31381,
+      "latest_short": 13454,
+      "open_interest": 49537,
+      "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 49537,
+        "change_open_interest": -806,
+        "noncomm_long": 31381,
+        "noncomm_short": 13454,
+        "noncomm_spread": 1840,
+        "noncomm_net": 17927,
+        "change_noncomm_long": -1254,
+        "change_noncomm_short": -810,
+        "comm_long": 12345,
+        "comm_short": 32302,
+        "comm_net": -19957,
+        "change_comm_long": 358,
+        "change_comm_short": 72,
+        "nonrept_long": 3971,
+        "nonrept_short": 1941,
+        "nonrept_net": 2030
+      },
+      "prev_raw_record": {
+        "date": "2026-12-21",
+        "open_interest": 50343,
+        "change_open_interest": -3527,
+        "noncomm_long": 32635,
+        "noncomm_short": 14264,
+        "noncomm_spread": 1971,
+        "noncomm_net": 18371,
+        "change_noncomm_long": -1404,
+        "change_noncomm_short": -2158,
+        "comm_long": 11987,
+        "comm_short": 32230,
+        "comm_net": -20243,
+        "change_comm_long": -2387,
+        "change_comm_short": -1670,
+        "nonrept_long": 3750,
+        "nonrept_short": 1878,
+        "nonrept_net": 1872
+      },
+      "series": [
+        {
+          "date": "2026-01-13",
+          "net": -3730,
+          "long": 17929,
+          "short": 21659
+        },
+        {
+          "date": "2026-01-20",
+          "net": -6418,
+          "long": 16003,
+          "short": 22421
+        },
+        {
+          "date": "2026-01-27",
+          "net": -4405,
+          "long": 17945,
+          "short": 22350
+        },
+        {
+          "date": "2026-02-03",
+          "net": -852,
+          "long": 16610,
+          "short": 17462
+        },
+        {
+          "date": "2026-02-10",
+          "net": -729,
+          "long": 16131,
+          "short": 16860
+        },
+        {
+          "date": "2026-02-17",
+          "net": 328,
+          "long": 15416,
+          "short": 15088
+        },
+        {
+          "date": "2026-02-24",
+          "net": -1789,
+          "long": 13295,
+          "short": 15084
+        },
+        {
+          "date": "2026-03-03",
+          "net": -4989,
+          "long": 15061,
+          "short": 20050
+        },
+        {
+          "date": "2026-03-10",
+          "net": -5882,
+          "long": 16384,
+          "short": 22266
+        },
+        {
+          "date": "2026-03-17",
+          "net": 3693,
+          "long": 21426,
+          "short": 17733
+        },
+        {
+          "date": "2026-03-24",
+          "net": 3617,
+          "long": 20457,
+          "short": 16840
+        },
+        {
+          "date": "2026-03-31",
+          "net": 3681,
+          "long": 21708,
+          "short": 18027
+        },
+        {
+          "date": "2026-04-07",
+          "net": 5511,
+          "long": 23084,
+          "short": 17573
+        },
+        {
+          "date": "2026-04-14",
+          "net": 5170,
+          "long": 18970,
+          "short": 13800
+        },
+        {
+          "date": "2026-04-21",
+          "net": 4983,
+          "long": 17617,
+          "short": 12634
+        },
+        {
+          "date": "2026-04-28",
+          "net": 4508,
+          "long": 17180,
+          "short": 12672
+        },
+        {
+          "date": "2026-05-05",
+          "net": 693,
+          "long": 17048,
+          "short": 16355
+        },
+        {
+          "date": "2026-05-12",
+          "net": 3187,
+          "long": 18912,
+          "short": 15725
+        },
+        {
+          "date": "2026-05-19",
+          "net": -479,
+          "long": 21403,
+          "short": 21882
+        },
+        {
+          "date": "2026-05-26",
+          "net": 850,
+          "long": 22732,
+          "short": 21882
+        },
+        {
+          "date": "2026-06-02",
+          "net": 3758,
+          "long": 24584,
+          "short": 20826
+        },
+        {
+          "date": "2026-06-09",
+          "net": 1384,
+          "long": 27908,
+          "short": 26524
+        },
+        {
+          "date": "2026-06-16",
+          "net": 13197,
+          "long": 31180,
+          "short": 17983
+        },
+        {
+          "date": "2026-06-23",
+          "net": 12928,
+          "long": 34278,
+          "short": 21350
+        },
+        {
+          "date": "2026-06-30",
+          "net": 13016,
+          "long": 32524,
+          "short": 19508
+        },
+        {
+          "date": "2026-07-07",
+          "net": 13269,
+          "long": 31921,
+          "short": 18652
+        },
+        {
+          "date": "2026-07-14",
+          "net": 13173,
+          "long": 31641,
+          "short": 18468
+        },
+        {
+          "date": "2026-07-21",
+          "net": 15614,
+          "long": 33270,
+          "short": 17656
+        },
+        {
+          "date": "2026-07-28",
+          "net": 17197,
+          "long": 35339,
+          "short": 18142
+        },
+        {
+          "date": "2026-08-04",
+          "net": 22499,
+          "long": 35247,
+          "short": 12748
+        },
+        {
+          "date": "2026-08-11",
+          "net": 21409,
+          "long": 32651,
+          "short": 11242
+        },
+        {
+          "date": "2026-08-18",
+          "net": 19079,
+          "long": 29582,
+          "short": 10503
+        },
+        {
+          "date": "2026-08-25",
+          "net": 18682,
+          "long": 29042,
+          "short": 10360
+        },
+        {
+          "date": "2026-09-01",
+          "net": 17025,
+          "long": 28240,
+          "short": 11215
+        },
+        {
+          "date": "2026-09-08",
+          "net": 17604,
+          "long": 28407,
+          "short": 10803
+        },
+        {
+          "date": "2026-09-15",
+          "net": 10593,
+          "long": 25971,
+          "short": 15378
+        },
+        {
+          "date": "2026-09-22",
+          "net": 10330,
+          "long": 27768,
+          "short": 17438
+        },
+        {
+          "date": "2026-09-29",
+          "net": 11881,
+          "long": 29742,
+          "short": 17861
+        },
+        {
+          "date": "2026-10-06",
+          "net": 12011,
+          "long": 30526,
+          "short": 18515
+        },
+        {
+          "date": "2026-10-13",
+          "net": 12919,
+          "long": 32596,
+          "short": 19677
+        },
+        {
+          "date": "2026-10-20",
+          "net": 15044,
+          "long": 32422,
+          "short": 17378
+        },
+        {
+          "date": "2026-10-27",
+          "net": 14121,
+          "long": 31254,
+          "short": 17133
+        },
+        {
+          "date": "2026-11-03",
+          "net": 14190,
+          "long": 33054,
+          "short": 18864
+        },
+        {
+          "date": "2026-11-10",
+          "net": 13813,
+          "long": 34776,
+          "short": 20963
+        },
+        {
+          "date": "2026-11-17",
+          "net": 13345,
+          "long": 36596,
+          "short": 23251
+        },
+        {
+          "date": "2026-11-24",
+          "net": 13151,
+          "long": 35336,
+          "short": 22185
+        },
+        {
+          "date": "2026-12-01",
+          "net": 12502,
+          "long": 33421,
+          "short": 20919
+        },
+        {
+          "date": "2026-12-08",
+          "net": 11746,
+          "long": 30770,
+          "short": 19024
+        },
+        {
+          "date": "2026-12-14",
+          "net": 17502,
+          "long": 33352,
+          "short": 15850
+        },
+        {
+          "date": "2026-12-16",
+          "net": 17617,
+          "long": 34039,
+          "short": 16422
+        },
+        {
+          "date": "2026-12-21",
+          "net": 18371,
+          "long": 32635,
+          "short": 14264
+        },
+        {
+          "date": "2026-12-28",
+          "net": 17927,
+          "long": 31381,
+          "short": 13454
+        }
+      ],
+      "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
+        {
+          "date": "2026-12-21",
+          "noncomm_net": 18371,
+          "noncomm_chg": 754,
+          "comm_net": -20243,
+          "comm_chg": -717,
+          "nonrept_net": 1872,
+          "nonrept_chg": -37,
+          "cot_idx": 85.7
+        },
+        {
+          "date": "2026-12-16",
+          "noncomm_net": 17617,
+          "noncomm_chg": 115,
+          "comm_net": -19526,
+          "comm_chg": 298,
+          "nonrept_net": 1909,
+          "nonrept_chg": -413,
+          "cot_idx": 83.1
+        },
+        {
+          "date": "2026-12-14",
+          "noncomm_net": 17502,
+          "noncomm_chg": 5756,
+          "comm_net": -19824,
+          "comm_chg": -6028,
+          "nonrept_net": 2322,
+          "nonrept_chg": 272,
+          "cot_idx": 82.7
+        }
+      ],
+      "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
+        {
+          "date": "2026-12-21",
+          "noncomm_net": 18371,
+          "noncomm_chg": 754,
+          "comm_net": -20243,
+          "comm_chg": -717,
+          "nonrept_net": 1872,
+          "nonrept_chg": -37,
+          "cot_idx": 85.7
+        },
+        {
+          "date": "2026-12-16",
+          "noncomm_net": 17617,
+          "noncomm_chg": 115,
+          "comm_net": -19526,
+          "comm_chg": 298,
+          "nonrept_net": 1909,
+          "nonrept_chg": -413,
+          "cot_idx": 83.1
+        },
+        {
+          "date": "2026-12-14",
+          "noncomm_net": 17502,
+          "noncomm_chg": 5756,
+          "comm_net": -19824,
+          "comm_chg": -6028,
+          "nonrept_net": 2322,
+          "nonrept_chg": 272,
+          "cot_idx": 82.7
+        },
+        {
+          "date": "2026-12-08",
+          "noncomm_net": 11746,
+          "noncomm_chg": -756,
+          "comm_net": -13796,
+          "comm_chg": 819,
+          "nonrept_net": 2050,
+          "nonrept_chg": -63,
+          "cot_idx": 62.8
+        },
+        {
+          "date": "2026-12-01",
+          "noncomm_net": 12502,
+          "noncomm_chg": -649,
+          "comm_net": -14615,
+          "comm_chg": 695,
+          "nonrept_net": 2113,
+          "nonrept_chg": -46,
+          "cot_idx": 72.5
+        },
+        {
+          "date": "2026-11-24",
+          "noncomm_net": 13151,
+          "noncomm_chg": -194,
+          "comm_net": -15310,
+          "comm_chg": 571,
+          "nonrept_net": 2159,
+          "nonrept_chg": -377,
+          "cot_idx": 75.9
+        },
+        {
+          "date": "2026-11-17",
+          "noncomm_net": 13345,
+          "noncomm_chg": -468,
+          "comm_net": -15881,
+          "comm_chg": 376,
+          "nonrept_net": 2536,
+          "nonrept_chg": 92,
+          "cot_idx": 76.4
+        },
+        {
+          "date": "2026-11-10",
+          "noncomm_net": 13813,
+          "noncomm_chg": -377,
+          "comm_net": -16257,
+          "comm_chg": 157,
+          "nonrept_net": 2444,
+          "nonrept_chg": 220,
+          "cot_idx": 77.6
+        },
+        {
+          "date": "2026-11-03",
+          "noncomm_net": 14190,
+          "noncomm_chg": 69,
+          "comm_net": -16414,
+          "comm_chg": -326,
+          "nonrept_net": 2224,
+          "nonrept_chg": 257,
+          "cot_idx": 78.6
+        },
+        {
+          "date": "2026-10-27",
+          "noncomm_net": 14121,
+          "noncomm_chg": -923,
+          "comm_net": -16088,
+          "comm_chg": 926,
+          "nonrept_net": 1967,
+          "nonrept_chg": -3,
+          "cot_idx": 78.4
+        },
+        {
+          "date": "2026-10-20",
+          "noncomm_net": 15044,
+          "noncomm_chg": 2125,
+          "comm_net": -17014,
+          "comm_chg": -2186,
+          "nonrept_net": 1970,
+          "nonrept_chg": 61,
+          "cot_idx": 80.8
+        },
+        {
+          "date": "2026-10-13",
+          "noncomm_net": 12919,
+          "noncomm_chg": 908,
+          "comm_net": -14828,
+          "comm_chg": -557,
+          "nonrept_net": 1909,
+          "nonrept_chg": -351,
+          "cot_idx": 75.3
+        },
+        {
+          "date": "2026-10-06",
+          "noncomm_net": 12011,
+          "noncomm_chg": 130,
+          "comm_net": -14271,
+          "comm_chg": -397,
+          "nonrept_net": 2260,
+          "nonrept_chg": 267,
+          "cot_idx": 73.0
+        },
+        {
+          "date": "2026-09-29",
+          "noncomm_net": 11881,
+          "noncomm_chg": 1551,
+          "comm_net": -13874,
+          "comm_chg": -1707,
+          "nonrept_net": 1993,
+          "nonrept_chg": 156,
+          "cot_idx": 72.7
+        },
+        {
+          "date": "2026-09-22",
+          "noncomm_net": 10330,
+          "noncomm_chg": -263,
+          "comm_net": -12167,
+          "comm_chg": 67,
+          "nonrept_net": 1837,
+          "nonrept_chg": 196,
+          "cot_idx": 68.7
+        },
+        {
+          "date": "2026-09-15",
+          "noncomm_net": 10593,
+          "noncomm_chg": -7011,
+          "comm_net": -12234,
+          "comm_chg": 6954,
+          "nonrept_net": 1641,
+          "nonrept_chg": 57,
+          "cot_idx": 69.4
+        },
+        {
+          "date": "2026-09-08",
+          "noncomm_net": 17604,
+          "noncomm_chg": 579,
+          "comm_net": -19188,
+          "comm_chg": -464,
+          "nonrept_net": 1584,
+          "nonrept_chg": -115,
+          "cot_idx": 87.4
+        },
+        {
+          "date": "2026-09-01",
+          "noncomm_net": 17025,
+          "noncomm_chg": -1657,
+          "comm_net": -18724,
+          "comm_chg": 1114,
+          "nonrept_net": 1699,
+          "nonrept_chg": 543,
+          "cot_idx": 85.9
+        },
+        {
+          "date": "2026-08-25",
+          "noncomm_net": 18682,
+          "noncomm_chg": -397,
+          "comm_net": -19838,
+          "comm_chg": 838,
+          "nonrept_net": 1156,
+          "nonrept_chg": -441,
+          "cot_idx": 90.2
+        },
+        {
+          "date": "2026-08-18",
+          "noncomm_net": 19079,
+          "noncomm_chg": -2330,
+          "comm_net": -20676,
+          "comm_chg": 2752,
+          "nonrept_net": 1597,
+          "nonrept_chg": -422,
+          "cot_idx": 91.2
+        },
+        {
+          "date": "2026-08-11",
+          "noncomm_net": 21409,
+          "noncomm_chg": -1090,
+          "comm_net": -23428,
+          "comm_chg": 1198,
+          "nonrept_net": 2019,
+          "nonrept_chg": -108,
+          "cot_idx": 97.2
+        },
+        {
+          "date": "2026-08-04",
+          "noncomm_net": 22499,
+          "noncomm_chg": 5302,
+          "comm_net": -24626,
+          "comm_chg": -4519,
+          "nonrept_net": 2127,
+          "nonrept_chg": -783,
+          "cot_idx": 100.0
+        },
+        {
+          "date": "2026-07-28",
+          "noncomm_net": 17197,
+          "noncomm_chg": 1583,
+          "comm_net": -20107,
+          "comm_chg": -1760,
+          "nonrept_net": 2910,
+          "nonrept_chg": 177,
+          "cot_idx": 100.0
+        },
+        {
+          "date": "2026-07-21",
+          "noncomm_net": 15614,
+          "noncomm_chg": 2441,
+          "comm_net": -18347,
+          "comm_chg": -2513,
+          "nonrept_net": 2733,
+          "nonrept_chg": 72,
+          "cot_idx": 100.0
+        },
+        {
+          "date": "2026-07-14",
+          "noncomm_net": 13173,
+          "noncomm_chg": -96,
+          "comm_net": -15834,
+          "comm_chg": 404,
+          "nonrept_net": 2661,
+          "nonrept_chg": -308,
+          "cot_idx": 99.7
+        },
+        {
+          "date": "2026-07-07",
+          "noncomm_net": 13269,
+          "noncomm_chg": 253,
+          "comm_net": -16238,
+          "comm_chg": 16,
+          "nonrept_net": 2969,
+          "nonrept_chg": -269,
+          "cot_idx": 100.0
+        },
+        {
+          "date": "2026-06-30",
+          "noncomm_net": 13016,
+          "noncomm_chg": 88,
+          "comm_net": -16254,
+          "comm_chg": -8,
+          "nonrept_net": 3238,
+          "nonrept_chg": -80,
+          "cot_idx": 99.4
+        },
+        {
+          "date": "2026-06-23",
+          "noncomm_net": 12928,
+          "noncomm_chg": -269,
+          "comm_net": -16246,
+          "comm_chg": -1119,
+          "nonrept_net": 3318,
+          "nonrept_chg": 1388,
+          "cot_idx": 99.1
+        },
+        {
+          "date": "2026-06-16",
+          "noncomm_net": 13197,
+          "noncomm_chg": 11813,
+          "comm_net": -15127,
+          "comm_chg": -11528,
+          "nonrept_net": 1930,
+          "nonrept_chg": -285,
+          "cot_idx": 100.0
+        },
+        {
+          "date": "2026-06-09",
+          "noncomm_net": 1384,
+          "noncomm_chg": -2374,
+          "comm_net": -3599,
+          "comm_chg": 1803,
+          "nonrept_net": 2215,
+          "nonrept_chg": 571,
+          "cot_idx": 81.1
+        },
+        {
+          "date": "2026-06-02",
+          "noncomm_net": 3758,
+          "noncomm_chg": 2908,
+          "comm_net": -5402,
+          "comm_chg": -2989,
+          "nonrept_net": 1644,
+          "nonrept_chg": 81,
+          "cot_idx": 92.0
+        },
+        {
+          "date": "2026-05-26",
+          "noncomm_net": 850,
+          "noncomm_chg": 1329,
+          "comm_net": -2413,
+          "comm_chg": -862,
+          "nonrept_net": 1563,
+          "nonrept_chg": -467,
+          "cot_idx": 78.7
+        },
+        {
+          "date": "2026-05-19",
+          "noncomm_net": -479,
+          "noncomm_chg": -3666,
+          "comm_net": -1551,
+          "comm_chg": 3104,
+          "nonrept_net": 2030,
+          "nonrept_chg": 562,
+          "cot_idx": 72.6
+        },
+        {
+          "date": "2026-05-12",
+          "noncomm_net": 3187,
+          "noncomm_chg": 2494,
+          "comm_net": -4655,
+          "comm_chg": -3086,
+          "nonrept_net": 1468,
+          "nonrept_chg": 592,
+          "cot_idx": 89.4
+        },
+        {
+          "date": "2026-05-05",
+          "noncomm_net": 693,
+          "noncomm_chg": -3815,
+          "comm_net": -1569,
+          "comm_chg": 3835,
+          "nonrept_net": 876,
+          "nonrept_chg": -20,
+          "cot_idx": 78.0
+        },
+        {
+          "date": "2026-04-28",
+          "noncomm_net": 4508,
+          "noncomm_chg": -475,
+          "comm_net": -5404,
+          "comm_chg": 410,
+          "nonrept_net": 896,
+          "nonrept_chg": 65,
+          "cot_idx": 95.4
+        },
+        {
+          "date": "2026-04-21",
+          "noncomm_net": 4983,
+          "noncomm_chg": -187,
+          "comm_net": -5814,
+          "comm_chg": -409,
+          "nonrept_net": 831,
+          "nonrept_chg": 596,
+          "cot_idx": 97.6
+        },
+        {
+          "date": "2026-04-14",
+          "noncomm_net": 5170,
+          "noncomm_chg": -341,
+          "comm_net": -5405,
+          "comm_chg": 1270,
+          "nonrept_net": 235,
+          "nonrept_chg": -929,
+          "cot_idx": 98.4
+        },
+        {
+          "date": "2026-04-07",
+          "noncomm_net": 5511,
+          "noncomm_chg": 1830,
+          "comm_net": -6675,
+          "comm_chg": -1745,
+          "nonrept_net": 1164,
+          "nonrept_chg": -85,
+          "cot_idx": 100.0
+        },
+        {
+          "date": "2026-03-31",
+          "noncomm_net": 3681,
+          "noncomm_chg": 64,
+          "comm_net": -4930,
+          "comm_chg": -315,
+          "nonrept_net": 1249,
+          "nonrept_chg": 251,
+          "cot_idx": 99.9
+        },
+        {
+          "date": "2026-03-24",
+          "noncomm_net": 3617,
+          "noncomm_chg": -76,
+          "comm_net": -4615,
+          "comm_chg": 342,
+          "nonrept_net": 998,
+          "nonrept_chg": -266,
+          "cot_idx": 85.4
+        },
+        {
+          "date": "2026-03-17",
+          "noncomm_net": 3693,
+          "noncomm_chg": 9575,
+          "comm_net": -4957,
+          "comm_chg": -10206,
+          "nonrept_net": 1264,
+          "nonrept_chg": 631,
+          "cot_idx": 84.1
+        },
+        {
+          "date": "2026-03-10",
+          "noncomm_net": -5882,
+          "noncomm_chg": -893,
+          "comm_net": 5249,
+          "comm_chg": 26,
+          "nonrept_net": 633,
+          "nonrept_chg": 867,
+          "cot_idx": 43.9
+        },
+        {
+          "date": "2026-03-03",
+          "noncomm_net": -4989,
+          "noncomm_chg": -3200,
+          "comm_net": 5223,
+          "comm_chg": 2641,
+          "nonrept_net": -234,
+          "nonrept_chg": 559,
+          "cot_idx": 34.2
+        },
+        {
+          "date": "2026-02-24",
+          "noncomm_net": -1789,
+          "noncomm_chg": -2117,
+          "comm_net": 2582,
+          "comm_chg": 1888,
+          "nonrept_net": -793,
+          "nonrept_chg": 229,
+          "cot_idx": 43.9
+        },
+        {
+          "date": "2026-02-17",
+          "noncomm_net": 328,
+          "noncomm_chg": 1057,
+          "comm_net": 694,
+          "comm_chg": -1423,
+          "nonrept_net": -1022,
+          "nonrept_chg": 366,
+          "cot_idx": 50.3
+        },
+        {
+          "date": "2026-02-10",
+          "noncomm_net": -729,
+          "noncomm_chg": 123,
+          "comm_net": 2117,
+          "comm_chg": 588,
+          "nonrept_net": -1388,
+          "nonrept_chg": -711,
+          "cot_idx": 47.1
+        },
+        {
+          "date": "2026-02-03",
+          "noncomm_net": -852,
+          "noncomm_chg": 3553,
+          "comm_net": 1529,
+          "comm_chg": -3558,
+          "nonrept_net": -677,
+          "nonrept_chg": 5,
+          "cot_idx": 46.7
+        },
+        {
+          "date": "2026-01-27",
+          "noncomm_net": -4405,
+          "noncomm_chg": 2013,
+          "comm_net": 5087,
+          "comm_chg": -1218,
+          "nonrept_net": -682,
+          "nonrept_chg": -795,
+          "cot_idx": 36.0
+        },
+        {
+          "date": "2026-01-20",
+          "noncomm_net": -6418,
+          "noncomm_chg": -2688,
+          "comm_net": 6305,
+          "comm_chg": 2566,
+          "nonrept_net": 113,
+          "nonrept_chg": 122,
+          "cot_idx": 29.9
+        },
+        {
+          "date": "2026-01-13",
+          "noncomm_net": -3730,
+          "noncomm_chg": 101,
+          "comm_net": 3739,
+          "comm_chg": -659,
+          "nonrept_net": -9,
+          "nonrept_chg": 558,
+          "cot_idx": 38.0
+        }
+      ],
+      "rank": 2
     },
     {
       "code": "BRL",
@@ -1173,24 +2117,43 @@ window.COT_DATA = {
       "market_name": "BRAZILIAN REAL - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "102741",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": 20488,
-      "prev_net_position": 18230,
-      "weekly_change": 2258,
-      "change_noncomm_long": -2258,
-      "change_noncomm_short": -4516,
+      "latest_date": "2026-12-28",
+      "net_position": 16671,
+      "prev_net_position": 20488,
+      "weekly_change": -3817,
+      "change_noncomm_long": 2852,
+      "change_noncomm_short": 6669,
       "min_52w": 16486,
       "max_52w": 72813,
-      "cot_index_52w": 7.1,
-      "cot_index_3y": 48.7,
+      "cot_index_52w": 0.3,
+      "cot_index_3y": 45.6,
       "bias": "BULLISH",
-      "intensity": "MODERATE",
-      "flow": "ACCUMULATING LONG (สถาบันเร่งซื้อสะสม)",
-      "tactical_state": "TREND CONTINUATION",
-      "latest_long": 52295,
-      "latest_short": 31807,
-      "open_interest": 84808,
+      "intensity": "NEUTRAL",
+      "flow": "NEUTRAL FLOW (สถาบันดูเชิง)",
+      "tactical_state": "RANGING",
+      "latest_long": 55147,
+      "latest_short": 38476,
+      "open_interest": 93212,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 93212,
+        "change_open_interest": 8404,
+        "noncomm_long": 55147,
+        "noncomm_short": 38476,
+        "noncomm_spread": 7090,
+        "noncomm_net": 16671,
+        "change_noncomm_long": 2852,
+        "change_noncomm_short": 6669,
+        "comm_long": 26921,
+        "comm_short": 45596,
+        "comm_net": -18675,
+        "change_comm_long": 4885,
+        "change_comm_short": 1567,
+        "nonrept_long": 4054,
+        "nonrept_short": 2050,
+        "nonrept_net": 2004
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 84808,
         "change_open_interest": 1815,
@@ -1209,32 +2172,7 @@ window.COT_DATA = {
         "nonrept_short": 2353,
         "nonrept_net": 1505
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 82993,
-        "change_open_interest": 4275,
-        "noncomm_long": 54553,
-        "noncomm_short": 36323,
-        "noncomm_spread": 1022,
-        "noncomm_net": 18230,
-        "change_noncomm_long": 3756,
-        "change_noncomm_short": 3369,
-        "comm_long": 23663,
-        "comm_short": 43285,
-        "comm_net": -19622,
-        "change_comm_long": -29,
-        "change_comm_short": 289,
-        "nonrept_long": 3755,
-        "nonrept_short": 2363,
-        "nonrept_net": 1392
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": 17617,
-          "long": 48051,
-          "short": 30434
-        },
         {
           "date": "2026-01-13",
           "net": 17874,
@@ -1540,9 +2478,25 @@ window.COT_DATA = {
           "net": 20488,
           "long": 52295,
           "short": 31807
+        },
+        {
+          "date": "2026-12-28",
+          "net": 16671,
+          "long": 55147,
+          "short": 38476
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 16671,
+          "noncomm_chg": -3817,
+          "comm_net": -18675,
+          "comm_chg": 3318,
+          "nonrept_net": 2004,
+          "nonrept_chg": 499,
+          "cot_idx": 0.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 20488,
@@ -1572,19 +2526,19 @@ window.COT_DATA = {
           "nonrept_net": 1461,
           "nonrept_chg": -378,
           "cot_idx": 2.4
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 16486,
-          "noncomm_chg": -25938,
-          "comm_net": -18325,
-          "comm_chg": 25950,
-          "nonrept_net": 1839,
-          "nonrept_chg": -12,
-          "cot_idx": 0.0
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 16671,
+          "noncomm_chg": -3817,
+          "comm_net": -18675,
+          "comm_chg": 3318,
+          "nonrept_net": 2004,
+          "nonrept_chg": 499,
+          "cot_idx": 0.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 20488,
@@ -2094,1907 +3048,9 @@ window.COT_DATA = {
           "nonrept_net": 3129,
           "nonrept_chg": 448,
           "cot_idx": 46.6
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 17617,
-          "noncomm_chg": -24492,
-          "comm_net": -20298,
-          "comm_chg": 24660,
-          "nonrept_net": 2681,
-          "nonrept_chg": -168,
-          "cot_idx": 46.4
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "code": "USD",
-      "name": "US Dollar Index",
-      "flag": "🇺🇸",
-      "contract": "USD INDEX",
-      "category": "Major FX",
-      "market_name": "USD INDEX - ICE FUTURES U.S.",
-      "cftc_code": "098662",
-      "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": 18371,
-      "prev_net_position": 17617,
-      "weekly_change": 754,
-      "change_noncomm_long": -1404,
-      "change_noncomm_short": -2158,
-      "min_52w": -6418,
-      "max_52w": 22499,
-      "cot_index_52w": 85.7,
-      "cot_index_3y": 89.4,
-      "bias": "BULLISH",
-      "intensity": "NEUTRAL",
-      "flow": "ACCUMULATING LONG (สถาบันเร่งซื้อสะสม)",
-      "tactical_state": "TREND CONTINUATION",
-      "latest_long": 32635,
-      "latest_short": 14264,
-      "open_interest": 50343,
-      "raw_record": {
-        "date": "2026-12-21",
-        "open_interest": 50343,
-        "change_open_interest": -3527,
-        "noncomm_long": 32635,
-        "noncomm_short": 14264,
-        "noncomm_spread": 1971,
-        "noncomm_net": 18371,
-        "change_noncomm_long": -1404,
-        "change_noncomm_short": -2158,
-        "comm_long": 11987,
-        "comm_short": 32230,
-        "comm_net": -20243,
-        "change_comm_long": -2387,
-        "change_comm_short": -1670,
-        "nonrept_long": 3750,
-        "nonrept_short": 1878,
-        "nonrept_net": 1872
-      },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 53870,
-        "change_open_interest": 871,
-        "noncomm_long": 34039,
-        "noncomm_short": 16422,
-        "noncomm_spread": 1805,
-        "noncomm_net": 17617,
-        "change_noncomm_long": 687,
-        "change_noncomm_short": 572,
-        "comm_long": 14374,
-        "comm_short": 33900,
-        "comm_net": -19526,
-        "change_comm_long": 68,
-        "change_comm_short": -230,
-        "nonrept_long": 3652,
-        "nonrept_short": 1743,
-        "nonrept_net": 1909
-      },
-      "series": [
-        {
-          "date": "2026-01-06",
-          "net": -3831,
-          "long": 17671,
-          "short": 21502
-        },
-        {
-          "date": "2026-01-13",
-          "net": -3730,
-          "long": 17929,
-          "short": 21659
-        },
-        {
-          "date": "2026-01-20",
-          "net": -6418,
-          "long": 16003,
-          "short": 22421
-        },
-        {
-          "date": "2026-01-27",
-          "net": -4405,
-          "long": 17945,
-          "short": 22350
-        },
-        {
-          "date": "2026-02-03",
-          "net": -852,
-          "long": 16610,
-          "short": 17462
-        },
-        {
-          "date": "2026-02-10",
-          "net": -729,
-          "long": 16131,
-          "short": 16860
-        },
-        {
-          "date": "2026-02-17",
-          "net": 328,
-          "long": 15416,
-          "short": 15088
-        },
-        {
-          "date": "2026-02-24",
-          "net": -1789,
-          "long": 13295,
-          "short": 15084
-        },
-        {
-          "date": "2026-03-03",
-          "net": -4989,
-          "long": 15061,
-          "short": 20050
-        },
-        {
-          "date": "2026-03-10",
-          "net": -5882,
-          "long": 16384,
-          "short": 22266
-        },
-        {
-          "date": "2026-03-17",
-          "net": 3693,
-          "long": 21426,
-          "short": 17733
-        },
-        {
-          "date": "2026-03-24",
-          "net": 3617,
-          "long": 20457,
-          "short": 16840
-        },
-        {
-          "date": "2026-03-31",
-          "net": 3681,
-          "long": 21708,
-          "short": 18027
-        },
-        {
-          "date": "2026-04-07",
-          "net": 5511,
-          "long": 23084,
-          "short": 17573
-        },
-        {
-          "date": "2026-04-14",
-          "net": 5170,
-          "long": 18970,
-          "short": 13800
-        },
-        {
-          "date": "2026-04-21",
-          "net": 4983,
-          "long": 17617,
-          "short": 12634
-        },
-        {
-          "date": "2026-04-28",
-          "net": 4508,
-          "long": 17180,
-          "short": 12672
-        },
-        {
-          "date": "2026-05-05",
-          "net": 693,
-          "long": 17048,
-          "short": 16355
-        },
-        {
-          "date": "2026-05-12",
-          "net": 3187,
-          "long": 18912,
-          "short": 15725
-        },
-        {
-          "date": "2026-05-19",
-          "net": -479,
-          "long": 21403,
-          "short": 21882
-        },
-        {
-          "date": "2026-05-26",
-          "net": 850,
-          "long": 22732,
-          "short": 21882
-        },
-        {
-          "date": "2026-06-02",
-          "net": 3758,
-          "long": 24584,
-          "short": 20826
-        },
-        {
-          "date": "2026-06-09",
-          "net": 1384,
-          "long": 27908,
-          "short": 26524
-        },
-        {
-          "date": "2026-06-16",
-          "net": 13197,
-          "long": 31180,
-          "short": 17983
-        },
-        {
-          "date": "2026-06-23",
-          "net": 12928,
-          "long": 34278,
-          "short": 21350
-        },
-        {
-          "date": "2026-06-30",
-          "net": 13016,
-          "long": 32524,
-          "short": 19508
-        },
-        {
-          "date": "2026-07-07",
-          "net": 13269,
-          "long": 31921,
-          "short": 18652
-        },
-        {
-          "date": "2026-07-14",
-          "net": 13173,
-          "long": 31641,
-          "short": 18468
-        },
-        {
-          "date": "2026-07-21",
-          "net": 15614,
-          "long": 33270,
-          "short": 17656
-        },
-        {
-          "date": "2026-07-28",
-          "net": 17197,
-          "long": 35339,
-          "short": 18142
-        },
-        {
-          "date": "2026-08-04",
-          "net": 22499,
-          "long": 35247,
-          "short": 12748
-        },
-        {
-          "date": "2026-08-11",
-          "net": 21409,
-          "long": 32651,
-          "short": 11242
-        },
-        {
-          "date": "2026-08-18",
-          "net": 19079,
-          "long": 29582,
-          "short": 10503
-        },
-        {
-          "date": "2026-08-25",
-          "net": 18682,
-          "long": 29042,
-          "short": 10360
-        },
-        {
-          "date": "2026-09-01",
-          "net": 17025,
-          "long": 28240,
-          "short": 11215
-        },
-        {
-          "date": "2026-09-08",
-          "net": 17604,
-          "long": 28407,
-          "short": 10803
-        },
-        {
-          "date": "2026-09-15",
-          "net": 10593,
-          "long": 25971,
-          "short": 15378
-        },
-        {
-          "date": "2026-09-22",
-          "net": 10330,
-          "long": 27768,
-          "short": 17438
-        },
-        {
-          "date": "2026-09-29",
-          "net": 11881,
-          "long": 29742,
-          "short": 17861
-        },
-        {
-          "date": "2026-10-06",
-          "net": 12011,
-          "long": 30526,
-          "short": 18515
-        },
-        {
-          "date": "2026-10-13",
-          "net": 12919,
-          "long": 32596,
-          "short": 19677
-        },
-        {
-          "date": "2026-10-20",
-          "net": 15044,
-          "long": 32422,
-          "short": 17378
-        },
-        {
-          "date": "2026-10-27",
-          "net": 14121,
-          "long": 31254,
-          "short": 17133
-        },
-        {
-          "date": "2026-11-03",
-          "net": 14190,
-          "long": 33054,
-          "short": 18864
-        },
-        {
-          "date": "2026-11-10",
-          "net": 13813,
-          "long": 34776,
-          "short": 20963
-        },
-        {
-          "date": "2026-11-17",
-          "net": 13345,
-          "long": 36596,
-          "short": 23251
-        },
-        {
-          "date": "2026-11-24",
-          "net": 13151,
-          "long": 35336,
-          "short": 22185
-        },
-        {
-          "date": "2026-12-01",
-          "net": 12502,
-          "long": 33421,
-          "short": 20919
-        },
-        {
-          "date": "2026-12-08",
-          "net": 11746,
-          "long": 30770,
-          "short": 19024
-        },
-        {
-          "date": "2026-12-14",
-          "net": 17502,
-          "long": 33352,
-          "short": 15850
-        },
-        {
-          "date": "2026-12-16",
-          "net": 17617,
-          "long": 34039,
-          "short": 16422
-        },
-        {
-          "date": "2026-12-21",
-          "net": 18371,
-          "long": 32635,
-          "short": 14264
-        }
-      ],
-      "weekly_changes_4w": [
-        {
-          "date": "2026-12-21",
-          "noncomm_net": 18371,
-          "noncomm_chg": 754,
-          "comm_net": -20243,
-          "comm_chg": -717,
-          "nonrept_net": 1872,
-          "nonrept_chg": -37,
-          "cot_idx": 85.7
-        },
-        {
-          "date": "2026-12-16",
-          "noncomm_net": 17617,
-          "noncomm_chg": 115,
-          "comm_net": -19526,
-          "comm_chg": 298,
-          "nonrept_net": 1909,
-          "nonrept_chg": -413,
-          "cot_idx": 83.1
-        },
-        {
-          "date": "2026-12-14",
-          "noncomm_net": 17502,
-          "noncomm_chg": 5756,
-          "comm_net": -19824,
-          "comm_chg": -6028,
-          "nonrept_net": 2322,
-          "nonrept_chg": 272,
-          "cot_idx": 82.7
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 11746,
-          "noncomm_chg": -756,
-          "comm_net": -13796,
-          "comm_chg": 819,
-          "nonrept_net": 2050,
-          "nonrept_chg": -63,
-          "cot_idx": 62.8
-        }
-      ],
-      "weekly_changes_52w": [
-        {
-          "date": "2026-12-21",
-          "noncomm_net": 18371,
-          "noncomm_chg": 754,
-          "comm_net": -20243,
-          "comm_chg": -717,
-          "nonrept_net": 1872,
-          "nonrept_chg": -37,
-          "cot_idx": 85.7
-        },
-        {
-          "date": "2026-12-16",
-          "noncomm_net": 17617,
-          "noncomm_chg": 115,
-          "comm_net": -19526,
-          "comm_chg": 298,
-          "nonrept_net": 1909,
-          "nonrept_chg": -413,
-          "cot_idx": 83.1
-        },
-        {
-          "date": "2026-12-14",
-          "noncomm_net": 17502,
-          "noncomm_chg": 5756,
-          "comm_net": -19824,
-          "comm_chg": -6028,
-          "nonrept_net": 2322,
-          "nonrept_chg": 272,
-          "cot_idx": 82.7
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 11746,
-          "noncomm_chg": -756,
-          "comm_net": -13796,
-          "comm_chg": 819,
-          "nonrept_net": 2050,
-          "nonrept_chg": -63,
-          "cot_idx": 62.8
-        },
-        {
-          "date": "2026-12-01",
-          "noncomm_net": 12502,
-          "noncomm_chg": -649,
-          "comm_net": -14615,
-          "comm_chg": 695,
-          "nonrept_net": 2113,
-          "nonrept_chg": -46,
-          "cot_idx": 72.5
-        },
-        {
-          "date": "2026-11-24",
-          "noncomm_net": 13151,
-          "noncomm_chg": -194,
-          "comm_net": -15310,
-          "comm_chg": 571,
-          "nonrept_net": 2159,
-          "nonrept_chg": -377,
-          "cot_idx": 75.9
-        },
-        {
-          "date": "2026-11-17",
-          "noncomm_net": 13345,
-          "noncomm_chg": -468,
-          "comm_net": -15881,
-          "comm_chg": 376,
-          "nonrept_net": 2536,
-          "nonrept_chg": 92,
-          "cot_idx": 76.4
-        },
-        {
-          "date": "2026-11-10",
-          "noncomm_net": 13813,
-          "noncomm_chg": -377,
-          "comm_net": -16257,
-          "comm_chg": 157,
-          "nonrept_net": 2444,
-          "nonrept_chg": 220,
-          "cot_idx": 77.6
-        },
-        {
-          "date": "2026-11-03",
-          "noncomm_net": 14190,
-          "noncomm_chg": 69,
-          "comm_net": -16414,
-          "comm_chg": -326,
-          "nonrept_net": 2224,
-          "nonrept_chg": 257,
-          "cot_idx": 78.6
-        },
-        {
-          "date": "2026-10-27",
-          "noncomm_net": 14121,
-          "noncomm_chg": -923,
-          "comm_net": -16088,
-          "comm_chg": 926,
-          "nonrept_net": 1967,
-          "nonrept_chg": -3,
-          "cot_idx": 78.4
-        },
-        {
-          "date": "2026-10-20",
-          "noncomm_net": 15044,
-          "noncomm_chg": 2125,
-          "comm_net": -17014,
-          "comm_chg": -2186,
-          "nonrept_net": 1970,
-          "nonrept_chg": 61,
-          "cot_idx": 80.8
-        },
-        {
-          "date": "2026-10-13",
-          "noncomm_net": 12919,
-          "noncomm_chg": 908,
-          "comm_net": -14828,
-          "comm_chg": -557,
-          "nonrept_net": 1909,
-          "nonrept_chg": -351,
-          "cot_idx": 75.3
-        },
-        {
-          "date": "2026-10-06",
-          "noncomm_net": 12011,
-          "noncomm_chg": 130,
-          "comm_net": -14271,
-          "comm_chg": -397,
-          "nonrept_net": 2260,
-          "nonrept_chg": 267,
-          "cot_idx": 73.0
-        },
-        {
-          "date": "2026-09-29",
-          "noncomm_net": 11881,
-          "noncomm_chg": 1551,
-          "comm_net": -13874,
-          "comm_chg": -1707,
-          "nonrept_net": 1993,
-          "nonrept_chg": 156,
-          "cot_idx": 72.7
-        },
-        {
-          "date": "2026-09-22",
-          "noncomm_net": 10330,
-          "noncomm_chg": -263,
-          "comm_net": -12167,
-          "comm_chg": 67,
-          "nonrept_net": 1837,
-          "nonrept_chg": 196,
-          "cot_idx": 68.7
-        },
-        {
-          "date": "2026-09-15",
-          "noncomm_net": 10593,
-          "noncomm_chg": -7011,
-          "comm_net": -12234,
-          "comm_chg": 6954,
-          "nonrept_net": 1641,
-          "nonrept_chg": 57,
-          "cot_idx": 69.4
-        },
-        {
-          "date": "2026-09-08",
-          "noncomm_net": 17604,
-          "noncomm_chg": 579,
-          "comm_net": -19188,
-          "comm_chg": -464,
-          "nonrept_net": 1584,
-          "nonrept_chg": -115,
-          "cot_idx": 87.4
-        },
-        {
-          "date": "2026-09-01",
-          "noncomm_net": 17025,
-          "noncomm_chg": -1657,
-          "comm_net": -18724,
-          "comm_chg": 1114,
-          "nonrept_net": 1699,
-          "nonrept_chg": 543,
-          "cot_idx": 85.9
-        },
-        {
-          "date": "2026-08-25",
-          "noncomm_net": 18682,
-          "noncomm_chg": -397,
-          "comm_net": -19838,
-          "comm_chg": 838,
-          "nonrept_net": 1156,
-          "nonrept_chg": -441,
-          "cot_idx": 90.2
-        },
-        {
-          "date": "2026-08-18",
-          "noncomm_net": 19079,
-          "noncomm_chg": -2330,
-          "comm_net": -20676,
-          "comm_chg": 2752,
-          "nonrept_net": 1597,
-          "nonrept_chg": -422,
-          "cot_idx": 91.2
-        },
-        {
-          "date": "2026-08-11",
-          "noncomm_net": 21409,
-          "noncomm_chg": -1090,
-          "comm_net": -23428,
-          "comm_chg": 1198,
-          "nonrept_net": 2019,
-          "nonrept_chg": -108,
-          "cot_idx": 97.2
-        },
-        {
-          "date": "2026-08-04",
-          "noncomm_net": 22499,
-          "noncomm_chg": 5302,
-          "comm_net": -24626,
-          "comm_chg": -4519,
-          "nonrept_net": 2127,
-          "nonrept_chg": -783,
-          "cot_idx": 100.0
-        },
-        {
-          "date": "2026-07-28",
-          "noncomm_net": 17197,
-          "noncomm_chg": 1583,
-          "comm_net": -20107,
-          "comm_chg": -1760,
-          "nonrept_net": 2910,
-          "nonrept_chg": 177,
-          "cot_idx": 100.0
-        },
-        {
-          "date": "2026-07-21",
-          "noncomm_net": 15614,
-          "noncomm_chg": 2441,
-          "comm_net": -18347,
-          "comm_chg": -2513,
-          "nonrept_net": 2733,
-          "nonrept_chg": 72,
-          "cot_idx": 100.0
-        },
-        {
-          "date": "2026-07-14",
-          "noncomm_net": 13173,
-          "noncomm_chg": -96,
-          "comm_net": -15834,
-          "comm_chg": 404,
-          "nonrept_net": 2661,
-          "nonrept_chg": -308,
-          "cot_idx": 99.7
-        },
-        {
-          "date": "2026-07-07",
-          "noncomm_net": 13269,
-          "noncomm_chg": 253,
-          "comm_net": -16238,
-          "comm_chg": 16,
-          "nonrept_net": 2969,
-          "nonrept_chg": -269,
-          "cot_idx": 100.0
-        },
-        {
-          "date": "2026-06-30",
-          "noncomm_net": 13016,
-          "noncomm_chg": 88,
-          "comm_net": -16254,
-          "comm_chg": -8,
-          "nonrept_net": 3238,
-          "nonrept_chg": -80,
-          "cot_idx": 99.4
-        },
-        {
-          "date": "2026-06-23",
-          "noncomm_net": 12928,
-          "noncomm_chg": -269,
-          "comm_net": -16246,
-          "comm_chg": -1119,
-          "nonrept_net": 3318,
-          "nonrept_chg": 1388,
-          "cot_idx": 99.1
-        },
-        {
-          "date": "2026-06-16",
-          "noncomm_net": 13197,
-          "noncomm_chg": 11813,
-          "comm_net": -15127,
-          "comm_chg": -11528,
-          "nonrept_net": 1930,
-          "nonrept_chg": -285,
-          "cot_idx": 100.0
-        },
-        {
-          "date": "2026-06-09",
-          "noncomm_net": 1384,
-          "noncomm_chg": -2374,
-          "comm_net": -3599,
-          "comm_chg": 1803,
-          "nonrept_net": 2215,
-          "nonrept_chg": 571,
-          "cot_idx": 81.1
-        },
-        {
-          "date": "2026-06-02",
-          "noncomm_net": 3758,
-          "noncomm_chg": 2908,
-          "comm_net": -5402,
-          "comm_chg": -2989,
-          "nonrept_net": 1644,
-          "nonrept_chg": 81,
-          "cot_idx": 92.0
-        },
-        {
-          "date": "2026-05-26",
-          "noncomm_net": 850,
-          "noncomm_chg": 1329,
-          "comm_net": -2413,
-          "comm_chg": -862,
-          "nonrept_net": 1563,
-          "nonrept_chg": -467,
-          "cot_idx": 78.7
-        },
-        {
-          "date": "2026-05-19",
-          "noncomm_net": -479,
-          "noncomm_chg": -3666,
-          "comm_net": -1551,
-          "comm_chg": 3104,
-          "nonrept_net": 2030,
-          "nonrept_chg": 562,
-          "cot_idx": 72.6
-        },
-        {
-          "date": "2026-05-12",
-          "noncomm_net": 3187,
-          "noncomm_chg": 2494,
-          "comm_net": -4655,
-          "comm_chg": -3086,
-          "nonrept_net": 1468,
-          "nonrept_chg": 592,
-          "cot_idx": 89.4
-        },
-        {
-          "date": "2026-05-05",
-          "noncomm_net": 693,
-          "noncomm_chg": -3815,
-          "comm_net": -1569,
-          "comm_chg": 3835,
-          "nonrept_net": 876,
-          "nonrept_chg": -20,
-          "cot_idx": 78.0
-        },
-        {
-          "date": "2026-04-28",
-          "noncomm_net": 4508,
-          "noncomm_chg": -475,
-          "comm_net": -5404,
-          "comm_chg": 410,
-          "nonrept_net": 896,
-          "nonrept_chg": 65,
-          "cot_idx": 95.4
-        },
-        {
-          "date": "2026-04-21",
-          "noncomm_net": 4983,
-          "noncomm_chg": -187,
-          "comm_net": -5814,
-          "comm_chg": -409,
-          "nonrept_net": 831,
-          "nonrept_chg": 596,
-          "cot_idx": 97.6
-        },
-        {
-          "date": "2026-04-14",
-          "noncomm_net": 5170,
-          "noncomm_chg": -341,
-          "comm_net": -5405,
-          "comm_chg": 1270,
-          "nonrept_net": 235,
-          "nonrept_chg": -929,
-          "cot_idx": 98.4
-        },
-        {
-          "date": "2026-04-07",
-          "noncomm_net": 5511,
-          "noncomm_chg": 1830,
-          "comm_net": -6675,
-          "comm_chg": -1745,
-          "nonrept_net": 1164,
-          "nonrept_chg": -85,
-          "cot_idx": 100.0
-        },
-        {
-          "date": "2026-03-31",
-          "noncomm_net": 3681,
-          "noncomm_chg": 64,
-          "comm_net": -4930,
-          "comm_chg": -315,
-          "nonrept_net": 1249,
-          "nonrept_chg": 251,
-          "cot_idx": 99.9
-        },
-        {
-          "date": "2026-03-24",
-          "noncomm_net": 3617,
-          "noncomm_chg": -76,
-          "comm_net": -4615,
-          "comm_chg": 342,
-          "nonrept_net": 998,
-          "nonrept_chg": -266,
-          "cot_idx": 85.4
-        },
-        {
-          "date": "2026-03-17",
-          "noncomm_net": 3693,
-          "noncomm_chg": 9575,
-          "comm_net": -4957,
-          "comm_chg": -10206,
-          "nonrept_net": 1264,
-          "nonrept_chg": 631,
-          "cot_idx": 84.1
-        },
-        {
-          "date": "2026-03-10",
-          "noncomm_net": -5882,
-          "noncomm_chg": -893,
-          "comm_net": 5249,
-          "comm_chg": 26,
-          "nonrept_net": 633,
-          "nonrept_chg": 867,
-          "cot_idx": 43.9
-        },
-        {
-          "date": "2026-03-03",
-          "noncomm_net": -4989,
-          "noncomm_chg": -3200,
-          "comm_net": 5223,
-          "comm_chg": 2641,
-          "nonrept_net": -234,
-          "nonrept_chg": 559,
-          "cot_idx": 34.2
-        },
-        {
-          "date": "2026-02-24",
-          "noncomm_net": -1789,
-          "noncomm_chg": -2117,
-          "comm_net": 2582,
-          "comm_chg": 1888,
-          "nonrept_net": -793,
-          "nonrept_chg": 229,
-          "cot_idx": 43.9
-        },
-        {
-          "date": "2026-02-17",
-          "noncomm_net": 328,
-          "noncomm_chg": 1057,
-          "comm_net": 694,
-          "comm_chg": -1423,
-          "nonrept_net": -1022,
-          "nonrept_chg": 366,
-          "cot_idx": 50.3
-        },
-        {
-          "date": "2026-02-10",
-          "noncomm_net": -729,
-          "noncomm_chg": 123,
-          "comm_net": 2117,
-          "comm_chg": 588,
-          "nonrept_net": -1388,
-          "nonrept_chg": -711,
-          "cot_idx": 47.1
-        },
-        {
-          "date": "2026-02-03",
-          "noncomm_net": -852,
-          "noncomm_chg": 3553,
-          "comm_net": 1529,
-          "comm_chg": -3558,
-          "nonrept_net": -677,
-          "nonrept_chg": 5,
-          "cot_idx": 46.7
-        },
-        {
-          "date": "2026-01-27",
-          "noncomm_net": -4405,
-          "noncomm_chg": 2013,
-          "comm_net": 5087,
-          "comm_chg": -1218,
-          "nonrept_net": -682,
-          "nonrept_chg": -795,
-          "cot_idx": 36.0
-        },
-        {
-          "date": "2026-01-20",
-          "noncomm_net": -6418,
-          "noncomm_chg": -2688,
-          "comm_net": 6305,
-          "comm_chg": 2566,
-          "nonrept_net": 113,
-          "nonrept_chg": 122,
-          "cot_idx": 29.9
-        },
-        {
-          "date": "2026-01-13",
-          "noncomm_net": -3730,
-          "noncomm_chg": 101,
-          "comm_net": 3739,
-          "comm_chg": -659,
-          "nonrept_net": -9,
-          "nonrept_chg": 558,
-          "cot_idx": 38.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -3831,
-          "noncomm_chg": 129,
-          "comm_net": 4398,
-          "comm_chg": -190,
-          "nonrept_net": -567,
-          "nonrept_chg": 61,
-          "cot_idx": 37.7
         }
       ],
       "rank": 3
-    },
-    {
-      "code": "JPY",
-      "name": "Japanese Yen",
-      "flag": "🇯🇵",
-      "contract": "JAPANESE YEN",
-      "category": "Major FX",
-      "market_name": "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",
-      "cftc_code": "097741",
-      "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": 17512,
-      "prev_net_position": 4824,
-      "weekly_change": 12688,
-      "change_noncomm_long": 5679,
-      "change_noncomm_short": -7009,
-      "min_52w": -163412,
-      "max_52w": 139718,
-      "cot_index_52w": 59.7,
-      "cot_index_3y": 52.8,
-      "bias": "BULLISH",
-      "intensity": "NEUTRAL",
-      "flow": "ACCUMULATING LONG (สถาบันเร่งซื้อสะสม)",
-      "tactical_state": "TREND CONTINUATION",
-      "latest_long": 162988,
-      "latest_short": 145476,
-      "open_interest": 371632,
-      "raw_record": {
-        "date": "2026-12-21",
-        "open_interest": 371632,
-        "change_open_interest": -1593,
-        "noncomm_long": 162988,
-        "noncomm_short": 145476,
-        "noncomm_spread": 12132,
-        "noncomm_net": 17512,
-        "change_noncomm_long": 5679,
-        "change_noncomm_short": -7009,
-        "comm_long": 163849,
-        "comm_short": 172541,
-        "comm_net": -8692,
-        "change_comm_long": -4691,
-        "change_comm_short": 8368,
-        "nonrept_long": 32663,
-        "nonrept_short": 41483,
-        "nonrept_net": -8820
-      },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 373225,
-        "change_open_interest": -98139,
-        "noncomm_long": 157309,
-        "noncomm_short": 152485,
-        "noncomm_spread": 15068,
-        "noncomm_net": 4824,
-        "change_noncomm_long": -5093,
-        "change_noncomm_short": 4861,
-        "comm_long": 168540,
-        "comm_short": 164173,
-        "comm_net": 4367,
-        "change_comm_long": -89725,
-        "change_comm_short": -99663,
-        "nonrept_long": 32308,
-        "nonrept_short": 41499,
-        "nonrept_net": -9191
-      },
-      "series": [
-        {
-          "date": "2026-01-06",
-          "net": 8815,
-          "long": 140441,
-          "short": 131626
-        },
-        {
-          "date": "2026-01-13",
-          "net": -45164,
-          "long": 111743,
-          "short": 156907
-        },
-        {
-          "date": "2026-01-20",
-          "net": -44829,
-          "long": 107139,
-          "short": 151968
-        },
-        {
-          "date": "2026-01-27",
-          "net": -33933,
-          "long": 104460,
-          "short": 138393
-        },
-        {
-          "date": "2026-02-03",
-          "net": -19222,
-          "long": 114428,
-          "short": 133650
-        },
-        {
-          "date": "2026-02-10",
-          "net": -19106,
-          "long": 128090,
-          "short": 147196
-        },
-        {
-          "date": "2026-02-17",
-          "net": 12955,
-          "long": 143172,
-          "short": 130217
-        },
-        {
-          "date": "2026-02-24",
-          "net": 11539,
-          "long": 149364,
-          "short": 137825
-        },
-        {
-          "date": "2026-03-03",
-          "net": -16575,
-          "long": 134945,
-          "short": 151520
-        },
-        {
-          "date": "2026-03-10",
-          "net": -41387,
-          "long": 119411,
-          "short": 160798
-        },
-        {
-          "date": "2026-03-17",
-          "net": -67780,
-          "long": 106819,
-          "short": 174599
-        },
-        {
-          "date": "2026-03-24",
-          "net": -62806,
-          "long": 98271,
-          "short": 161077
-        },
-        {
-          "date": "2026-03-31",
-          "net": -72872,
-          "long": 95356,
-          "short": 168228
-        },
-        {
-          "date": "2026-04-07",
-          "net": -93742,
-          "long": 91560,
-          "short": 185302
-        },
-        {
-          "date": "2026-04-14",
-          "net": -83208,
-          "long": 102114,
-          "short": 185322
-        },
-        {
-          "date": "2026-04-21",
-          "net": -94460,
-          "long": 101386,
-          "short": 195846
-        },
-        {
-          "date": "2026-04-28",
-          "net": -102059,
-          "long": 106530,
-          "short": 208589
-        },
-        {
-          "date": "2026-05-05",
-          "net": -61738,
-          "long": 109035,
-          "short": 170773
-        },
-        {
-          "date": "2026-05-12",
-          "net": -75102,
-          "long": 100155,
-          "short": 175257
-        },
-        {
-          "date": "2026-05-19",
-          "net": -93905,
-          "long": 106603,
-          "short": 200508
-        },
-        {
-          "date": "2026-05-26",
-          "net": -114667,
-          "long": 112993,
-          "short": 227660
-        },
-        {
-          "date": "2026-06-02",
-          "net": -129567,
-          "long": 114849,
-          "short": 244416
-        },
-        {
-          "date": "2026-06-09",
-          "net": -145818,
-          "long": 121520,
-          "short": 267338
-        },
-        {
-          "date": "2026-06-16",
-          "net": -150132,
-          "long": 117375,
-          "short": 267507
-        },
-        {
-          "date": "2026-06-23",
-          "net": -146104,
-          "long": 113698,
-          "short": 259802
-        },
-        {
-          "date": "2026-06-30",
-          "net": -155092,
-          "long": 111872,
-          "short": 266964
-        },
-        {
-          "date": "2026-07-07",
-          "net": -123778,
-          "long": 112247,
-          "short": 236025
-        },
-        {
-          "date": "2026-07-14",
-          "net": -122663,
-          "long": 115965,
-          "short": 238628
-        },
-        {
-          "date": "2026-07-21",
-          "net": -152125,
-          "long": 107590,
-          "short": 259715
-        },
-        {
-          "date": "2026-07-28",
-          "net": -163412,
-          "long": 101271,
-          "short": 264683
-        },
-        {
-          "date": "2026-08-04",
-          "net": -45473,
-          "long": 147228,
-          "short": 192701
-        },
-        {
-          "date": "2026-08-11",
-          "net": -42085,
-          "long": 134188,
-          "short": 176273
-        },
-        {
-          "date": "2026-08-18",
-          "net": -52893,
-          "long": 128932,
-          "short": 181825
-        },
-        {
-          "date": "2026-08-25",
-          "net": -63298,
-          "long": 128340,
-          "short": 191638
-        },
-        {
-          "date": "2026-09-01",
-          "net": -92227,
-          "long": 117169,
-          "short": 209396
-        },
-        {
-          "date": "2026-09-08",
-          "net": 10796,
-          "long": 178791,
-          "short": 167995
-        },
-        {
-          "date": "2026-09-15",
-          "net": 120359,
-          "long": 237951,
-          "short": 117592
-        },
-        {
-          "date": "2026-09-22",
-          "net": 71982,
-          "long": 192274,
-          "short": 120292
-        },
-        {
-          "date": "2026-09-29",
-          "net": 55440,
-          "long": 176266,
-          "short": 120826
-        },
-        {
-          "date": "2026-10-06",
-          "net": 62325,
-          "long": 190368,
-          "short": 128043
-        },
-        {
-          "date": "2026-10-13",
-          "net": 50207,
-          "long": 191256,
-          "short": 141049
-        },
-        {
-          "date": "2026-10-20",
-          "net": 69878,
-          "long": 200186,
-          "short": 130308
-        },
-        {
-          "date": "2026-10-27",
-          "net": 101591,
-          "long": 225516,
-          "short": 123925
-        },
-        {
-          "date": "2026-11-03",
-          "net": 102321,
-          "long": 227198,
-          "short": 124877
-        },
-        {
-          "date": "2026-11-10",
-          "net": 123113,
-          "long": 249759,
-          "short": 126646
-        },
-        {
-          "date": "2026-11-17",
-          "net": 116317,
-          "long": 258756,
-          "short": 142439
-        },
-        {
-          "date": "2026-11-24",
-          "net": 139718,
-          "long": 272624,
-          "short": 132906
-        },
-        {
-          "date": "2026-12-01",
-          "net": 90615,
-          "long": 230603,
-          "short": 139988
-        },
-        {
-          "date": "2026-12-08",
-          "net": 40557,
-          "long": 170962,
-          "short": 130405
-        },
-        {
-          "date": "2026-12-14",
-          "net": 14778,
-          "long": 162402,
-          "short": 147624
-        },
-        {
-          "date": "2026-12-16",
-          "net": 4824,
-          "long": 157309,
-          "short": 152485
-        },
-        {
-          "date": "2026-12-21",
-          "net": 17512,
-          "long": 162988,
-          "short": 145476
-        }
-      ],
-      "weekly_changes_4w": [
-        {
-          "date": "2026-12-21",
-          "noncomm_net": 17512,
-          "noncomm_chg": 12688,
-          "comm_net": -8692,
-          "comm_chg": -13059,
-          "nonrept_net": -8820,
-          "nonrept_chg": 371,
-          "cot_idx": 59.7
-        },
-        {
-          "date": "2026-12-16",
-          "noncomm_net": 4824,
-          "noncomm_chg": -9954,
-          "comm_net": 4367,
-          "comm_chg": 9938,
-          "nonrept_net": -9191,
-          "nonrept_chg": 16,
-          "cot_idx": 55.5
-        },
-        {
-          "date": "2026-12-14",
-          "noncomm_net": 14778,
-          "noncomm_chg": -25779,
-          "comm_net": -5571,
-          "comm_chg": 28655,
-          "nonrept_net": -9207,
-          "nonrept_chg": -2876,
-          "cot_idx": 58.8
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 40557,
-          "noncomm_chg": -50058,
-          "comm_net": -34226,
-          "comm_chg": 44150,
-          "nonrept_net": -6331,
-          "nonrept_chg": 5908,
-          "cot_idx": 67.3
-        }
-      ],
-      "weekly_changes_52w": [
-        {
-          "date": "2026-12-21",
-          "noncomm_net": 17512,
-          "noncomm_chg": 12688,
-          "comm_net": -8692,
-          "comm_chg": -13059,
-          "nonrept_net": -8820,
-          "nonrept_chg": 371,
-          "cot_idx": 59.7
-        },
-        {
-          "date": "2026-12-16",
-          "noncomm_net": 4824,
-          "noncomm_chg": -9954,
-          "comm_net": 4367,
-          "comm_chg": 9938,
-          "nonrept_net": -9191,
-          "nonrept_chg": 16,
-          "cot_idx": 55.5
-        },
-        {
-          "date": "2026-12-14",
-          "noncomm_net": 14778,
-          "noncomm_chg": -25779,
-          "comm_net": -5571,
-          "comm_chg": 28655,
-          "nonrept_net": -9207,
-          "nonrept_chg": -2876,
-          "cot_idx": 58.8
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 40557,
-          "noncomm_chg": -50058,
-          "comm_net": -34226,
-          "comm_chg": 44150,
-          "nonrept_net": -6331,
-          "nonrept_chg": 5908,
-          "cot_idx": 67.3
-        },
-        {
-          "date": "2026-12-01",
-          "noncomm_net": 90615,
-          "noncomm_chg": -49103,
-          "comm_net": -78376,
-          "comm_chg": 56513,
-          "nonrept_net": -12239,
-          "nonrept_chg": -7410,
-          "cot_idx": 83.8
-        },
-        {
-          "date": "2026-11-24",
-          "noncomm_net": 139718,
-          "noncomm_chg": 23401,
-          "comm_net": -134889,
-          "comm_chg": -23389,
-          "nonrept_net": -4829,
-          "nonrept_chg": -12,
-          "cot_idx": 100.0
-        },
-        {
-          "date": "2026-11-17",
-          "noncomm_net": 116317,
-          "noncomm_chg": -6796,
-          "comm_net": -111500,
-          "comm_chg": 4036,
-          "nonrept_net": -4817,
-          "nonrept_chg": 2760,
-          "cot_idx": 97.6
-        },
-        {
-          "date": "2026-11-10",
-          "noncomm_net": 123113,
-          "noncomm_chg": 20792,
-          "comm_net": -115536,
-          "comm_chg": -12369,
-          "nonrept_net": -7577,
-          "nonrept_chg": -8423,
-          "cot_idx": 100.0
-        },
-        {
-          "date": "2026-11-03",
-          "noncomm_net": 102321,
-          "noncomm_chg": 730,
-          "comm_net": -103167,
-          "comm_chg": 1923,
-          "nonrept_net": 846,
-          "nonrept_chg": -2653,
-          "cot_idx": 93.6
-        },
-        {
-          "date": "2026-10-27",
-          "noncomm_net": 101591,
-          "noncomm_chg": 31713,
-          "comm_net": -105090,
-          "comm_chg": -34003,
-          "nonrept_net": 3499,
-          "nonrept_chg": 2290,
-          "cot_idx": 93.4
-        },
-        {
-          "date": "2026-10-20",
-          "noncomm_net": 69878,
-          "noncomm_chg": 19671,
-          "comm_net": -71087,
-          "comm_chg": -22500,
-          "nonrept_net": 1209,
-          "nonrept_chg": 2829,
-          "cot_idx": 82.2
-        },
-        {
-          "date": "2026-10-13",
-          "noncomm_net": 50207,
-          "noncomm_chg": -12118,
-          "comm_net": -48587,
-          "comm_chg": 13162,
-          "nonrept_net": -1620,
-          "nonrept_chg": -1044,
-          "cot_idx": 75.3
-        },
-        {
-          "date": "2026-10-06",
-          "noncomm_net": 62325,
-          "noncomm_chg": 6885,
-          "comm_net": -61749,
-          "comm_chg": -5764,
-          "nonrept_net": -576,
-          "nonrept_chg": -1121,
-          "cot_idx": 79.5
-        },
-        {
-          "date": "2026-09-29",
-          "noncomm_net": 55440,
-          "noncomm_chg": -16542,
-          "comm_net": -55985,
-          "comm_chg": 20429,
-          "nonrept_net": 545,
-          "nonrept_chg": -3887,
-          "cot_idx": 77.1
-        },
-        {
-          "date": "2026-09-22",
-          "noncomm_net": 71982,
-          "noncomm_chg": -48377,
-          "comm_net": -76414,
-          "comm_chg": 48260,
-          "nonrept_net": 4432,
-          "nonrept_chg": 117,
-          "cot_idx": 83.0
-        },
-        {
-          "date": "2026-09-15",
-          "noncomm_net": 120359,
-          "noncomm_chg": 109563,
-          "comm_net": -124674,
-          "comm_chg": -110633,
-          "nonrept_net": 4315,
-          "nonrept_chg": 1070,
-          "cot_idx": 100.0
-        },
-        {
-          "date": "2026-09-08",
-          "noncomm_net": 10796,
-          "noncomm_chg": 103023,
-          "comm_net": -14041,
-          "comm_chg": -111602,
-          "nonrept_net": 3245,
-          "nonrept_chg": 8579,
-          "cot_idx": 71.7
-        },
-        {
-          "date": "2026-09-01",
-          "noncomm_net": -92227,
-          "noncomm_chg": -28929,
-          "comm_net": 97561,
-          "comm_chg": 29724,
-          "nonrept_net": -5334,
-          "nonrept_chg": -795,
-          "cot_idx": 27.9
-        },
-        {
-          "date": "2026-08-25",
-          "noncomm_net": -63298,
-          "noncomm_chg": -10405,
-          "comm_net": 67837,
-          "comm_chg": 6763,
-          "nonrept_net": -4539,
-          "nonrept_chg": 3642,
-          "cot_idx": 39.3
-        },
-        {
-          "date": "2026-08-18",
-          "noncomm_net": -52893,
-          "noncomm_chg": -10808,
-          "comm_net": 61074,
-          "comm_chg": 12305,
-          "nonrept_net": -8181,
-          "nonrept_chg": -1497,
-          "cot_idx": 43.3
-        },
-        {
-          "date": "2026-08-11",
-          "noncomm_net": -42085,
-          "noncomm_chg": 3388,
-          "comm_net": 48769,
-          "comm_chg": -1799,
-          "nonrept_net": -6684,
-          "nonrept_chg": -1589,
-          "cot_idx": 47.6
-        },
-        {
-          "date": "2026-08-04",
-          "noncomm_net": -45473,
-          "noncomm_chg": 117939,
-          "comm_net": 50568,
-          "comm_chg": -107457,
-          "nonrept_net": -5095,
-          "nonrept_chg": -10482,
-          "cot_idx": 46.2
-        },
-        {
-          "date": "2026-07-28",
-          "noncomm_net": -163412,
-          "noncomm_chg": -11287,
-          "comm_net": 158025,
-          "comm_chg": 3127,
-          "nonrept_net": 5387,
-          "nonrept_chg": 8160,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-07-21",
-          "noncomm_net": -152125,
-          "noncomm_chg": -29462,
-          "comm_net": 154898,
-          "comm_chg": 31480,
-          "nonrept_net": -2773,
-          "nonrept_chg": -2018,
-          "cot_idx": 1.2
-        },
-        {
-          "date": "2026-07-14",
-          "noncomm_net": -122663,
-          "noncomm_chg": 1115,
-          "comm_net": 123418,
-          "comm_chg": 595,
-          "nonrept_net": -755,
-          "nonrept_chg": -1710,
-          "cot_idx": 12.4
-        },
-        {
-          "date": "2026-07-07",
-          "noncomm_net": -123778,
-          "noncomm_chg": 31314,
-          "comm_net": 122823,
-          "comm_chg": -25264,
-          "nonrept_net": 955,
-          "nonrept_chg": -6050,
-          "cot_idx": 12.0
-        },
-        {
-          "date": "2026-06-30",
-          "noncomm_net": -155092,
-          "noncomm_chg": -8988,
-          "comm_net": 148087,
-          "comm_chg": 5706,
-          "nonrept_net": 7005,
-          "nonrept_chg": 3282,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-06-23",
-          "noncomm_net": -146104,
-          "noncomm_chg": 4028,
-          "comm_net": 142381,
-          "comm_chg": -8999,
-          "nonrept_net": 3723,
-          "nonrept_chg": 4971,
-          "cot_idx": 1.5
-        },
-        {
-          "date": "2026-06-16",
-          "noncomm_net": -150132,
-          "noncomm_chg": -4314,
-          "comm_net": 151380,
-          "comm_chg": 9011,
-          "nonrept_net": -1248,
-          "nonrept_chg": -4697,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-06-09",
-          "noncomm_net": -145818,
-          "noncomm_chg": -16251,
-          "comm_net": 142369,
-          "comm_chg": 14601,
-          "nonrept_net": 3449,
-          "nonrept_chg": 1650,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-06-02",
-          "noncomm_net": -129567,
-          "noncomm_chg": -14900,
-          "comm_net": 127768,
-          "comm_chg": 20076,
-          "nonrept_net": 1799,
-          "nonrept_chg": -5176,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-05-26",
-          "noncomm_net": -114667,
-          "noncomm_chg": -20762,
-          "comm_net": 107692,
-          "comm_chg": 16926,
-          "nonrept_net": 6975,
-          "nonrept_chg": 3836,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-05-19",
-          "noncomm_net": -93905,
-          "noncomm_chg": -18803,
-          "comm_net": 90766,
-          "comm_chg": 16623,
-          "nonrept_net": 3139,
-          "nonrept_chg": 2180,
-          "cot_idx": 3.1
-        },
-        {
-          "date": "2026-05-12",
-          "noncomm_net": -75102,
-          "noncomm_chg": -13364,
-          "comm_net": 74143,
-          "comm_chg": 14493,
-          "nonrept_net": 959,
-          "nonrept_chg": -1129,
-          "cot_idx": 10.0
-        },
-        {
-          "date": "2026-05-05",
-          "noncomm_net": -61738,
-          "noncomm_chg": 40321,
-          "comm_net": 59650,
-          "comm_chg": -39620,
-          "nonrept_net": 2088,
-          "nonrept_chg": -701,
-          "cot_idx": 14.7
-        },
-        {
-          "date": "2026-04-28",
-          "noncomm_net": -102059,
-          "noncomm_chg": -7599,
-          "comm_net": 99270,
-          "comm_chg": 3803,
-          "nonrept_net": 2789,
-          "nonrept_chg": 3796,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-04-21",
-          "noncomm_net": -94460,
-          "noncomm_chg": -11252,
-          "comm_net": 95467,
-          "comm_chg": 14419,
-          "nonrept_net": -1007,
-          "nonrept_chg": -3167,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-04-14",
-          "noncomm_net": -83208,
-          "noncomm_chg": 10534,
-          "comm_net": 81048,
-          "comm_chg": -9348,
-          "nonrept_net": 2160,
-          "nonrept_chg": -1186,
-          "cot_idx": 3.9
-        },
-        {
-          "date": "2026-04-07",
-          "noncomm_net": -93742,
-          "noncomm_chg": -20870,
-          "comm_net": 90396,
-          "comm_chg": 19689,
-          "nonrept_net": 3346,
-          "nonrept_chg": 1181,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-03-31",
-          "noncomm_net": -72872,
-          "noncomm_chg": -10066,
-          "comm_net": 70707,
-          "comm_chg": 12806,
-          "nonrept_net": 2165,
-          "nonrept_chg": -2740,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-03-24",
-          "noncomm_net": -62806,
-          "noncomm_chg": 4974,
-          "comm_net": 57901,
-          "comm_chg": -12101,
-          "nonrept_net": 4905,
-          "nonrept_chg": 7127,
-          "cot_idx": 2.0
-        },
-        {
-          "date": "2026-03-17",
-          "noncomm_net": -67780,
-          "noncomm_chg": -26393,
-          "comm_net": 70002,
-          "comm_chg": 24032,
-          "nonrept_net": -2222,
-          "nonrept_chg": 2361,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-03-10",
-          "noncomm_net": -41387,
-          "noncomm_chg": -24812,
-          "comm_net": 45970,
-          "comm_chg": 30963,
-          "nonrept_net": -4583,
-          "nonrept_chg": -6151,
-          "cot_idx": 1.7
-        },
-        {
-          "date": "2026-03-03",
-          "noncomm_net": -16575,
-          "noncomm_chg": -28114,
-          "comm_net": 15007,
-          "comm_chg": 29736,
-          "nonrept_net": 1568,
-          "nonrept_chg": -1622,
-          "cot_idx": 12.7
-        },
-        {
-          "date": "2026-02-24",
-          "noncomm_net": 11539,
-          "noncomm_chg": -1416,
-          "comm_net": -14729,
-          "comm_chg": 1439,
-          "nonrept_net": 3190,
-          "nonrept_chg": -23,
-          "cot_idx": 25.3
-        },
-        {
-          "date": "2026-02-17",
-          "noncomm_net": 12955,
-          "noncomm_chg": 32061,
-          "comm_net": -16168,
-          "comm_chg": -28847,
-          "nonrept_net": 3213,
-          "nonrept_chg": -3214,
-          "cot_idx": 25.9
-        },
-        {
-          "date": "2026-02-10",
-          "noncomm_net": -19106,
-          "noncomm_chg": 116,
-          "comm_net": 12679,
-          "comm_chg": -1738,
-          "nonrept_net": 6427,
-          "nonrept_chg": 1622,
-          "cot_idx": 11.6
-        },
-        {
-          "date": "2026-02-03",
-          "noncomm_net": -19222,
-          "noncomm_chg": 14711,
-          "comm_net": 14417,
-          "comm_chg": -12292,
-          "nonrept_net": 4805,
-          "nonrept_chg": -2419,
-          "cot_idx": 11.6
-        },
-        {
-          "date": "2026-01-27",
-          "noncomm_net": -33933,
-          "noncomm_chg": 10896,
-          "comm_net": 26709,
-          "comm_chg": -14431,
-          "nonrept_net": 7224,
-          "nonrept_chg": 3535,
-          "cot_idx": 5.0
-        },
-        {
-          "date": "2026-01-20",
-          "noncomm_net": -44829,
-          "noncomm_chg": 335,
-          "comm_net": 41140,
-          "comm_chg": -4679,
-          "nonrept_net": 3689,
-          "nonrept_chg": 4344,
-          "cot_idx": 0.1
-        },
-        {
-          "date": "2026-01-13",
-          "noncomm_net": -45164,
-          "noncomm_chg": -53979,
-          "comm_net": 45819,
-          "comm_chg": 57987,
-          "nonrept_net": -655,
-          "nonrept_chg": -4008,
-          "cot_idx": 0.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 8815,
-          "noncomm_chg": -5253,
-          "comm_net": -12168,
-          "comm_chg": 6908,
-          "nonrept_net": 3353,
-          "nonrept_chg": -1655,
-          "cot_idx": 18.3
-        }
-      ],
-      "rank": 4
     },
     {
       "code": "XAG",
@@ -4005,13 +3061,13 @@ window.COT_DATA = {
       "market_name": "SILVER - COMMODITY EXCHANGE INC.",
       "cftc_code": "084691",
       "commodity_group": "NATURAL RESOURCES",
-      "latest_date": "2026-12-21",
-      "net_position": 11837,
-      "prev_net_position": 13527,
-      "weekly_change": -1690,
-      "change_noncomm_long": -1424,
-      "change_noncomm_short": 266,
-      "min_52w": 11837,
+      "latest_date": "2026-12-28",
+      "net_position": 11237,
+      "prev_net_position": 11837,
+      "weekly_change": -600,
+      "change_noncomm_long": 848,
+      "change_noncomm_short": 1448,
+      "min_52w": 11237,
       "max_52w": 32060,
       "cot_index_52w": 0.0,
       "cot_index_3y": 0.0,
@@ -4019,10 +3075,29 @@ window.COT_DATA = {
       "intensity": "NEUTRAL",
       "flow": "NEUTRAL FLOW (สถาบันดูเชิง)",
       "tactical_state": "RANGING",
-      "latest_long": 32444,
-      "latest_short": 20607,
-      "open_interest": 113162,
+      "latest_long": 33292,
+      "latest_short": 22055,
+      "open_interest": 115999,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 115999,
+        "change_open_interest": 2837,
+        "noncomm_long": 33292,
+        "noncomm_short": 22055,
+        "noncomm_spread": 26158,
+        "noncomm_net": 11237,
+        "change_noncomm_long": 848,
+        "change_noncomm_short": 1448,
+        "comm_long": 32780,
+        "comm_short": 56120,
+        "comm_net": -23340,
+        "change_comm_long": 473,
+        "change_comm_short": 565,
+        "nonrept_long": 23769,
+        "nonrept_short": 11666,
+        "nonrept_net": 12103
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 113162,
         "change_open_interest": 434,
@@ -4041,32 +3116,7 @@ window.COT_DATA = {
         "nonrept_short": 12163,
         "nonrept_net": 11411
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 112728,
-        "change_open_interest": -1434,
-        "noncomm_long": 33868,
-        "noncomm_short": 20341,
-        "noncomm_spread": 23819,
-        "noncomm_net": 13527,
-        "change_noncomm_long": -774,
-        "change_noncomm_short": -396,
-        "comm_long": 32035,
-        "comm_short": 55985,
-        "comm_net": -23950,
-        "change_comm_long": -1855,
-        "change_comm_short": -1573,
-        "nonrept_long": 23006,
-        "nonrept_short": 12583,
-        "nonrept_net": 10423
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": 29271,
-          "long": 47384,
-          "short": 18113
-        },
         {
           "date": "2026-01-13",
           "net": 32060,
@@ -4372,9 +3422,25 @@ window.COT_DATA = {
           "net": 11837,
           "long": 32444,
           "short": 20607
+        },
+        {
+          "date": "2026-12-28",
+          "net": 11237,
+          "long": 33292,
+          "short": 22055
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 11237,
+          "noncomm_chg": -600,
+          "comm_net": -23340,
+          "comm_chg": -92,
+          "nonrept_net": 12103,
+          "nonrept_chg": 692,
+          "cot_idx": 0.0
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 11837,
@@ -4404,19 +3470,19 @@ window.COT_DATA = {
           "nonrept_net": 9763,
           "nonrept_chg": -2877,
           "cot_idx": 5.5
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 12627,
-          "noncomm_chg": -1900,
-          "comm_net": -25267,
-          "comm_chg": 934,
-          "nonrept_net": 12640,
-          "nonrept_chg": 966,
-          "cot_idx": 0.0
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 11237,
+          "noncomm_chg": -600,
+          "comm_net": -23340,
+          "comm_chg": -92,
+          "nonrept_net": 12103,
+          "nonrept_chg": 692,
+          "cot_idx": 0.0
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 11837,
@@ -4926,19 +3992,9 @@ window.COT_DATA = {
           "nonrept_net": 23232,
           "nonrept_chg": 812,
           "cot_idx": 7.4
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 29271,
-          "noncomm_chg": -792,
-          "comm_net": -51691,
-          "comm_chg": -1429,
-          "nonrept_net": 22420,
-          "nonrept_chg": 2221,
-          "cot_idx": 0.0
         }
       ],
-      "rank": 5
+      "rank": 4
     },
     {
       "code": "ETH",
@@ -4949,24 +4005,43 @@ window.COT_DATA = {
       "market_name": "ETHER CASH SETTLED - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "146021",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": 1606,
-      "prev_net_position": 903,
-      "weekly_change": 703,
-      "change_noncomm_long": -57,
-      "change_noncomm_short": -760,
+      "latest_date": "2026-12-28",
+      "net_position": 3017,
+      "prev_net_position": 1606,
+      "weekly_change": 1411,
+      "change_noncomm_long": 944,
+      "change_noncomm_short": -467,
       "min_52w": 436,
       "max_52w": 5281,
-      "cot_index_52w": 24.1,
-      "cot_index_3y": 46.2,
+      "cot_index_52w": 53.3,
+      "cot_index_3y": 66.9,
       "bias": "BULLISH",
       "intensity": "NEUTRAL",
       "flow": "ACCUMULATING LONG (สถาบันเร่งซื้อสะสม)",
       "tactical_state": "TREND CONTINUATION",
-      "latest_long": 17293,
-      "latest_short": 15687,
-      "open_interest": 21829,
+      "latest_long": 18237,
+      "latest_short": 15220,
+      "open_interest": 19695,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 19695,
+        "change_open_interest": -2134,
+        "noncomm_long": 18237,
+        "noncomm_short": 15220,
+        "noncomm_spread": 888,
+        "noncomm_net": 3017,
+        "change_noncomm_long": 944,
+        "change_noncomm_short": -467,
+        "comm_long": 38,
+        "comm_short": 3053,
+        "comm_net": -3015,
+        "change_comm_long": -826,
+        "change_comm_short": 624,
+        "nonrept_long": 532,
+        "nonrept_short": 534,
+        "nonrept_net": -2
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 21829,
         "change_open_interest": -2880,
@@ -4985,32 +4060,7 @@ window.COT_DATA = {
         "nonrept_short": 669,
         "nonrept_net": -41
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 24709,
-        "change_open_interest": 1820,
-        "noncomm_long": 17350,
-        "noncomm_short": 16447,
-        "noncomm_spread": 5257,
-        "noncomm_net": 903,
-        "change_noncomm_long": -518,
-        "change_noncomm_short": 407,
-        "comm_long": 1480,
-        "comm_short": 2511,
-        "comm_net": -1031,
-        "change_comm_long": 600,
-        "change_comm_short": -258,
-        "nonrept_long": 622,
-        "nonrept_short": 494,
-        "nonrept_net": 128
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": 2049,
-          "long": 28541,
-          "short": 26492
-        },
         {
           "date": "2026-01-13",
           "net": 2451,
@@ -5316,9 +4366,25 @@ window.COT_DATA = {
           "net": 1606,
           "long": 17293,
           "short": 15687
+        },
+        {
+          "date": "2026-12-28",
+          "net": 3017,
+          "long": 18237,
+          "short": 15220
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 3017,
+          "noncomm_chg": 1411,
+          "comm_net": -3015,
+          "comm_chg": -1450,
+          "nonrept_net": -2,
+          "nonrept_chg": 39,
+          "cot_idx": 53.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 1606,
@@ -5348,19 +4414,19 @@ window.COT_DATA = {
           "nonrept_net": 61,
           "nonrept_chg": 40,
           "cot_idx": 28.7
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 1802,
-          "noncomm_chg": 579,
-          "comm_net": -1823,
-          "comm_chg": -655,
-          "nonrept_net": 21,
-          "nonrept_chg": 76,
-          "cot_idx": 28.2
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 3017,
+          "noncomm_chg": 1411,
+          "comm_net": -3015,
+          "comm_chg": -1450,
+          "nonrept_net": -2,
+          "nonrept_chg": 39,
+          "cot_idx": 53.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 1606,
@@ -5870,19 +4936,9 @@ window.COT_DATA = {
           "nonrept_net": 453,
           "nonrept_chg": 53,
           "cot_idx": 71.7
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 2049,
-          "noncomm_chg": -1059,
-          "comm_net": -2449,
-          "comm_chg": 763,
-          "nonrept_net": 400,
-          "nonrept_chg": 296,
-          "cot_idx": 64.5
         }
       ],
-      "rank": 6
+      "rank": 5
     },
     {
       "code": "BTC",
@@ -5893,24 +4949,43 @@ window.COT_DATA = {
       "market_name": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "133741",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": 739,
-      "prev_net_position": -1075,
-      "weekly_change": 1814,
-      "change_noncomm_long": 31,
-      "change_noncomm_short": -1783,
+      "latest_date": "2026-12-28",
+      "net_position": 2523,
+      "prev_net_position": 739,
+      "weekly_change": 1784,
+      "change_noncomm_long": 859,
+      "change_noncomm_short": -925,
       "min_52w": -1075,
       "max_52w": 3904,
-      "cot_index_52w": 36.4,
-      "cot_index_3y": 50.5,
+      "cot_index_52w": 72.3,
+      "cot_index_3y": 78.4,
       "bias": "BULLISH",
       "intensity": "NEUTRAL",
       "flow": "ACCUMULATING LONG (สถาบันเร่งซื้อสะสม)",
       "tactical_state": "TREND CONTINUATION",
-      "latest_long": 13583,
-      "latest_short": 12844,
-      "open_interest": 17633,
+      "latest_long": 14442,
+      "latest_short": 11919,
+      "open_interest": 16404,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 16404,
+        "change_open_interest": -1229,
+        "noncomm_long": 14442,
+        "noncomm_short": 11919,
+        "noncomm_spread": 1128,
+        "noncomm_net": 2523,
+        "change_noncomm_long": 859,
+        "change_noncomm_short": -925,
+        "comm_long": 58,
+        "comm_short": 2429,
+        "comm_net": -2371,
+        "change_comm_long": -351,
+        "change_comm_short": 1379,
+        "nonrept_long": 776,
+        "nonrept_short": 928,
+        "nonrept_net": -152
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 17633,
         "change_open_interest": -3036,
@@ -5929,32 +5004,7 @@ window.COT_DATA = {
         "nonrept_short": 1111,
         "nonrept_net": -98
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 20669,
-        "change_open_interest": 1738,
-        "noncomm_long": 13552,
-        "noncomm_short": 14627,
-        "noncomm_spread": 3963,
-        "noncomm_net": -1075,
-        "change_noncomm_long": 286,
-        "change_noncomm_short": 1597,
-        "comm_long": 2163,
-        "comm_short": 853,
-        "comm_net": 1310,
-        "change_comm_long": 1118,
-        "change_comm_short": -133,
-        "nonrept_long": 991,
-        "nonrept_short": 1226,
-        "nonrept_net": -235
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": -734,
-          "long": 18004,
-          "short": 18738
-        },
         {
           "date": "2026-01-13",
           "net": 69,
@@ -6260,9 +5310,25 @@ window.COT_DATA = {
           "net": 739,
           "long": 13583,
           "short": 12844
+        },
+        {
+          "date": "2026-12-28",
+          "net": 2523,
+          "long": 14442,
+          "short": 11919
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 2523,
+          "noncomm_chg": 1784,
+          "comm_net": -2371,
+          "comm_chg": -1730,
+          "nonrept_net": -152,
+          "nonrept_chg": -54,
+          "cot_idx": 72.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 739,
@@ -6292,19 +5358,19 @@ window.COT_DATA = {
           "nonrept_net": -295,
           "nonrept_chg": -26,
           "cot_idx": 20.9
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -226,
-          "noncomm_chg": -3182,
-          "comm_net": 495,
-          "comm_chg": 3250,
-          "nonrept_net": -269,
-          "nonrept_chg": -68,
-          "cot_idx": 11.0
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 2523,
+          "noncomm_chg": 1784,
+          "comm_net": -2371,
+          "comm_chg": -1730,
+          "nonrept_net": -152,
+          "nonrept_chg": -54,
+          "cot_idx": 72.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 739,
@@ -6814,16 +5880,950 @@ window.COT_DATA = {
           "nonrept_net": 65,
           "nonrept_chg": -11,
           "cot_idx": 59.0
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "code": "JPY",
+      "name": "Japanese Yen",
+      "flag": "🇯🇵",
+      "contract": "JAPANESE YEN",
+      "category": "Major FX",
+      "market_name": "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",
+      "cftc_code": "097741",
+      "commodity_group": "FINANCIAL INSTRUMENTS",
+      "latest_date": "2026-12-28",
+      "net_position": 466,
+      "prev_net_position": 17512,
+      "weekly_change": -17046,
+      "change_noncomm_long": -8048,
+      "change_noncomm_short": 8998,
+      "min_52w": -163412,
+      "max_52w": 139718,
+      "cot_index_52w": 54.1,
+      "cot_index_3y": 47.8,
+      "bias": "BULLISH",
+      "intensity": "NEUTRAL",
+      "flow": "PROFIT-TAKING (สถาบันเริ่มรินปิดทำกำไร)",
+      "tactical_state": "PULLBACK RISK",
+      "latest_long": 154940,
+      "latest_short": 154474,
+      "open_interest": 372280,
+      "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 372280,
+        "change_open_interest": 648,
+        "noncomm_long": 154940,
+        "noncomm_short": 154474,
+        "noncomm_spread": 12260,
+        "noncomm_net": 466,
+        "change_noncomm_long": -8048,
+        "change_noncomm_short": 8998,
+        "comm_long": 170695,
+        "comm_short": 164579,
+        "comm_net": 6116,
+        "change_comm_long": 6846,
+        "change_comm_short": -7962,
+        "nonrept_long": 34385,
+        "nonrept_short": 40967,
+        "nonrept_net": -6582
+      },
+      "prev_raw_record": {
+        "date": "2026-12-21",
+        "open_interest": 371632,
+        "change_open_interest": -1593,
+        "noncomm_long": 162988,
+        "noncomm_short": 145476,
+        "noncomm_spread": 12132,
+        "noncomm_net": 17512,
+        "change_noncomm_long": 5679,
+        "change_noncomm_short": -7009,
+        "comm_long": 163849,
+        "comm_short": 172541,
+        "comm_net": -8692,
+        "change_comm_long": -4691,
+        "change_comm_short": 8368,
+        "nonrept_long": 32663,
+        "nonrept_short": 41483,
+        "nonrept_net": -8820
+      },
+      "series": [
+        {
+          "date": "2026-01-13",
+          "net": -45164,
+          "long": 111743,
+          "short": 156907
         },
         {
-          "date": "2026-01-06",
-          "noncomm_net": -734,
-          "noncomm_chg": -221,
-          "comm_net": 658,
-          "comm_chg": 32,
-          "nonrept_net": 76,
-          "nonrept_chg": 189,
-          "cot_idx": 40.5
+          "date": "2026-01-20",
+          "net": -44829,
+          "long": 107139,
+          "short": 151968
+        },
+        {
+          "date": "2026-01-27",
+          "net": -33933,
+          "long": 104460,
+          "short": 138393
+        },
+        {
+          "date": "2026-02-03",
+          "net": -19222,
+          "long": 114428,
+          "short": 133650
+        },
+        {
+          "date": "2026-02-10",
+          "net": -19106,
+          "long": 128090,
+          "short": 147196
+        },
+        {
+          "date": "2026-02-17",
+          "net": 12955,
+          "long": 143172,
+          "short": 130217
+        },
+        {
+          "date": "2026-02-24",
+          "net": 11539,
+          "long": 149364,
+          "short": 137825
+        },
+        {
+          "date": "2026-03-03",
+          "net": -16575,
+          "long": 134945,
+          "short": 151520
+        },
+        {
+          "date": "2026-03-10",
+          "net": -41387,
+          "long": 119411,
+          "short": 160798
+        },
+        {
+          "date": "2026-03-17",
+          "net": -67780,
+          "long": 106819,
+          "short": 174599
+        },
+        {
+          "date": "2026-03-24",
+          "net": -62806,
+          "long": 98271,
+          "short": 161077
+        },
+        {
+          "date": "2026-03-31",
+          "net": -72872,
+          "long": 95356,
+          "short": 168228
+        },
+        {
+          "date": "2026-04-07",
+          "net": -93742,
+          "long": 91560,
+          "short": 185302
+        },
+        {
+          "date": "2026-04-14",
+          "net": -83208,
+          "long": 102114,
+          "short": 185322
+        },
+        {
+          "date": "2026-04-21",
+          "net": -94460,
+          "long": 101386,
+          "short": 195846
+        },
+        {
+          "date": "2026-04-28",
+          "net": -102059,
+          "long": 106530,
+          "short": 208589
+        },
+        {
+          "date": "2026-05-05",
+          "net": -61738,
+          "long": 109035,
+          "short": 170773
+        },
+        {
+          "date": "2026-05-12",
+          "net": -75102,
+          "long": 100155,
+          "short": 175257
+        },
+        {
+          "date": "2026-05-19",
+          "net": -93905,
+          "long": 106603,
+          "short": 200508
+        },
+        {
+          "date": "2026-05-26",
+          "net": -114667,
+          "long": 112993,
+          "short": 227660
+        },
+        {
+          "date": "2026-06-02",
+          "net": -129567,
+          "long": 114849,
+          "short": 244416
+        },
+        {
+          "date": "2026-06-09",
+          "net": -145818,
+          "long": 121520,
+          "short": 267338
+        },
+        {
+          "date": "2026-06-16",
+          "net": -150132,
+          "long": 117375,
+          "short": 267507
+        },
+        {
+          "date": "2026-06-23",
+          "net": -146104,
+          "long": 113698,
+          "short": 259802
+        },
+        {
+          "date": "2026-06-30",
+          "net": -155092,
+          "long": 111872,
+          "short": 266964
+        },
+        {
+          "date": "2026-07-07",
+          "net": -123778,
+          "long": 112247,
+          "short": 236025
+        },
+        {
+          "date": "2026-07-14",
+          "net": -122663,
+          "long": 115965,
+          "short": 238628
+        },
+        {
+          "date": "2026-07-21",
+          "net": -152125,
+          "long": 107590,
+          "short": 259715
+        },
+        {
+          "date": "2026-07-28",
+          "net": -163412,
+          "long": 101271,
+          "short": 264683
+        },
+        {
+          "date": "2026-08-04",
+          "net": -45473,
+          "long": 147228,
+          "short": 192701
+        },
+        {
+          "date": "2026-08-11",
+          "net": -42085,
+          "long": 134188,
+          "short": 176273
+        },
+        {
+          "date": "2026-08-18",
+          "net": -52893,
+          "long": 128932,
+          "short": 181825
+        },
+        {
+          "date": "2026-08-25",
+          "net": -63298,
+          "long": 128340,
+          "short": 191638
+        },
+        {
+          "date": "2026-09-01",
+          "net": -92227,
+          "long": 117169,
+          "short": 209396
+        },
+        {
+          "date": "2026-09-08",
+          "net": 10796,
+          "long": 178791,
+          "short": 167995
+        },
+        {
+          "date": "2026-09-15",
+          "net": 120359,
+          "long": 237951,
+          "short": 117592
+        },
+        {
+          "date": "2026-09-22",
+          "net": 71982,
+          "long": 192274,
+          "short": 120292
+        },
+        {
+          "date": "2026-09-29",
+          "net": 55440,
+          "long": 176266,
+          "short": 120826
+        },
+        {
+          "date": "2026-10-06",
+          "net": 62325,
+          "long": 190368,
+          "short": 128043
+        },
+        {
+          "date": "2026-10-13",
+          "net": 50207,
+          "long": 191256,
+          "short": 141049
+        },
+        {
+          "date": "2026-10-20",
+          "net": 69878,
+          "long": 200186,
+          "short": 130308
+        },
+        {
+          "date": "2026-10-27",
+          "net": 101591,
+          "long": 225516,
+          "short": 123925
+        },
+        {
+          "date": "2026-11-03",
+          "net": 102321,
+          "long": 227198,
+          "short": 124877
+        },
+        {
+          "date": "2026-11-10",
+          "net": 123113,
+          "long": 249759,
+          "short": 126646
+        },
+        {
+          "date": "2026-11-17",
+          "net": 116317,
+          "long": 258756,
+          "short": 142439
+        },
+        {
+          "date": "2026-11-24",
+          "net": 139718,
+          "long": 272624,
+          "short": 132906
+        },
+        {
+          "date": "2026-12-01",
+          "net": 90615,
+          "long": 230603,
+          "short": 139988
+        },
+        {
+          "date": "2026-12-08",
+          "net": 40557,
+          "long": 170962,
+          "short": 130405
+        },
+        {
+          "date": "2026-12-14",
+          "net": 14778,
+          "long": 162402,
+          "short": 147624
+        },
+        {
+          "date": "2026-12-16",
+          "net": 4824,
+          "long": 157309,
+          "short": 152485
+        },
+        {
+          "date": "2026-12-21",
+          "net": 17512,
+          "long": 162988,
+          "short": 145476
+        },
+        {
+          "date": "2026-12-28",
+          "net": 466,
+          "long": 154940,
+          "short": 154474
+        }
+      ],
+      "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 466,
+          "noncomm_chg": -17046,
+          "comm_net": 6116,
+          "comm_chg": 14808,
+          "nonrept_net": -6582,
+          "nonrept_chg": 2238,
+          "cot_idx": 54.1
+        },
+        {
+          "date": "2026-12-21",
+          "noncomm_net": 17512,
+          "noncomm_chg": 12688,
+          "comm_net": -8692,
+          "comm_chg": -13059,
+          "nonrept_net": -8820,
+          "nonrept_chg": 371,
+          "cot_idx": 59.7
+        },
+        {
+          "date": "2026-12-16",
+          "noncomm_net": 4824,
+          "noncomm_chg": -9954,
+          "comm_net": 4367,
+          "comm_chg": 9938,
+          "nonrept_net": -9191,
+          "nonrept_chg": 16,
+          "cot_idx": 55.5
+        },
+        {
+          "date": "2026-12-14",
+          "noncomm_net": 14778,
+          "noncomm_chg": -25779,
+          "comm_net": -5571,
+          "comm_chg": 28655,
+          "nonrept_net": -9207,
+          "nonrept_chg": -2876,
+          "cot_idx": 58.8
+        }
+      ],
+      "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 466,
+          "noncomm_chg": -17046,
+          "comm_net": 6116,
+          "comm_chg": 14808,
+          "nonrept_net": -6582,
+          "nonrept_chg": 2238,
+          "cot_idx": 54.1
+        },
+        {
+          "date": "2026-12-21",
+          "noncomm_net": 17512,
+          "noncomm_chg": 12688,
+          "comm_net": -8692,
+          "comm_chg": -13059,
+          "nonrept_net": -8820,
+          "nonrept_chg": 371,
+          "cot_idx": 59.7
+        },
+        {
+          "date": "2026-12-16",
+          "noncomm_net": 4824,
+          "noncomm_chg": -9954,
+          "comm_net": 4367,
+          "comm_chg": 9938,
+          "nonrept_net": -9191,
+          "nonrept_chg": 16,
+          "cot_idx": 55.5
+        },
+        {
+          "date": "2026-12-14",
+          "noncomm_net": 14778,
+          "noncomm_chg": -25779,
+          "comm_net": -5571,
+          "comm_chg": 28655,
+          "nonrept_net": -9207,
+          "nonrept_chg": -2876,
+          "cot_idx": 58.8
+        },
+        {
+          "date": "2026-12-08",
+          "noncomm_net": 40557,
+          "noncomm_chg": -50058,
+          "comm_net": -34226,
+          "comm_chg": 44150,
+          "nonrept_net": -6331,
+          "nonrept_chg": 5908,
+          "cot_idx": 67.3
+        },
+        {
+          "date": "2026-12-01",
+          "noncomm_net": 90615,
+          "noncomm_chg": -49103,
+          "comm_net": -78376,
+          "comm_chg": 56513,
+          "nonrept_net": -12239,
+          "nonrept_chg": -7410,
+          "cot_idx": 83.8
+        },
+        {
+          "date": "2026-11-24",
+          "noncomm_net": 139718,
+          "noncomm_chg": 23401,
+          "comm_net": -134889,
+          "comm_chg": -23389,
+          "nonrept_net": -4829,
+          "nonrept_chg": -12,
+          "cot_idx": 100.0
+        },
+        {
+          "date": "2026-11-17",
+          "noncomm_net": 116317,
+          "noncomm_chg": -6796,
+          "comm_net": -111500,
+          "comm_chg": 4036,
+          "nonrept_net": -4817,
+          "nonrept_chg": 2760,
+          "cot_idx": 97.6
+        },
+        {
+          "date": "2026-11-10",
+          "noncomm_net": 123113,
+          "noncomm_chg": 20792,
+          "comm_net": -115536,
+          "comm_chg": -12369,
+          "nonrept_net": -7577,
+          "nonrept_chg": -8423,
+          "cot_idx": 100.0
+        },
+        {
+          "date": "2026-11-03",
+          "noncomm_net": 102321,
+          "noncomm_chg": 730,
+          "comm_net": -103167,
+          "comm_chg": 1923,
+          "nonrept_net": 846,
+          "nonrept_chg": -2653,
+          "cot_idx": 93.6
+        },
+        {
+          "date": "2026-10-27",
+          "noncomm_net": 101591,
+          "noncomm_chg": 31713,
+          "comm_net": -105090,
+          "comm_chg": -34003,
+          "nonrept_net": 3499,
+          "nonrept_chg": 2290,
+          "cot_idx": 93.4
+        },
+        {
+          "date": "2026-10-20",
+          "noncomm_net": 69878,
+          "noncomm_chg": 19671,
+          "comm_net": -71087,
+          "comm_chg": -22500,
+          "nonrept_net": 1209,
+          "nonrept_chg": 2829,
+          "cot_idx": 82.2
+        },
+        {
+          "date": "2026-10-13",
+          "noncomm_net": 50207,
+          "noncomm_chg": -12118,
+          "comm_net": -48587,
+          "comm_chg": 13162,
+          "nonrept_net": -1620,
+          "nonrept_chg": -1044,
+          "cot_idx": 75.3
+        },
+        {
+          "date": "2026-10-06",
+          "noncomm_net": 62325,
+          "noncomm_chg": 6885,
+          "comm_net": -61749,
+          "comm_chg": -5764,
+          "nonrept_net": -576,
+          "nonrept_chg": -1121,
+          "cot_idx": 79.5
+        },
+        {
+          "date": "2026-09-29",
+          "noncomm_net": 55440,
+          "noncomm_chg": -16542,
+          "comm_net": -55985,
+          "comm_chg": 20429,
+          "nonrept_net": 545,
+          "nonrept_chg": -3887,
+          "cot_idx": 77.1
+        },
+        {
+          "date": "2026-09-22",
+          "noncomm_net": 71982,
+          "noncomm_chg": -48377,
+          "comm_net": -76414,
+          "comm_chg": 48260,
+          "nonrept_net": 4432,
+          "nonrept_chg": 117,
+          "cot_idx": 83.0
+        },
+        {
+          "date": "2026-09-15",
+          "noncomm_net": 120359,
+          "noncomm_chg": 109563,
+          "comm_net": -124674,
+          "comm_chg": -110633,
+          "nonrept_net": 4315,
+          "nonrept_chg": 1070,
+          "cot_idx": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "noncomm_net": 10796,
+          "noncomm_chg": 103023,
+          "comm_net": -14041,
+          "comm_chg": -111602,
+          "nonrept_net": 3245,
+          "nonrept_chg": 8579,
+          "cot_idx": 71.7
+        },
+        {
+          "date": "2026-09-01",
+          "noncomm_net": -92227,
+          "noncomm_chg": -28929,
+          "comm_net": 97561,
+          "comm_chg": 29724,
+          "nonrept_net": -5334,
+          "nonrept_chg": -795,
+          "cot_idx": 27.9
+        },
+        {
+          "date": "2026-08-25",
+          "noncomm_net": -63298,
+          "noncomm_chg": -10405,
+          "comm_net": 67837,
+          "comm_chg": 6763,
+          "nonrept_net": -4539,
+          "nonrept_chg": 3642,
+          "cot_idx": 39.3
+        },
+        {
+          "date": "2026-08-18",
+          "noncomm_net": -52893,
+          "noncomm_chg": -10808,
+          "comm_net": 61074,
+          "comm_chg": 12305,
+          "nonrept_net": -8181,
+          "nonrept_chg": -1497,
+          "cot_idx": 43.3
+        },
+        {
+          "date": "2026-08-11",
+          "noncomm_net": -42085,
+          "noncomm_chg": 3388,
+          "comm_net": 48769,
+          "comm_chg": -1799,
+          "nonrept_net": -6684,
+          "nonrept_chg": -1589,
+          "cot_idx": 47.6
+        },
+        {
+          "date": "2026-08-04",
+          "noncomm_net": -45473,
+          "noncomm_chg": 117939,
+          "comm_net": 50568,
+          "comm_chg": -107457,
+          "nonrept_net": -5095,
+          "nonrept_chg": -10482,
+          "cot_idx": 46.2
+        },
+        {
+          "date": "2026-07-28",
+          "noncomm_net": -163412,
+          "noncomm_chg": -11287,
+          "comm_net": 158025,
+          "comm_chg": 3127,
+          "nonrept_net": 5387,
+          "nonrept_chg": 8160,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-07-21",
+          "noncomm_net": -152125,
+          "noncomm_chg": -29462,
+          "comm_net": 154898,
+          "comm_chg": 31480,
+          "nonrept_net": -2773,
+          "nonrept_chg": -2018,
+          "cot_idx": 1.2
+        },
+        {
+          "date": "2026-07-14",
+          "noncomm_net": -122663,
+          "noncomm_chg": 1115,
+          "comm_net": 123418,
+          "comm_chg": 595,
+          "nonrept_net": -755,
+          "nonrept_chg": -1710,
+          "cot_idx": 12.4
+        },
+        {
+          "date": "2026-07-07",
+          "noncomm_net": -123778,
+          "noncomm_chg": 31314,
+          "comm_net": 122823,
+          "comm_chg": -25264,
+          "nonrept_net": 955,
+          "nonrept_chg": -6050,
+          "cot_idx": 12.0
+        },
+        {
+          "date": "2026-06-30",
+          "noncomm_net": -155092,
+          "noncomm_chg": -8988,
+          "comm_net": 148087,
+          "comm_chg": 5706,
+          "nonrept_net": 7005,
+          "nonrept_chg": 3282,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-06-23",
+          "noncomm_net": -146104,
+          "noncomm_chg": 4028,
+          "comm_net": 142381,
+          "comm_chg": -8999,
+          "nonrept_net": 3723,
+          "nonrept_chg": 4971,
+          "cot_idx": 1.5
+        },
+        {
+          "date": "2026-06-16",
+          "noncomm_net": -150132,
+          "noncomm_chg": -4314,
+          "comm_net": 151380,
+          "comm_chg": 9011,
+          "nonrept_net": -1248,
+          "nonrept_chg": -4697,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "noncomm_net": -145818,
+          "noncomm_chg": -16251,
+          "comm_net": 142369,
+          "comm_chg": 14601,
+          "nonrept_net": 3449,
+          "nonrept_chg": 1650,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-06-02",
+          "noncomm_net": -129567,
+          "noncomm_chg": -14900,
+          "comm_net": 127768,
+          "comm_chg": 20076,
+          "nonrept_net": 1799,
+          "nonrept_chg": -5176,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-05-26",
+          "noncomm_net": -114667,
+          "noncomm_chg": -20762,
+          "comm_net": 107692,
+          "comm_chg": 16926,
+          "nonrept_net": 6975,
+          "nonrept_chg": 3836,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-05-19",
+          "noncomm_net": -93905,
+          "noncomm_chg": -18803,
+          "comm_net": 90766,
+          "comm_chg": 16623,
+          "nonrept_net": 3139,
+          "nonrept_chg": 2180,
+          "cot_idx": 3.1
+        },
+        {
+          "date": "2026-05-12",
+          "noncomm_net": -75102,
+          "noncomm_chg": -13364,
+          "comm_net": 74143,
+          "comm_chg": 14493,
+          "nonrept_net": 959,
+          "nonrept_chg": -1129,
+          "cot_idx": 10.0
+        },
+        {
+          "date": "2026-05-05",
+          "noncomm_net": -61738,
+          "noncomm_chg": 40321,
+          "comm_net": 59650,
+          "comm_chg": -39620,
+          "nonrept_net": 2088,
+          "nonrept_chg": -701,
+          "cot_idx": 14.7
+        },
+        {
+          "date": "2026-04-28",
+          "noncomm_net": -102059,
+          "noncomm_chg": -7599,
+          "comm_net": 99270,
+          "comm_chg": 3803,
+          "nonrept_net": 2789,
+          "nonrept_chg": 3796,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-04-21",
+          "noncomm_net": -94460,
+          "noncomm_chg": -11252,
+          "comm_net": 95467,
+          "comm_chg": 14419,
+          "nonrept_net": -1007,
+          "nonrept_chg": -3167,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-04-14",
+          "noncomm_net": -83208,
+          "noncomm_chg": 10534,
+          "comm_net": 81048,
+          "comm_chg": -9348,
+          "nonrept_net": 2160,
+          "nonrept_chg": -1186,
+          "cot_idx": 3.9
+        },
+        {
+          "date": "2026-04-07",
+          "noncomm_net": -93742,
+          "noncomm_chg": -20870,
+          "comm_net": 90396,
+          "comm_chg": 19689,
+          "nonrept_net": 3346,
+          "nonrept_chg": 1181,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-03-31",
+          "noncomm_net": -72872,
+          "noncomm_chg": -10066,
+          "comm_net": 70707,
+          "comm_chg": 12806,
+          "nonrept_net": 2165,
+          "nonrept_chg": -2740,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-03-24",
+          "noncomm_net": -62806,
+          "noncomm_chg": 4974,
+          "comm_net": 57901,
+          "comm_chg": -12101,
+          "nonrept_net": 4905,
+          "nonrept_chg": 7127,
+          "cot_idx": 2.0
+        },
+        {
+          "date": "2026-03-17",
+          "noncomm_net": -67780,
+          "noncomm_chg": -26393,
+          "comm_net": 70002,
+          "comm_chg": 24032,
+          "nonrept_net": -2222,
+          "nonrept_chg": 2361,
+          "cot_idx": 0.0
+        },
+        {
+          "date": "2026-03-10",
+          "noncomm_net": -41387,
+          "noncomm_chg": -24812,
+          "comm_net": 45970,
+          "comm_chg": 30963,
+          "nonrept_net": -4583,
+          "nonrept_chg": -6151,
+          "cot_idx": 1.7
+        },
+        {
+          "date": "2026-03-03",
+          "noncomm_net": -16575,
+          "noncomm_chg": -28114,
+          "comm_net": 15007,
+          "comm_chg": 29736,
+          "nonrept_net": 1568,
+          "nonrept_chg": -1622,
+          "cot_idx": 12.7
+        },
+        {
+          "date": "2026-02-24",
+          "noncomm_net": 11539,
+          "noncomm_chg": -1416,
+          "comm_net": -14729,
+          "comm_chg": 1439,
+          "nonrept_net": 3190,
+          "nonrept_chg": -23,
+          "cot_idx": 25.3
+        },
+        {
+          "date": "2026-02-17",
+          "noncomm_net": 12955,
+          "noncomm_chg": 32061,
+          "comm_net": -16168,
+          "comm_chg": -28847,
+          "nonrept_net": 3213,
+          "nonrept_chg": -3214,
+          "cot_idx": 25.9
+        },
+        {
+          "date": "2026-02-10",
+          "noncomm_net": -19106,
+          "noncomm_chg": 116,
+          "comm_net": 12679,
+          "comm_chg": -1738,
+          "nonrept_net": 6427,
+          "nonrept_chg": 1622,
+          "cot_idx": 11.6
+        },
+        {
+          "date": "2026-02-03",
+          "noncomm_net": -19222,
+          "noncomm_chg": 14711,
+          "comm_net": 14417,
+          "comm_chg": -12292,
+          "nonrept_net": 4805,
+          "nonrept_chg": -2419,
+          "cot_idx": 11.6
+        },
+        {
+          "date": "2026-01-27",
+          "noncomm_net": -33933,
+          "noncomm_chg": 10896,
+          "comm_net": 26709,
+          "comm_chg": -14431,
+          "nonrept_net": 7224,
+          "nonrept_chg": 3535,
+          "cot_idx": 5.0
+        },
+        {
+          "date": "2026-01-20",
+          "noncomm_net": -44829,
+          "noncomm_chg": 335,
+          "comm_net": 41140,
+          "comm_chg": -4679,
+          "nonrept_net": 3689,
+          "nonrept_chg": 4344,
+          "cot_idx": 0.1
+        },
+        {
+          "date": "2026-01-13",
+          "noncomm_net": -45164,
+          "noncomm_chg": -53979,
+          "comm_net": 45819,
+          "comm_chg": 57987,
+          "nonrept_net": -655,
+          "nonrept_chg": -4008,
+          "cot_idx": 0.0
         }
       ],
       "rank": 7
@@ -6837,24 +6837,43 @@ window.COT_DATA = {
       "market_name": "SO AFRICAN RAND - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "122741",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": -660,
-      "prev_net_position": -514,
-      "weekly_change": -146,
-      "change_noncomm_long": -627,
-      "change_noncomm_short": -481,
-      "min_52w": -660,
+      "latest_date": "2026-12-28",
+      "net_position": -880,
+      "prev_net_position": -660,
+      "weekly_change": -220,
+      "change_noncomm_long": -226,
+      "change_noncomm_short": -6,
+      "min_52w": -880,
       "max_52w": 17200,
       "cot_index_52w": 0.0,
-      "cot_index_3y": 9.4,
+      "cot_index_3y": 8.8,
       "bias": "BEARISH",
       "intensity": "NEUTRAL",
       "flow": "ACCUMULATING SHORT (สถาบันเทขายเพิ่ม)",
       "tactical_state": "DOWNSIDE PRESSURE",
-      "latest_long": 8025,
-      "latest_short": 8685,
-      "open_interest": 21004,
+      "latest_long": 7799,
+      "latest_short": 8679,
+      "open_interest": 21075,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 21075,
+        "change_open_interest": 71,
+        "noncomm_long": 7799,
+        "noncomm_short": 8679,
+        "noncomm_spread": 452,
+        "noncomm_net": -880,
+        "change_noncomm_long": -226,
+        "change_noncomm_short": -6,
+        "comm_long": 10702,
+        "comm_short": 9618,
+        "comm_net": 1084,
+        "change_comm_long": 70,
+        "change_comm_short": 339,
+        "nonrept_long": 2122,
+        "nonrept_short": 2326,
+        "nonrept_net": -204
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 21004,
         "change_open_interest": -22158,
@@ -6873,32 +6892,7 @@ window.COT_DATA = {
         "nonrept_short": 2577,
         "nonrept_net": -693
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 43162,
-        "change_open_interest": 1574,
-        "noncomm_long": 8652,
-        "noncomm_short": 9166,
-        "noncomm_spread": 466,
-        "noncomm_net": -514,
-        "change_noncomm_long": -15309,
-        "change_noncomm_short": 1168,
-        "comm_long": 10384,
-        "comm_short": 9511,
-        "comm_net": 873,
-        "change_comm_long": -4575,
-        "change_comm_short": -20654,
-        "nonrept_long": 23660,
-        "nonrept_short": 24019,
-        "nonrept_net": -359
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": 5906,
-          "long": 16197,
-          "short": 10291
-        },
         {
           "date": "2026-01-13",
           "net": 7110,
@@ -7204,9 +7198,25 @@ window.COT_DATA = {
           "net": -660,
           "long": 8025,
           "short": 8685
+        },
+        {
+          "date": "2026-12-28",
+          "net": -880,
+          "long": 7799,
+          "short": 8679
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -880,
+          "noncomm_chg": -220,
+          "comm_net": 1084,
+          "comm_chg": -269,
+          "nonrept_net": -204,
+          "nonrept_chg": 489,
+          "cot_idx": 0.0
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -660,
@@ -7236,19 +7246,19 @@ window.COT_DATA = {
           "nonrept_net": -757,
           "nonrept_chg": -1142,
           "cot_idx": 90.0
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 14207,
-          "noncomm_chg": 7274,
-          "comm_net": -14592,
-          "comm_chg": -8058,
-          "nonrept_net": 385,
-          "nonrept_chg": 784,
-          "cot_idx": 79.2
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -880,
+          "noncomm_chg": -220,
+          "comm_net": 1084,
+          "comm_chg": -269,
+          "nonrept_net": -204,
+          "nonrept_chg": 489,
+          "cot_idx": 0.0
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -660,
@@ -7758,16 +7768,6 @@ window.COT_DATA = {
           "nonrept_net": 1015,
           "nonrept_chg": 29,
           "cot_idx": 54.9
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 5906,
-          "noncomm_chg": 785,
-          "comm_net": -6892,
-          "comm_chg": -718,
-          "nonrept_net": 986,
-          "nonrept_chg": -67,
-          "cot_idx": 48.9
         }
       ],
       "rank": 8
@@ -7781,24 +7781,43 @@ window.COT_DATA = {
       "market_name": "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "096742",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": -20938,
-      "prev_net_position": -10105,
-      "weekly_change": -10833,
-      "change_noncomm_long": -1700,
-      "change_noncomm_short": 9133,
+      "latest_date": "2026-12-28",
+      "net_position": -8437,
+      "prev_net_position": -20938,
+      "weekly_change": 12501,
+      "change_noncomm_long": -271,
+      "change_noncomm_short": -12772,
       "min_52w": -106964,
-      "max_52w": -10105,
-      "cot_index_52w": 88.8,
-      "cot_index_3y": 54.2,
+      "max_52w": -8437,
+      "cot_index_52w": 100.0,
+      "cot_index_3y": 62.1,
       "bias": "BEARISH",
-      "intensity": "MODERATE",
-      "flow": "ACCUMULATING SHORT (สถาบันเทขายเพิ่ม)",
-      "tactical_state": "DOWNSIDE PRESSURE",
-      "latest_long": 92699,
-      "latest_short": 113637,
-      "open_interest": 253724,
+      "intensity": "NEUTRAL",
+      "flow": "SHORT-COVERING (สถาบันปิดชอร์ตทำกำไร)",
+      "tactical_state": "RALLY RISK",
+      "latest_long": 92428,
+      "latest_short": 100865,
+      "open_interest": 248525,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 248525,
+        "change_open_interest": -5199,
+        "noncomm_long": 92428,
+        "noncomm_short": 100865,
+        "noncomm_spread": 3366,
+        "noncomm_net": -8437,
+        "change_noncomm_long": -271,
+        "change_noncomm_short": -12772,
+        "comm_long": 131375,
+        "comm_short": 107217,
+        "comm_net": 24158,
+        "change_comm_long": -3452,
+        "change_comm_short": 8153,
+        "nonrept_long": 21356,
+        "nonrept_short": 37077,
+        "nonrept_net": -15721
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 253724,
         "change_open_interest": 6188,
@@ -7817,32 +7836,7 @@ window.COT_DATA = {
         "nonrept_short": 36196,
         "nonrept_net": -14825
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 247536,
-        "change_open_interest": -102380,
-        "noncomm_long": 94399,
-        "noncomm_short": 104504,
-        "noncomm_spread": 3098,
-        "noncomm_net": -10105,
-        "change_noncomm_long": -309,
-        "change_noncomm_short": -3584,
-        "comm_long": 127814,
-        "comm_short": 100654,
-        "comm_net": 27160,
-        "change_comm_long": -97325,
-        "change_comm_short": -94402,
-        "nonrept_long": 22225,
-        "nonrept_short": 39280,
-        "nonrept_net": -17055
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": -30538,
-          "long": 76486,
-          "short": 107024
-        },
         {
           "date": "2026-01-13",
           "net": -25270,
@@ -8148,9 +8142,25 @@ window.COT_DATA = {
           "net": -20938,
           "long": 92699,
           "short": 113637
+        },
+        {
+          "date": "2026-12-28",
+          "net": -8437,
+          "long": 92428,
+          "short": 100865
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -8437,
+          "noncomm_chg": 12501,
+          "comm_net": 24158,
+          "comm_chg": -11605,
+          "nonrept_net": -15721,
+          "nonrept_chg": -896,
+          "cot_idx": 100.0
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -20938,
@@ -8180,19 +8190,19 @@ window.COT_DATA = {
           "nonrept_net": -16703,
           "nonrept_chg": 554,
           "cot_idx": 97.3
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -10735,
-          "noncomm_chg": 25280,
-          "comm_net": 27992,
-          "comm_chg": -25963,
-          "nonrept_net": -17257,
-          "nonrept_chg": 683,
-          "cot_idx": 100.0
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -8437,
+          "noncomm_chg": 12501,
+          "comm_net": 24158,
+          "comm_chg": -11605,
+          "nonrept_net": -15721,
+          "nonrept_chg": -896,
+          "cot_idx": 100.0
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -20938,
@@ -8702,16 +8712,6 @@ window.COT_DATA = {
           "nonrept_net": -234,
           "nonrept_chg": -1534,
           "cot_idx": 46.9
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -30538,
-          "noncomm_chg": 2669,
-          "comm_net": 29238,
-          "comm_chg": -5245,
-          "nonrept_net": 1300,
-          "nonrept_chg": 2576,
-          "cot_idx": 43.3
         }
       ],
       "rank": 9
@@ -8725,24 +8725,43 @@ window.COT_DATA = {
       "market_name": "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "092741",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": -21578,
-      "prev_net_position": -20840,
-      "weekly_change": -738,
-      "change_noncomm_long": 364,
-      "change_noncomm_short": 1102,
+      "latest_date": "2026-12-28",
+      "net_position": -20361,
+      "prev_net_position": -21578,
+      "weekly_change": 1217,
+      "change_noncomm_long": -78,
+      "change_noncomm_short": -1295,
       "min_52w": -43392,
       "max_52w": -4035,
-      "cot_index_52w": 55.4,
-      "cot_index_3y": 56.3,
+      "cot_index_52w": 58.5,
+      "cot_index_3y": 59.4,
       "bias": "BEARISH",
       "intensity": "MODERATE",
-      "flow": "ACCUMULATING SHORT (สถาบันเทขายเพิ่ม)",
-      "tactical_state": "DOWNSIDE PRESSURE",
-      "latest_long": 10638,
-      "latest_short": 32216,
-      "open_interest": 101003,
+      "flow": "NEUTRAL FLOW (สถาบันดูเชิง)",
+      "tactical_state": "RANGING",
+      "latest_long": 10560,
+      "latest_short": 30921,
+      "open_interest": 98421,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 98421,
+        "change_open_interest": -2582,
+        "noncomm_long": 10560,
+        "noncomm_short": 30921,
+        "noncomm_spread": 3089,
+        "noncomm_net": -20361,
+        "change_noncomm_long": -78,
+        "change_noncomm_short": -1295,
+        "comm_long": 72114,
+        "comm_short": 40367,
+        "comm_net": 31747,
+        "change_comm_long": -2915,
+        "change_comm_short": -2139,
+        "nonrept_long": 12658,
+        "nonrept_short": 24044,
+        "nonrept_net": -11386
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 101003,
         "change_open_interest": 1922,
@@ -8761,32 +8780,7 @@ window.COT_DATA = {
         "nonrept_short": 23576,
         "nonrept_net": -10945
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 99081,
-        "change_open_interest": -44420,
-        "noncomm_long": 10274,
-        "noncomm_short": 31114,
-        "noncomm_spread": 2291,
-        "noncomm_net": -20840,
-        "change_noncomm_long": 3379,
-        "change_noncomm_short": 511,
-        "comm_long": 73354,
-        "comm_short": 42855,
-        "comm_net": 30499,
-        "change_comm_long": -46595,
-        "change_comm_short": -42596,
-        "nonrept_long": 13162,
-        "nonrept_short": 22821,
-        "nonrept_net": -9659
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": -40266,
-          "long": 11077,
-          "short": 51343
-        },
         {
           "date": "2026-01-13",
           "net": -43392,
@@ -9092,9 +9086,25 @@ window.COT_DATA = {
           "net": -21578,
           "long": 10638,
           "short": 32216
+        },
+        {
+          "date": "2026-12-28",
+          "net": -20361,
+          "long": 10560,
+          "short": 30921
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -20361,
+          "noncomm_chg": 1217,
+          "comm_net": 31747,
+          "comm_chg": -776,
+          "nonrept_net": -11386,
+          "nonrept_chg": -441,
+          "cot_idx": 58.5
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -21578,
@@ -9124,19 +9134,19 @@ window.COT_DATA = {
           "nonrept_net": -10790,
           "nonrept_chg": 2794,
           "cot_idx": 51.0
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -20487,
-          "noncomm_chg": -12235,
-          "comm_net": 34071,
-          "comm_chg": 16817,
-          "nonrept_net": -13584,
-          "nonrept_chg": -4582,
-          "cot_idx": 59.0
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -20361,
+          "noncomm_chg": 1217,
+          "comm_net": 31747,
+          "comm_chg": -776,
+          "nonrept_net": -11386,
+          "nonrept_chg": -441,
+          "cot_idx": 58.5
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -21578,
@@ -9646,16 +9656,6 @@ window.COT_DATA = {
           "nonrept_net": -3771,
           "nonrept_chg": -2640,
           "cot_idx": 3.3
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -40266,
-          "noncomm_chg": 3932,
-          "comm_net": 41397,
-          "comm_chg": -972,
-          "nonrept_net": -1131,
-          "nonrept_chg": -2960,
-          "cot_idx": 16.3
         }
       ],
       "rank": 10
@@ -9669,24 +9669,43 @@ window.COT_DATA = {
       "market_name": "MEXICAN PESO - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "095741",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": -25755,
-      "prev_net_position": -25039,
-      "weekly_change": -716,
-      "change_noncomm_long": 731,
-      "change_noncomm_short": 1447,
+      "latest_date": "2026-12-28",
+      "net_position": -24062,
+      "prev_net_position": -25755,
+      "weekly_change": 1693,
+      "change_noncomm_long": 2778,
+      "change_noncomm_short": 1085,
       "min_52w": -25755,
-      "max_52w": 109301,
-      "cot_index_52w": 0.0,
-      "cot_index_3y": 0.0,
+      "max_52w": 107153,
+      "cot_index_52w": 1.3,
+      "cot_index_3y": 1.3,
       "bias": "BEARISH",
       "intensity": "MODERATE",
-      "flow": "ACCUMULATING SHORT (สถาบันเทขายเพิ่ม)",
-      "tactical_state": "DOWNSIDE PRESSURE",
-      "latest_long": 55377,
-      "latest_short": 81132,
-      "open_interest": 164071,
+      "flow": "NEUTRAL FLOW (สถาบันดูเชิง)",
+      "tactical_state": "RANGING",
+      "latest_long": 58155,
+      "latest_short": 82217,
+      "open_interest": 165077,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 165077,
+        "change_open_interest": 1006,
+        "noncomm_long": 58155,
+        "noncomm_short": 82217,
+        "noncomm_spread": 1181,
+        "noncomm_net": -24062,
+        "change_noncomm_long": 2778,
+        "change_noncomm_short": 1085,
+        "comm_long": 101983,
+        "comm_short": 74793,
+        "comm_net": 27190,
+        "change_comm_long": -2012,
+        "change_comm_short": 98,
+        "nonrept_long": 3758,
+        "nonrept_short": 6886,
+        "nonrept_net": -3128
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 164071,
         "change_open_interest": 5592,
@@ -9705,32 +9724,7 @@ window.COT_DATA = {
         "nonrept_short": 6935,
         "nonrept_net": -3545
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 158479,
-        "change_open_interest": -195207,
-        "noncomm_long": 54646,
-        "noncomm_short": 79685,
-        "noncomm_spread": 1118,
-        "noncomm_net": -25039,
-        "change_noncomm_long": -54989,
-        "change_noncomm_short": -2753,
-        "comm_long": 99070,
-        "comm_short": 71289,
-        "comm_net": 27781,
-        "change_comm_long": -131161,
-        "change_comm_short": -183032,
-        "nonrept_long": 3645,
-        "nonrept_short": 6387,
-        "nonrept_net": -2742
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": 109301,
-          "long": 161616,
-          "short": 52315
-        },
         {
           "date": "2026-01-13",
           "net": 103558,
@@ -10036,9 +10030,25 @@ window.COT_DATA = {
           "net": -25755,
           "long": 55377,
           "short": 81132
+        },
+        {
+          "date": "2026-12-28",
+          "net": -24062,
+          "long": 58155,
+          "short": 82217
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -24062,
+          "noncomm_chg": 1693,
+          "comm_net": 27190,
+          "comm_chg": -2110,
+          "nonrept_net": -3128,
+          "nonrept_chg": 417,
+          "cot_idx": 1.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -25755,
@@ -10068,19 +10078,19 @@ window.COT_DATA = {
           "nonrept_net": -3107,
           "nonrept_chg": -794,
           "cot_idx": 16.7
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 21134,
-          "noncomm_chg": -6252,
-          "comm_net": -18821,
-          "comm_chg": 5637,
-          "nonrept_net": -2313,
-          "nonrept_chg": 615,
-          "cot_idx": 10.6
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -24062,
+          "noncomm_chg": 1693,
+          "comm_net": 27190,
+          "comm_chg": -2110,
+          "nonrept_net": -3128,
+          "nonrept_chg": 417,
+          "cot_idx": 1.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -25755,
@@ -10590,16 +10600,6 @@ window.COT_DATA = {
           "nonrept_net": 4622,
           "nonrept_chg": 369,
           "cot_idx": 94.8
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 109301,
-          "noncomm_chg": 2935,
-          "comm_net": -113554,
-          "comm_chg": -1765,
-          "nonrept_net": 4253,
-          "nonrept_chg": -1170,
-          "cot_idx": 100.0
         }
       ],
       "rank": 11
@@ -10613,24 +10613,43 @@ window.COT_DATA = {
       "market_name": "NZ DOLLAR - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "112741",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": -45021,
-      "prev_net_position": -45911,
-      "weekly_change": 890,
-      "change_noncomm_long": -1669,
-      "change_noncomm_short": -2559,
+      "latest_date": "2026-12-28",
+      "net_position": -43524,
+      "prev_net_position": -45021,
+      "weekly_change": 1497,
+      "change_noncomm_long": 4052,
+      "change_noncomm_short": 2555,
       "min_52w": -65189,
       "max_52w": 10518,
-      "cot_index_52w": 26.6,
-      "cot_index_3y": 26.6,
+      "cot_index_52w": 28.6,
+      "cot_index_3y": 28.6,
       "bias": "BEARISH",
       "intensity": "MODERATE",
       "flow": "NEUTRAL FLOW (สถาบันดูเชิง)",
       "tactical_state": "RANGING",
-      "latest_long": 24425,
-      "latest_short": 69446,
-      "open_interest": 129374,
+      "latest_long": 28477,
+      "latest_short": 72001,
+      "open_interest": 134218,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 134218,
+        "change_open_interest": 4844,
+        "noncomm_long": 28477,
+        "noncomm_short": 72001,
+        "noncomm_spread": 517,
+        "noncomm_net": -43524,
+        "change_noncomm_long": 4052,
+        "change_noncomm_short": 2555,
+        "comm_long": 101307,
+        "comm_short": 54339,
+        "comm_net": 46968,
+        "change_comm_long": 670,
+        "change_comm_short": 2340,
+        "nonrept_long": 3917,
+        "nonrept_short": 7361,
+        "nonrept_net": -3444
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 129374,
         "change_open_interest": -3520,
@@ -10649,32 +10668,7 @@ window.COT_DATA = {
         "nonrept_short": 7338,
         "nonrept_net": -3617
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 132894,
-        "change_open_interest": -78067,
-        "noncomm_long": 26094,
-        "noncomm_short": 72005,
-        "noncomm_spread": 889,
-        "noncomm_net": -45911,
-        "change_noncomm_long": 695,
-        "change_noncomm_short": 333,
-        "comm_long": 101663,
-        "comm_short": 52413,
-        "comm_net": 49250,
-        "change_comm_long": -76371,
-        "change_comm_short": -75485,
-        "nonrept_long": 4248,
-        "nonrept_short": 7587,
-        "nonrept_net": -3339
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": -43363,
-          "long": 12971,
-          "short": 56334
-        },
         {
           "date": "2026-01-13",
           "net": -48851,
@@ -10980,9 +10974,25 @@ window.COT_DATA = {
           "net": -45021,
           "long": 24425,
           "short": 69446
+        },
+        {
+          "date": "2026-12-28",
+          "net": -43524,
+          "long": 28477,
+          "short": 72001
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -43524,
+          "noncomm_chg": 1497,
+          "comm_net": 46968,
+          "comm_chg": -1670,
+          "nonrept_net": -3444,
+          "nonrept_chg": 173,
+          "cot_idx": 28.6
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -45021,
@@ -11012,19 +11022,19 @@ window.COT_DATA = {
           "nonrept_net": -3863,
           "nonrept_chg": 1243,
           "cot_idx": 25.0
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -52069,
-          "noncomm_chg": 6689,
-          "comm_net": 57175,
-          "comm_chg": -6340,
-          "nonrept_net": -5106,
-          "nonrept_chg": -349,
-          "cot_idx": 17.3
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -43524,
+          "noncomm_chg": 1497,
+          "comm_net": 46968,
+          "comm_chg": -1670,
+          "nonrept_net": -3444,
+          "nonrept_chg": 173,
+          "cot_idx": 28.6
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -45021,
@@ -11534,16 +11544,6 @@ window.COT_DATA = {
           "nonrept_net": -511,
           "nonrept_chg": 346,
           "cot_idx": 12.9
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -43363,
-          "noncomm_chg": -109,
-          "comm_net": 44220,
-          "comm_chg": 421,
-          "nonrept_net": -857,
-          "nonrept_chg": -312,
-          "cot_idx": 21.7
         }
       ],
       "rank": 12
@@ -11557,24 +11557,43 @@ window.COT_DATA = {
       "market_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "099741",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": -83079,
-      "prev_net_position": -80294,
-      "weekly_change": -2785,
-      "change_noncomm_long": 401,
-      "change_noncomm_short": 3186,
+      "latest_date": "2026-12-28",
+      "net_position": -85679,
+      "prev_net_position": -83079,
+      "weekly_change": -2600,
+      "change_noncomm_long": 3706,
+      "change_noncomm_short": 6306,
       "min_52w": -157791,
       "max_52w": 180305,
-      "cot_index_52w": 22.1,
-      "cot_index_3y": 22.1,
+      "cot_index_52w": 21.3,
+      "cot_index_3y": 21.3,
       "bias": "BEARISH",
       "intensity": "STRONG",
       "flow": "ACCUMULATING SHORT (สถาบันเทขายเพิ่ม)",
       "tactical_state": "DOWNSIDE PRESSURE",
-      "latest_long": 219442,
-      "latest_short": 302521,
-      "open_interest": 849851,
+      "latest_long": 223148,
+      "latest_short": 308827,
+      "open_interest": 858051,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 858051,
+        "change_open_interest": 8200,
+        "noncomm_long": 223148,
+        "noncomm_short": 308827,
+        "noncomm_spread": 40109,
+        "noncomm_net": -85679,
+        "change_noncomm_long": 3706,
+        "change_noncomm_short": 6306,
+        "comm_long": 502727,
+        "comm_short": 459941,
+        "comm_net": 42786,
+        "change_comm_long": 1071,
+        "change_comm_short": 631,
+        "nonrept_long": 92067,
+        "nonrept_short": 49174,
+        "nonrept_net": 42893
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 849851,
         "change_open_interest": 3158,
@@ -11593,32 +11612,7 @@ window.COT_DATA = {
         "nonrept_short": 49361,
         "nonrept_net": 40733
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 846693,
-        "change_open_interest": -162302,
-        "noncomm_long": 219041,
-        "noncomm_short": 299335,
-        "noncomm_spread": 41381,
-        "noncomm_net": -80294,
-        "change_noncomm_long": -10355,
-        "change_noncomm_short": -5816,
-        "comm_long": 496804,
-        "comm_short": 454342,
-        "comm_net": 42462,
-        "change_comm_long": -149490,
-        "change_comm_short": -149782,
-        "nonrept_long": 89467,
-        "nonrept_short": 51635,
-        "nonrept_net": 37832
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": 162812,
-          "long": 298253,
-          "short": 135441
-        },
         {
           "date": "2026-01-13",
           "net": 132656,
@@ -11924,9 +11918,25 @@ window.COT_DATA = {
           "net": -83079,
           "long": 219442,
           "short": 302521
+        },
+        {
+          "date": "2026-12-28",
+          "net": -85679,
+          "long": 223148,
+          "short": 308827
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -85679,
+          "noncomm_chg": -2600,
+          "comm_net": 42786,
+          "comm_chg": 440,
+          "nonrept_net": 42893,
+          "nonrept_chg": 2160,
+          "cot_idx": 21.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -83079,
@@ -11956,19 +11966,19 @@ window.COT_DATA = {
           "nonrept_net": 33585,
           "nonrept_chg": 8977,
           "cot_idx": 24.3
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -82516,
-          "noncomm_chg": 12578,
-          "comm_net": 57908,
-          "comm_chg": -4900,
-          "nonrept_net": 24608,
-          "nonrept_chg": -7678,
-          "cot_idx": 22.3
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -85679,
+          "noncomm_chg": -2600,
+          "comm_net": 42786,
+          "comm_chg": 440,
+          "nonrept_net": 42893,
+          "nonrept_chg": 2160,
+          "cot_idx": 21.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -83079,
@@ -12478,16 +12488,6 @@ window.COT_DATA = {
           "nonrept_net": 47111,
           "nonrept_chg": -5896,
           "cot_idx": 86.9
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 162812,
-          "noncomm_chg": 5347,
-          "comm_net": -215819,
-          "comm_chg": -4193,
-          "nonrept_net": 53007,
-          "nonrept_chg": -1154,
-          "cot_idx": 100.0
         }
       ],
       "rank": 13
@@ -12501,24 +12501,43 @@ window.COT_DATA = {
       "market_name": "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "232741",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": -99527,
-      "prev_net_position": -88451,
-      "weekly_change": -11076,
-      "change_noncomm_long": -1207,
-      "change_noncomm_short": 9869,
+      "latest_date": "2026-12-28",
+      "net_position": -99802,
+      "prev_net_position": -99527,
+      "weekly_change": -275,
+      "change_noncomm_long": -290,
+      "change_noncomm_short": -15,
       "min_52w": -184828,
       "max_52w": 85644,
-      "cot_index_52w": 31.5,
-      "cot_index_3y": 31.5,
+      "cot_index_52w": 31.4,
+      "cot_index_3y": 31.4,
       "bias": "BEARISH",
       "intensity": "STRONG",
       "flow": "ACCUMULATING SHORT (สถาบันเทขายเพิ่ม)",
       "tactical_state": "DOWNSIDE PRESSURE",
-      "latest_long": 61100,
-      "latest_short": 160627,
-      "open_interest": 301376,
+      "latest_long": 60810,
+      "latest_short": 160612,
+      "open_interest": 296003,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 296003,
+        "change_open_interest": -5373,
+        "noncomm_long": 60810,
+        "noncomm_short": 160612,
+        "noncomm_spread": 5475,
+        "noncomm_net": -99802,
+        "change_noncomm_long": -290,
+        "change_noncomm_short": -15,
+        "comm_long": 209724,
+        "comm_short": 99892,
+        "comm_net": 109832,
+        "change_comm_long": -3093,
+        "change_comm_short": -6308,
+        "nonrept_long": 19994,
+        "nonrept_short": 30024,
+        "nonrept_net": -10030
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 301376,
         "change_open_interest": 8438,
@@ -12537,32 +12556,7 @@ window.COT_DATA = {
         "nonrept_short": 28373,
         "nonrept_net": -7090
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 292938,
-        "change_open_interest": -188650,
-        "noncomm_long": 62307,
-        "noncomm_short": 150758,
-        "noncomm_spread": 5978,
-        "noncomm_net": -88451,
-        "change_noncomm_long": 1409,
-        "change_noncomm_short": 10898,
-        "comm_long": 200103,
-        "comm_short": 111182,
-        "comm_net": 88921,
-        "change_comm_long": -184814,
-        "change_comm_short": -191969,
-        "nonrept_long": 24550,
-        "nonrept_short": 25020,
-        "nonrept_net": -470
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": -18960,
-          "long": 80491,
-          "short": 99451
-        },
         {
           "date": "2026-01-13",
           "net": -18846,
@@ -12868,9 +12862,25 @@ window.COT_DATA = {
           "net": -99527,
           "long": 61100,
           "short": 160627
+        },
+        {
+          "date": "2026-12-28",
+          "net": -99802,
+          "long": 60810,
+          "short": 160612
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -99802,
+          "noncomm_chg": -275,
+          "comm_net": 109832,
+          "comm_chg": 3215,
+          "nonrept_net": -10030,
+          "nonrept_chg": -2940,
+          "cot_idx": 31.4
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -99527,
@@ -12900,19 +12910,19 @@ window.COT_DATA = {
           "nonrept_net": -2804,
           "nonrept_chg": -3588,
           "cot_idx": 39.1
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -95822,
-          "noncomm_chg": 71559,
-          "comm_net": 95038,
-          "comm_chg": -71375,
-          "nonrept_net": 784,
-          "nonrept_chg": -184,
-          "cot_idx": 32.9
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -99802,
+          "noncomm_chg": -275,
+          "comm_net": 109832,
+          "comm_chg": 3215,
+          "nonrept_net": -10030,
+          "nonrept_chg": -2940,
+          "cot_idx": 31.4
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -99527,
@@ -13422,16 +13432,6 @@ window.COT_DATA = {
           "nonrept_net": 22456,
           "nonrept_chg": 253,
           "cot_idx": 100.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -18960,
-          "noncomm_chg": 2256,
-          "comm_net": -3243,
-          "comm_chg": -2405,
-          "nonrept_net": 22203,
-          "nonrept_chg": 149,
-          "cot_idx": 100.0
         }
       ],
       "rank": 14
@@ -13445,24 +13445,43 @@ window.COT_DATA = {
       "market_name": "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
       "cftc_code": "090741",
       "commodity_group": "FINANCIAL INSTRUMENTS",
-      "latest_date": "2026-12-21",
-      "net_position": -138684,
-      "prev_net_position": -126089,
-      "weekly_change": -12595,
-      "change_noncomm_long": 4568,
-      "change_noncomm_short": 17163,
+      "latest_date": "2026-12-28",
+      "net_position": -141473,
+      "prev_net_position": -138684,
+      "weekly_change": -2789,
+      "change_noncomm_long": -923,
+      "change_noncomm_short": 1866,
       "min_52w": -179095,
       "max_52w": 36159,
-      "cot_index_52w": 18.8,
-      "cot_index_3y": 19.9,
+      "cot_index_52w": 17.5,
+      "cot_index_3y": 18.6,
       "bias": "BEARISH",
       "intensity": "STRONG",
       "flow": "ACCUMULATING SHORT (สถาบันเทขายเพิ่ม)",
       "tactical_state": "DOWNSIDE PRESSURE",
-      "latest_long": 41721,
-      "latest_short": 180405,
-      "open_interest": 315292,
+      "latest_long": 40798,
+      "latest_short": 182271,
+      "open_interest": 321632,
       "raw_record": {
+        "date": "2026-12-28",
+        "open_interest": 321632,
+        "change_open_interest": 6340,
+        "noncomm_long": 40798,
+        "noncomm_short": 182271,
+        "noncomm_spread": 4260,
+        "noncomm_net": -141473,
+        "change_noncomm_long": -923,
+        "change_noncomm_short": 1866,
+        "comm_long": 248711,
+        "comm_short": 98622,
+        "comm_net": 150089,
+        "change_comm_long": 7113,
+        "change_comm_short": 3528,
+        "nonrept_long": 27863,
+        "nonrept_short": 36479,
+        "nonrept_net": -8616
+      },
+      "prev_raw_record": {
         "date": "2026-12-21",
         "open_interest": 315292,
         "change_open_interest": 15408,
@@ -13481,32 +13500,7 @@ window.COT_DATA = {
         "nonrept_short": 35884,
         "nonrept_net": -7820
       },
-      "prev_raw_record": {
-        "date": "2026-12-16",
-        "open_interest": 299884,
-        "change_open_interest": -107884,
-        "noncomm_long": 37153,
-        "noncomm_short": 163242,
-        "noncomm_spread": 3587,
-        "noncomm_net": -126089,
-        "change_noncomm_long": 2853,
-        "change_noncomm_short": 6894,
-        "comm_long": 230609,
-        "comm_short": 96551,
-        "comm_net": 134058,
-        "change_comm_long": -99900,
-        "change_comm_short": -104752,
-        "nonrept_long": 28535,
-        "nonrept_short": 36504,
-        "nonrept_net": -7969
-      },
       "series": [
-        {
-          "date": "2026-01-06",
-          "net": -40585,
-          "long": 56931,
-          "short": 97516
-        },
         {
           "date": "2026-01-13",
           "net": -42250,
@@ -13812,9 +13806,25 @@ window.COT_DATA = {
           "net": -138684,
           "long": 41721,
           "short": 180405
+        },
+        {
+          "date": "2026-12-28",
+          "net": -141473,
+          "long": 40798,
+          "short": 182271
         }
       ],
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -141473,
+          "noncomm_chg": -2789,
+          "comm_net": 150089,
+          "comm_chg": 3585,
+          "nonrept_net": -8616,
+          "nonrept_chg": -796,
+          "cot_idx": 17.5
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -138684,
@@ -13844,19 +13854,19 @@ window.COT_DATA = {
           "nonrept_net": -7158,
           "nonrept_chg": 1616,
           "cot_idx": 26.5
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -105031,
-          "noncomm_chg": -39936,
-          "comm_net": 113805,
-          "comm_chg": 37371,
-          "nonrept_net": -8774,
-          "nonrept_chg": 2565,
-          "cot_idx": 34.4
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -141473,
+          "noncomm_chg": -2789,
+          "comm_net": 150089,
+          "comm_chg": 3585,
+          "nonrept_net": -8616,
+          "nonrept_chg": -796,
+          "cot_idx": 17.5
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -138684,
@@ -14366,16 +14376,6 @@ window.COT_DATA = {
           "nonrept_net": -3565,
           "nonrept_chg": -8088,
           "cot_idx": 98.6
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -40585,
-          "noncomm_chg": -74,
-          "comm_net": 36062,
-          "comm_chg": -26,
-          "nonrept_net": 4523,
-          "nonrept_chg": 100,
-          "cot_idx": 99.9
         }
       ],
       "rank": 15
@@ -14386,20 +14386,30 @@ window.COT_DATA = {
       "pair": "XAU/USD (Gold)",
       "base": "XAU",
       "quote": "USD",
-      "macro_bias": "BULLISH",
-      "recommendation": "🟢 โฟกัสหน้า BUY : 🎯 ย่อซื้อตามเทรนด์ (BUY ON DIPS)",
-      "phase": "TREND CONTINUATION (ขาขึ้นแข็งแกร่ง)",
-      "badge_color": "green",
-      "confidence": "HIGH (Paul's Confluent)",
-      "net_diff": 169813,
-      "cot_index_52w": 18.6,
-      "noncomm_net": 169813,
-      "comm_net": -192197,
-      "nonrept_net": 22384,
-      "noncomm_chg": 1256,
-      "comm_chg": -1822,
-      "nonrept_chg": 566,
+      "macro_bias": "NEUTRAL / CONFLICT (Macro Caution)",
+      "recommendation": "⚠️ พักดูเชิง / สัญญาณขัดแย้ง (STAND ASIDE / CONFLICT)",
+      "phase": "INSTITUTIONAL UNWINDING & CONFLICT (ชะลอตัว / รอจังหวะคอนเฟิร์ม)",
+      "badge_color": "amber",
+      "confidence": "STAND ASIDE (Wait for Confirmation)",
+      "net_diff": 166059,
+      "cot_index_52w": 14.8,
+      "noncomm_net": 166059,
+      "comm_net": -189985,
+      "nonrept_net": 23926,
+      "noncomm_chg": -3754,
+      "comm_chg": 2212,
+      "nonrept_chg": 1542,
       "weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 166059,
+          "noncomm_chg": -3754,
+          "comm_net": -189985,
+          "comm_chg": 2212,
+          "nonrept_net": 23926,
+          "nonrept_chg": 1542,
+          "cot_idx": 14.8
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 169813,
@@ -14429,19 +14439,19 @@ window.COT_DATA = {
           "nonrept_net": 21680,
           "nonrept_chg": 677,
           "cot_idx": 16.5
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 160260,
-          "noncomm_chg": 9022,
-          "comm_net": -181263,
-          "comm_chg": -9673,
-          "nonrept_net": 21003,
-          "nonrept_chg": 651,
-          "cot_idx": 9.0
         }
       ],
       "weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 166059,
+          "noncomm_chg": -3754,
+          "comm_net": -189985,
+          "comm_chg": 2212,
+          "nonrept_net": 23926,
+          "nonrept_chg": 1542,
+          "cot_idx": 14.8
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 169813,
@@ -14951,19 +14961,19 @@ window.COT_DATA = {
           "nonrept_net": 45868,
           "nonrept_chg": 1465,
           "cot_idx": 63.7
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 227632,
-          "noncomm_chg": -3541,
-          "comm_net": -272035,
-          "comm_chg": 3211,
-          "nonrept_net": 44403,
-          "nonrept_chg": 330,
-          "cot_idx": 47.0
         }
       ],
       "quote_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -15473,20 +15483,10 @@ window.COT_DATA = {
           "nonrept_net": -9,
           "nonrept_chg": 558,
           "cot_idx": 38.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -3831,
-          "noncomm_chg": 129,
-          "comm_net": 4398,
-          "comm_chg": -190,
-          "nonrept_net": -567,
-          "nonrept_chg": 61,
-          "cot_idx": 37.7
         }
       ],
-      "rationale": "สถาบันกำลังเติมเงิน Long อย่างต่อเนื่อง (+1,256 สัญญา, COT Index 18.6%) โฟกัสเปิดหน้า BUY เมื่อราคาย่อตัวแตะ EMA50",
-      "paul_rule": "รอราคาย่อแตะ EMA50 + ยืนยัน 3-Bar BOS ก่อนเปิดออเดอร์",
+      "rationale": "⚠️ แจ้งเตือนความขัดแย้งตามระบบ Paul 4-Gate: สถาบันมียอดสะสม Net Long (+166,059 สัญญา) แต่สัปดาห์ล่าสุดสถาบันได้ 'เทขายลดพอร์ตออกไป -3,754 สัญญา' และดัชนี COT 52W Index อยู่ที่ระดับ 14.8% (Low / Unwinding Zone <35%) ขณะที่ต้องรอโครงสร้างราคา H4 ยืนยันทิศทางชัดเจน กฎเหล็กของ Paul: 'ห้ามเปิด BUY สวนเทรนด์ขาลง และห้ามไล่ราคาโดยไม่รอ 3-Bar BOS ผ่านครบทั้ง 4 ด่าน'",
+      "paul_rule": "งดเปิด BUY สวนเทรนด์ขาลง! รอราคายืนยัน BOS และผ่านครบ 4 ด่านก่อนพิจารณา",
       "base_flag": "🥇",
       "quote_flag": "🇺🇸"
     },
@@ -15499,28 +15499,38 @@ window.COT_DATA = {
       "phase": "DOWNSIDE EXPANSION (ขาลงได้เปรียบ)",
       "badge_color": "red",
       "confidence": "HIGH (Confluent 100%)",
-      "net_diff": -100591,
-      "base_cot_idx": 22.1,
-      "quote_cot_idx": 59.7,
-      "noncomm_net": -83079,
-      "comm_net": 42346,
-      "nonrept_net": 40733,
-      "noncomm_chg": -2785,
-      "comm_chg": -116,
-      "nonrept_chg": 2901,
-      "base_noncomm_net": -83079,
-      "base_comm_net": 42346,
-      "base_nonrept_net": 40733,
-      "base_noncomm_chg": -2785,
-      "base_comm_chg": -116,
-      "base_nonrept_chg": 2901,
-      "quote_noncomm_net": 17512,
-      "quote_comm_net": -8692,
-      "quote_nonrept_net": -8820,
-      "quote_noncomm_chg": 12688,
-      "quote_comm_chg": -13059,
-      "quote_nonrept_chg": 371,
+      "net_diff": -86145,
+      "base_cot_idx": 21.3,
+      "quote_cot_idx": 54.1,
+      "noncomm_net": -85679,
+      "comm_net": 42786,
+      "nonrept_net": 42893,
+      "noncomm_chg": -2600,
+      "comm_chg": 440,
+      "nonrept_chg": 2160,
+      "base_noncomm_net": -85679,
+      "base_comm_net": 42786,
+      "base_nonrept_net": 42893,
+      "base_noncomm_chg": -2600,
+      "base_comm_chg": 440,
+      "base_nonrept_chg": 2160,
+      "quote_noncomm_net": 466,
+      "quote_comm_net": 6116,
+      "quote_nonrept_net": -6582,
+      "quote_noncomm_chg": -17046,
+      "quote_comm_chg": 14808,
+      "quote_nonrept_chg": 2238,
       "base_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -85679,
+          "noncomm_chg": -2600,
+          "comm_net": 42786,
+          "comm_chg": 440,
+          "nonrept_net": 42893,
+          "nonrept_chg": 2160,
+          "cot_idx": 21.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -83079,
@@ -15550,19 +15560,19 @@ window.COT_DATA = {
           "nonrept_net": 33585,
           "nonrept_chg": 8977,
           "cot_idx": 24.3
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -82516,
-          "noncomm_chg": 12578,
-          "comm_net": 57908,
-          "comm_chg": -4900,
-          "nonrept_net": 24608,
-          "nonrept_chg": -7678,
-          "cot_idx": 22.3
         }
       ],
       "quote_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 466,
+          "noncomm_chg": -17046,
+          "comm_net": 6116,
+          "comm_chg": 14808,
+          "nonrept_net": -6582,
+          "nonrept_chg": 2238,
+          "cot_idx": 54.1
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 17512,
@@ -15592,19 +15602,19 @@ window.COT_DATA = {
           "nonrept_net": -9207,
           "nonrept_chg": -2876,
           "cot_idx": 58.8
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 40557,
-          "noncomm_chg": -50058,
-          "comm_net": -34226,
-          "comm_chg": 44150,
-          "nonrept_net": -6331,
-          "nonrept_chg": 5908,
-          "cot_idx": 67.3
         }
       ],
       "base_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -85679,
+          "noncomm_chg": -2600,
+          "comm_net": 42786,
+          "comm_chg": 440,
+          "nonrept_net": 42893,
+          "nonrept_chg": 2160,
+          "cot_idx": 21.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -83079,
@@ -16114,19 +16124,19 @@ window.COT_DATA = {
           "nonrept_net": 47111,
           "nonrept_chg": -5896,
           "cot_idx": 86.9
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 162812,
-          "noncomm_chg": 5347,
-          "comm_net": -215819,
-          "comm_chg": -4193,
-          "nonrept_net": 53007,
-          "nonrept_chg": -1154,
-          "cot_idx": 100.0
         }
       ],
       "quote_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 466,
+          "noncomm_chg": -17046,
+          "comm_net": 6116,
+          "comm_chg": 14808,
+          "nonrept_net": -6582,
+          "nonrept_chg": 2238,
+          "cot_idx": 54.1
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 17512,
@@ -16636,19 +16646,9 @@ window.COT_DATA = {
           "nonrept_net": -655,
           "nonrept_chg": -4008,
           "cot_idx": 0.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 8815,
-          "noncomm_chg": -5253,
-          "comm_net": -12168,
-          "comm_chg": 6908,
-          "nonrept_net": 3353,
-          "nonrept_chg": -1655,
-          "cot_idx": 18.3
         }
       ],
-      "rationale": "ภาพรวม EUR สถาบัน Net Short หนาแน่น (-83,079) สวนทางกับ JPY ที่สถาบัน Net Long (+17,512) เม็ดเงินสถาบันหนุนทิศทางขาลงชัดเจน กฎของ Paul: 'มองหน้า SELL แน่นอน แต่ให้รอราคาเด้งขึ้นไปทดสอบแนวต้านก่อน แล้วค่อยกด Sell'",
+      "rationale": "ภาพรวม EUR สถาบัน Net Short หนาแน่น (-85,679) สวนทางกับ JPY ที่สถาบัน Net Long (+466) เม็ดเงินสถาบันหนุนทิศทางขาลงชัดเจน กฎของ Paul: 'มองหน้า SELL แน่นอน แต่ให้รอราคาเด้งขึ้นไปทดสอบแนวต้านก่อน แล้วค่อยกด Sell'",
       "paul_rule": "หาจังหวะ Sell เมื่อราคาเด้งขึ้นมาแตะ EMA50 + ยืนยัน 3-Bar Bearish BOS",
       "base_flag": "🇪🇺",
       "quote_flag": "🇯🇵"
@@ -16658,32 +16658,42 @@ window.COT_DATA = {
       "base": "AUD",
       "quote": "JPY",
       "macro_bias": "BEARISH",
-      "recommendation": "🔴 โฟกัสหน้า SELL : ⏳ รอเด้งชนแนวต้าน (SELL ON RALLIES)",
-      "phase": "DOWNSIDE EXPANSION (ขาลงได้เปรียบ)",
-      "badge_color": "red",
-      "confidence": "HIGH (Confluent 100%)",
-      "net_diff": -117039,
-      "base_cot_idx": 31.5,
-      "quote_cot_idx": 59.7,
-      "noncomm_net": -99527,
-      "comm_net": 106617,
-      "nonrept_net": -7090,
-      "noncomm_chg": -11076,
-      "comm_chg": 17696,
-      "nonrept_chg": -6620,
-      "base_noncomm_net": -99527,
-      "base_comm_net": 106617,
-      "base_nonrept_net": -7090,
-      "base_noncomm_chg": -11076,
-      "base_comm_chg": 17696,
-      "base_nonrept_chg": -6620,
-      "quote_noncomm_net": 17512,
-      "quote_comm_net": -8692,
-      "quote_nonrept_net": -8820,
-      "quote_noncomm_chg": 12688,
-      "quote_comm_chg": -13059,
-      "quote_nonrept_chg": 371,
+      "recommendation": "🔴 โฟกัสหน้า SELL : ⏳ รอราคาพักฐาน (WAIT FOR RETRACEMENT)",
+      "phase": "SHORT-COVERING PULLBACK",
+      "badge_color": "amber",
+      "confidence": "MODERATE",
+      "net_diff": -100268,
+      "base_cot_idx": 31.4,
+      "quote_cot_idx": 54.1,
+      "noncomm_net": -99802,
+      "comm_net": 109832,
+      "nonrept_net": -10030,
+      "noncomm_chg": -275,
+      "comm_chg": 3215,
+      "nonrept_chg": -2940,
+      "base_noncomm_net": -99802,
+      "base_comm_net": 109832,
+      "base_nonrept_net": -10030,
+      "base_noncomm_chg": -275,
+      "base_comm_chg": 3215,
+      "base_nonrept_chg": -2940,
+      "quote_noncomm_net": 466,
+      "quote_comm_net": 6116,
+      "quote_nonrept_net": -6582,
+      "quote_noncomm_chg": -17046,
+      "quote_comm_chg": 14808,
+      "quote_nonrept_chg": 2238,
       "base_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -99802,
+          "noncomm_chg": -275,
+          "comm_net": 109832,
+          "comm_chg": 3215,
+          "nonrept_net": -10030,
+          "nonrept_chg": -2940,
+          "cot_idx": 31.4
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -99527,
@@ -16713,19 +16723,19 @@ window.COT_DATA = {
           "nonrept_net": -2804,
           "nonrept_chg": -3588,
           "cot_idx": 39.1
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -95822,
-          "noncomm_chg": 71559,
-          "comm_net": 95038,
-          "comm_chg": -71375,
-          "nonrept_net": 784,
-          "nonrept_chg": -184,
-          "cot_idx": 32.9
         }
       ],
       "quote_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 466,
+          "noncomm_chg": -17046,
+          "comm_net": 6116,
+          "comm_chg": 14808,
+          "nonrept_net": -6582,
+          "nonrept_chg": 2238,
+          "cot_idx": 54.1
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 17512,
@@ -16755,19 +16765,19 @@ window.COT_DATA = {
           "nonrept_net": -9207,
           "nonrept_chg": -2876,
           "cot_idx": 58.8
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 40557,
-          "noncomm_chg": -50058,
-          "comm_net": -34226,
-          "comm_chg": 44150,
-          "nonrept_net": -6331,
-          "nonrept_chg": 5908,
-          "cot_idx": 67.3
         }
       ],
       "base_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -99802,
+          "noncomm_chg": -275,
+          "comm_net": 109832,
+          "comm_chg": 3215,
+          "nonrept_net": -10030,
+          "nonrept_chg": -2940,
+          "cot_idx": 31.4
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -99527,
@@ -17277,19 +17287,19 @@ window.COT_DATA = {
           "nonrept_net": 22456,
           "nonrept_chg": 253,
           "cot_idx": 100.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -18960,
-          "noncomm_chg": 2256,
-          "comm_net": -3243,
-          "comm_chg": -2405,
-          "nonrept_net": 22203,
-          "nonrept_chg": 149,
-          "cot_idx": 100.0
         }
       ],
       "quote_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 466,
+          "noncomm_chg": -17046,
+          "comm_net": 6116,
+          "comm_chg": 14808,
+          "nonrept_net": -6582,
+          "nonrept_chg": 2238,
+          "cot_idx": 54.1
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 17512,
@@ -17799,20 +17809,10 @@ window.COT_DATA = {
           "nonrept_net": -655,
           "nonrept_chg": -4008,
           "cot_idx": 0.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 8815,
-          "noncomm_chg": -5253,
-          "comm_net": -12168,
-          "comm_chg": 6908,
-          "nonrept_net": 3353,
-          "nonrept_chg": -1655,
-          "cot_idx": 18.3
         }
       ],
-      "rationale": "ภาพรวม AUD สถาบัน Net Short หนาแน่น (-99,527) สวนทางกับ JPY ที่สถาบัน Net Long (+17,512) เม็ดเงินสถาบันหนุนทิศทางขาลงชัดเจน กฎของ Paul: 'มองหน้า SELL แน่นอน แต่ให้รอราคาเด้งขึ้นไปทดสอบแนวต้านก่อน แล้วค่อยกด Sell'",
-      "paul_rule": "หาจังหวะ Sell เมื่อราคาเด้งขึ้นมาแตะ EMA50 + ยืนยัน 3-Bar Bearish BOS",
+      "rationale": "AUD สถาบันยัง Net Short แต่เริ่มมีการปิดทำกำไรบางส่วน ให้รอราคาเด้งขึ้นไปชนแนวต้านก่อน",
+      "paul_rule": "รอราคากระตุกขึ้นทดสอบแนวต้านแล้วดูสัญญาณหมดแรง",
       "base_flag": "🇦🇺",
       "quote_flag": "🇯🇵"
     },
@@ -17820,33 +17820,43 @@ window.COT_DATA = {
       "pair": "GBP/JPY",
       "base": "GBP",
       "quote": "JPY",
-      "macro_bias": "BEARISH",
-      "recommendation": "🔴 โฟกัสหน้า SELL : ⏳ รอเด้งชนแนวต้าน (SELL ON RALLIES)",
-      "phase": "DOWNSIDE EXPANSION (ขาลงได้เปรียบ)",
-      "badge_color": "red",
-      "confidence": "HIGH (Confluent 100%)",
-      "net_diff": -38450,
-      "base_cot_idx": 88.8,
-      "quote_cot_idx": 59.7,
-      "noncomm_net": -20938,
-      "comm_net": 35763,
-      "nonrept_net": -14825,
-      "noncomm_chg": -10833,
-      "comm_chg": 8603,
-      "nonrept_chg": 2230,
-      "base_noncomm_net": -20938,
-      "base_comm_net": 35763,
-      "base_nonrept_net": -14825,
-      "base_noncomm_chg": -10833,
-      "base_comm_chg": 8603,
-      "base_nonrept_chg": 2230,
-      "quote_noncomm_net": 17512,
-      "quote_comm_net": -8692,
-      "quote_nonrept_net": -8820,
-      "quote_noncomm_chg": 12688,
-      "quote_comm_chg": -13059,
-      "quote_nonrept_chg": 371,
+      "macro_bias": "NEUTRAL",
+      "recommendation": "⛔ งดเข้าเทรด / หลีกเลี่ยง (BASE SHORT SQUEEZE)",
+      "phase": "SHORT-COVERING PULLBACK",
+      "badge_color": "amber",
+      "confidence": "LOW (High Squeeze Risk)",
+      "net_diff": -8903,
+      "base_cot_idx": 100.0,
+      "quote_cot_idx": 54.1,
+      "noncomm_net": -8437,
+      "comm_net": 24158,
+      "nonrept_net": -15721,
+      "noncomm_chg": 12501,
+      "comm_chg": -11605,
+      "nonrept_chg": -896,
+      "base_noncomm_net": -8437,
+      "base_comm_net": 24158,
+      "base_nonrept_net": -15721,
+      "base_noncomm_chg": 12501,
+      "base_comm_chg": -11605,
+      "base_nonrept_chg": -896,
+      "quote_noncomm_net": 466,
+      "quote_comm_net": 6116,
+      "quote_nonrept_net": -6582,
+      "quote_noncomm_chg": -17046,
+      "quote_comm_chg": 14808,
+      "quote_nonrept_chg": 2238,
       "base_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -8437,
+          "noncomm_chg": 12501,
+          "comm_net": 24158,
+          "comm_chg": -11605,
+          "nonrept_net": -15721,
+          "nonrept_chg": -896,
+          "cot_idx": 100.0
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -20938,
@@ -17876,19 +17886,19 @@ window.COT_DATA = {
           "nonrept_net": -16703,
           "nonrept_chg": 554,
           "cot_idx": 97.3
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -10735,
-          "noncomm_chg": 25280,
-          "comm_net": 27992,
-          "comm_chg": -25963,
-          "nonrept_net": -17257,
-          "nonrept_chg": 683,
-          "cot_idx": 100.0
         }
       ],
       "quote_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 466,
+          "noncomm_chg": -17046,
+          "comm_net": 6116,
+          "comm_chg": 14808,
+          "nonrept_net": -6582,
+          "nonrept_chg": 2238,
+          "cot_idx": 54.1
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 17512,
@@ -17918,19 +17928,19 @@ window.COT_DATA = {
           "nonrept_net": -9207,
           "nonrept_chg": -2876,
           "cot_idx": 58.8
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 40557,
-          "noncomm_chg": -50058,
-          "comm_net": -34226,
-          "comm_chg": 44150,
-          "nonrept_net": -6331,
-          "nonrept_chg": 5908,
-          "cot_idx": 67.3
         }
       ],
       "base_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -8437,
+          "noncomm_chg": 12501,
+          "comm_net": 24158,
+          "comm_chg": -11605,
+          "nonrept_net": -15721,
+          "nonrept_chg": -896,
+          "cot_idx": 100.0
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -20938,
@@ -18440,19 +18450,19 @@ window.COT_DATA = {
           "nonrept_net": -234,
           "nonrept_chg": -1534,
           "cot_idx": 46.9
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -30538,
-          "noncomm_chg": 2669,
-          "comm_net": 29238,
-          "comm_chg": -5245,
-          "nonrept_net": 1300,
-          "nonrept_chg": 2576,
-          "cot_idx": 43.3
         }
       ],
       "quote_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 466,
+          "noncomm_chg": -17046,
+          "comm_net": 6116,
+          "comm_chg": 14808,
+          "nonrept_net": -6582,
+          "nonrept_chg": 2238,
+          "cot_idx": 54.1
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 17512,
@@ -18962,20 +18972,10 @@ window.COT_DATA = {
           "nonrept_net": -655,
           "nonrept_chg": -4008,
           "cot_idx": 0.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 8815,
-          "noncomm_chg": -5253,
-          "comm_net": -12168,
-          "comm_chg": 6908,
-          "nonrept_net": 3353,
-          "nonrept_chg": -1655,
-          "cot_idx": 18.3
         }
       ],
-      "rationale": "ภาพรวม GBP สถาบัน Net Short หนาแน่น (-20,938) สวนทางกับ JPY ที่สถาบัน Net Long (+17,512) เม็ดเงินสถาบันหนุนทิศทางขาลงชัดเจน กฎของ Paul: 'มองหน้า SELL แน่นอน แต่ให้รอราคาเด้งขึ้นไปทดสอบแนวต้านก่อน แล้วค่อยกด Sell'",
-      "paul_rule": "หาจังหวะ Sell เมื่อราคาเด้งขึ้นมาแตะ EMA50 + ยืนยัน 3-Bar Bearish BOS",
+      "rationale": "แม้ภาพรวม GBP จะ Net Short (-8,437) แต่สัปดาห์นี้สถาบันได้ปิด Short หนีตายใน GBP ถึง +12,501 สัญญา ราคากำลังดีดตัวขึ้นแรง กฎของ Paul: 'หลีกเลี่ยงการเปิด Sell ในช่วงที่ตัวหน้ากำลังเกิด Short Squeeze'",
+      "paul_rule": "งดเปิดสถานะ! รอจนกว่าการปิด Short ของตัวหน้าจะจบลงและเกิด Rejection ที่แนวต้านใหญ่",
       "base_flag": "🇬🇧",
       "quote_flag": "🇯🇵"
     },
@@ -18988,28 +18988,38 @@ window.COT_DATA = {
       "phase": "DOWNSIDE EXPANSION (ขาลงได้เปรียบ)",
       "badge_color": "red",
       "confidence": "HIGH (Confluent 100%)",
-      "net_diff": -101450,
-      "base_cot_idx": 22.1,
-      "quote_cot_idx": 85.7,
-      "noncomm_net": -83079,
-      "comm_net": 42346,
-      "nonrept_net": 40733,
-      "noncomm_chg": -2785,
-      "comm_chg": -116,
-      "nonrept_chg": 2901,
-      "base_noncomm_net": -83079,
-      "base_comm_net": 42346,
-      "base_nonrept_net": 40733,
-      "base_noncomm_chg": -2785,
-      "base_comm_chg": -116,
-      "base_nonrept_chg": 2901,
-      "quote_noncomm_net": 18371,
-      "quote_comm_net": -20243,
-      "quote_nonrept_net": 1872,
-      "quote_noncomm_chg": 754,
-      "quote_comm_chg": -717,
-      "quote_nonrept_chg": -37,
+      "net_diff": -103606,
+      "base_cot_idx": 21.3,
+      "quote_cot_idx": 84.2,
+      "noncomm_net": -85679,
+      "comm_net": 42786,
+      "nonrept_net": 42893,
+      "noncomm_chg": -2600,
+      "comm_chg": 440,
+      "nonrept_chg": 2160,
+      "base_noncomm_net": -85679,
+      "base_comm_net": 42786,
+      "base_nonrept_net": 42893,
+      "base_noncomm_chg": -2600,
+      "base_comm_chg": 440,
+      "base_nonrept_chg": 2160,
+      "quote_noncomm_net": 17927,
+      "quote_comm_net": -19957,
+      "quote_nonrept_net": 2030,
+      "quote_noncomm_chg": -444,
+      "quote_comm_chg": 286,
+      "quote_nonrept_chg": 158,
       "base_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -85679,
+          "noncomm_chg": -2600,
+          "comm_net": 42786,
+          "comm_chg": 440,
+          "nonrept_net": 42893,
+          "nonrept_chg": 2160,
+          "cot_idx": 21.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -83079,
@@ -19039,19 +19049,19 @@ window.COT_DATA = {
           "nonrept_net": 33585,
           "nonrept_chg": 8977,
           "cot_idx": 24.3
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -82516,
-          "noncomm_chg": 12578,
-          "comm_net": 57908,
-          "comm_chg": -4900,
-          "nonrept_net": 24608,
-          "nonrept_chg": -7678,
-          "cot_idx": 22.3
         }
       ],
       "quote_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -19081,19 +19091,19 @@ window.COT_DATA = {
           "nonrept_net": 2322,
           "nonrept_chg": 272,
           "cot_idx": 82.7
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 11746,
-          "noncomm_chg": -756,
-          "comm_net": -13796,
-          "comm_chg": 819,
-          "nonrept_net": 2050,
-          "nonrept_chg": -63,
-          "cot_idx": 62.8
         }
       ],
       "base_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -85679,
+          "noncomm_chg": -2600,
+          "comm_net": 42786,
+          "comm_chg": 440,
+          "nonrept_net": 42893,
+          "nonrept_chg": 2160,
+          "cot_idx": 21.3
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -83079,
@@ -19603,19 +19613,19 @@ window.COT_DATA = {
           "nonrept_net": 47111,
           "nonrept_chg": -5896,
           "cot_idx": 86.9
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": 162812,
-          "noncomm_chg": 5347,
-          "comm_net": -215819,
-          "comm_chg": -4193,
-          "nonrept_net": 53007,
-          "nonrept_chg": -1154,
-          "cot_idx": 100.0
         }
       ],
       "quote_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -20125,19 +20135,9 @@ window.COT_DATA = {
           "nonrept_net": -9,
           "nonrept_chg": 558,
           "cot_idx": 38.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -3831,
-          "noncomm_chg": 129,
-          "comm_net": 4398,
-          "comm_chg": -190,
-          "nonrept_net": -567,
-          "nonrept_chg": 61,
-          "cot_idx": 37.7
         }
       ],
-      "rationale": "ภาพรวม EUR สถาบัน Net Short หนาแน่น (-83,079) สวนทางกับ USD ที่สถาบัน Net Long (+18,371) เม็ดเงินสถาบันหนุนทิศทางขาลงชัดเจน กฎของ Paul: 'มองหน้า SELL แน่นอน แต่ให้รอราคาเด้งขึ้นไปทดสอบแนวต้านก่อน แล้วค่อยกด Sell'",
+      "rationale": "ภาพรวม EUR สถาบัน Net Short หนาแน่น (-85,679) สวนทางกับ USD ที่สถาบัน Net Long (+17,927) เม็ดเงินสถาบันหนุนทิศทางขาลงชัดเจน กฎของ Paul: 'มองหน้า SELL แน่นอน แต่ให้รอราคาเด้งขึ้นไปทดสอบแนวต้านก่อน แล้วค่อยกด Sell'",
       "paul_rule": "หาจังหวะ Sell เมื่อราคาเด้งขึ้นมาแตะ EMA50 + ยืนยัน 3-Bar Bearish BOS",
       "base_flag": "🇪🇺",
       "quote_flag": "🇺🇸"
@@ -20147,32 +20147,42 @@ window.COT_DATA = {
       "base": "AUD",
       "quote": "USD",
       "macro_bias": "BEARISH",
-      "recommendation": "🔴 โฟกัสหน้า SELL : ⏳ รอเด้งชนแนวต้าน (SELL ON RALLIES)",
-      "phase": "DOWNSIDE EXPANSION (ขาลงได้เปรียบ)",
-      "badge_color": "red",
-      "confidence": "HIGH (Confluent 100%)",
-      "net_diff": -117898,
-      "base_cot_idx": 31.5,
-      "quote_cot_idx": 85.7,
-      "noncomm_net": -99527,
-      "comm_net": 106617,
-      "nonrept_net": -7090,
-      "noncomm_chg": -11076,
-      "comm_chg": 17696,
-      "nonrept_chg": -6620,
-      "base_noncomm_net": -99527,
-      "base_comm_net": 106617,
-      "base_nonrept_net": -7090,
-      "base_noncomm_chg": -11076,
-      "base_comm_chg": 17696,
-      "base_nonrept_chg": -6620,
-      "quote_noncomm_net": 18371,
-      "quote_comm_net": -20243,
-      "quote_nonrept_net": 1872,
-      "quote_noncomm_chg": 754,
-      "quote_comm_chg": -717,
-      "quote_nonrept_chg": -37,
+      "recommendation": "🔴 โฟกัสหน้า SELL : ⏳ รอราคาพักฐาน (WAIT FOR RETRACEMENT)",
+      "phase": "SHORT-COVERING PULLBACK",
+      "badge_color": "amber",
+      "confidence": "MODERATE",
+      "net_diff": -117729,
+      "base_cot_idx": 31.4,
+      "quote_cot_idx": 84.2,
+      "noncomm_net": -99802,
+      "comm_net": 109832,
+      "nonrept_net": -10030,
+      "noncomm_chg": -275,
+      "comm_chg": 3215,
+      "nonrept_chg": -2940,
+      "base_noncomm_net": -99802,
+      "base_comm_net": 109832,
+      "base_nonrept_net": -10030,
+      "base_noncomm_chg": -275,
+      "base_comm_chg": 3215,
+      "base_nonrept_chg": -2940,
+      "quote_noncomm_net": 17927,
+      "quote_comm_net": -19957,
+      "quote_nonrept_net": 2030,
+      "quote_noncomm_chg": -444,
+      "quote_comm_chg": 286,
+      "quote_nonrept_chg": 158,
       "base_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -99802,
+          "noncomm_chg": -275,
+          "comm_net": 109832,
+          "comm_chg": 3215,
+          "nonrept_net": -10030,
+          "nonrept_chg": -2940,
+          "cot_idx": 31.4
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -99527,
@@ -20202,19 +20212,19 @@ window.COT_DATA = {
           "nonrept_net": -2804,
           "nonrept_chg": -3588,
           "cot_idx": 39.1
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -95822,
-          "noncomm_chg": 71559,
-          "comm_net": 95038,
-          "comm_chg": -71375,
-          "nonrept_net": 784,
-          "nonrept_chg": -184,
-          "cot_idx": 32.9
         }
       ],
       "quote_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -20244,19 +20254,19 @@ window.COT_DATA = {
           "nonrept_net": 2322,
           "nonrept_chg": 272,
           "cot_idx": 82.7
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 11746,
-          "noncomm_chg": -756,
-          "comm_net": -13796,
-          "comm_chg": 819,
-          "nonrept_net": 2050,
-          "nonrept_chg": -63,
-          "cot_idx": 62.8
         }
       ],
       "base_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -99802,
+          "noncomm_chg": -275,
+          "comm_net": 109832,
+          "comm_chg": 3215,
+          "nonrept_net": -10030,
+          "nonrept_chg": -2940,
+          "cot_idx": 31.4
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -99527,
@@ -20766,19 +20776,19 @@ window.COT_DATA = {
           "nonrept_net": 22456,
           "nonrept_chg": 253,
           "cot_idx": 100.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -18960,
-          "noncomm_chg": 2256,
-          "comm_net": -3243,
-          "comm_chg": -2405,
-          "nonrept_net": 22203,
-          "nonrept_chg": 149,
-          "cot_idx": 100.0
         }
       ],
       "quote_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -21288,20 +21298,10 @@ window.COT_DATA = {
           "nonrept_net": -9,
           "nonrept_chg": 558,
           "cot_idx": 38.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -3831,
-          "noncomm_chg": 129,
-          "comm_net": 4398,
-          "comm_chg": -190,
-          "nonrept_net": -567,
-          "nonrept_chg": 61,
-          "cot_idx": 37.7
         }
       ],
-      "rationale": "ภาพรวม AUD สถาบัน Net Short หนาแน่น (-99,527) สวนทางกับ USD ที่สถาบัน Net Long (+18,371) เม็ดเงินสถาบันหนุนทิศทางขาลงชัดเจน กฎของ Paul: 'มองหน้า SELL แน่นอน แต่ให้รอราคาเด้งขึ้นไปทดสอบแนวต้านก่อน แล้วค่อยกด Sell'",
-      "paul_rule": "หาจังหวะ Sell เมื่อราคาเด้งขึ้นมาแตะ EMA50 + ยืนยัน 3-Bar Bearish BOS",
+      "rationale": "AUD สถาบันยัง Net Short แต่เริ่มมีการปิดทำกำไรบางส่วน ให้รอราคาเด้งขึ้นไปชนแนวต้านก่อน",
+      "paul_rule": "รอราคากระตุกขึ้นทดสอบแนวต้านแล้วดูสัญญาณหมดแรง",
       "base_flag": "🇦🇺",
       "quote_flag": "🇺🇸"
     },
@@ -21310,32 +21310,42 @@ window.COT_DATA = {
       "base": "NZD",
       "quote": "USD",
       "macro_bias": "BEARISH",
-      "recommendation": "🔴 โฟกัสหน้า SELL : ⏳ รอราคาพักฐาน (WAIT FOR RETRACEMENT)",
-      "phase": "SHORT-COVERING PULLBACK",
-      "badge_color": "amber",
-      "confidence": "MODERATE",
-      "net_diff": -63392,
-      "base_cot_idx": 26.6,
-      "quote_cot_idx": 85.7,
-      "noncomm_net": -45021,
-      "comm_net": 48638,
-      "nonrept_net": -3617,
-      "noncomm_chg": 890,
-      "comm_chg": -612,
-      "nonrept_chg": -278,
-      "base_noncomm_net": -45021,
-      "base_comm_net": 48638,
-      "base_nonrept_net": -3617,
-      "base_noncomm_chg": 890,
-      "base_comm_chg": -612,
-      "base_nonrept_chg": -278,
-      "quote_noncomm_net": 18371,
-      "quote_comm_net": -20243,
-      "quote_nonrept_net": 1872,
-      "quote_noncomm_chg": 754,
-      "quote_comm_chg": -717,
-      "quote_nonrept_chg": -37,
+      "recommendation": "🔴 โฟกัสหน้า SELL : ⏳ รอเด้งชนแนวต้าน (SELL ON RALLIES)",
+      "phase": "DOWNSIDE EXPANSION (ขาลงได้เปรียบ)",
+      "badge_color": "red",
+      "confidence": "HIGH (Confluent 100%)",
+      "net_diff": -61451,
+      "base_cot_idx": 28.6,
+      "quote_cot_idx": 84.2,
+      "noncomm_net": -43524,
+      "comm_net": 46968,
+      "nonrept_net": -3444,
+      "noncomm_chg": 1497,
+      "comm_chg": -1670,
+      "nonrept_chg": 173,
+      "base_noncomm_net": -43524,
+      "base_comm_net": 46968,
+      "base_nonrept_net": -3444,
+      "base_noncomm_chg": 1497,
+      "base_comm_chg": -1670,
+      "base_nonrept_chg": 173,
+      "quote_noncomm_net": 17927,
+      "quote_comm_net": -19957,
+      "quote_nonrept_net": 2030,
+      "quote_noncomm_chg": -444,
+      "quote_comm_chg": 286,
+      "quote_nonrept_chg": 158,
       "base_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -43524,
+          "noncomm_chg": 1497,
+          "comm_net": 46968,
+          "comm_chg": -1670,
+          "nonrept_net": -3444,
+          "nonrept_chg": 173,
+          "cot_idx": 28.6
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -45021,
@@ -21365,19 +21375,19 @@ window.COT_DATA = {
           "nonrept_net": -3863,
           "nonrept_chg": 1243,
           "cot_idx": 25.0
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -52069,
-          "noncomm_chg": 6689,
-          "comm_net": 57175,
-          "comm_chg": -6340,
-          "nonrept_net": -5106,
-          "nonrept_chg": -349,
-          "cot_idx": 17.3
         }
       ],
       "quote_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -21407,19 +21417,19 @@ window.COT_DATA = {
           "nonrept_net": 2322,
           "nonrept_chg": 272,
           "cot_idx": 82.7
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 11746,
-          "noncomm_chg": -756,
-          "comm_net": -13796,
-          "comm_chg": 819,
-          "nonrept_net": 2050,
-          "nonrept_chg": -63,
-          "cot_idx": 62.8
         }
       ],
       "base_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -43524,
+          "noncomm_chg": 1497,
+          "comm_net": 46968,
+          "comm_chg": -1670,
+          "nonrept_net": -3444,
+          "nonrept_chg": 173,
+          "cot_idx": 28.6
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -45021,
@@ -21929,19 +21939,19 @@ window.COT_DATA = {
           "nonrept_net": -511,
           "nonrept_chg": 346,
           "cot_idx": 12.9
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -43363,
-          "noncomm_chg": -109,
-          "comm_net": 44220,
-          "comm_chg": 421,
-          "nonrept_net": -857,
-          "nonrept_chg": -312,
-          "cot_idx": 21.7
         }
       ],
       "quote_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -22451,20 +22461,10 @@ window.COT_DATA = {
           "nonrept_net": -9,
           "nonrept_chg": 558,
           "cot_idx": 38.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -3831,
-          "noncomm_chg": 129,
-          "comm_net": 4398,
-          "comm_chg": -190,
-          "nonrept_net": -567,
-          "nonrept_chg": 61,
-          "cot_idx": 37.7
         }
       ],
-      "rationale": "NZD สถาบันยัง Net Short แต่เริ่มมีการปิดทำกำไรบางส่วน ให้รอราคาเด้งขึ้นไปชนแนวต้านก่อน",
-      "paul_rule": "รอราคากระตุกขึ้นทดสอบแนวต้านแล้วดูสัญญาณหมดแรง",
+      "rationale": "ภาพรวม NZD สถาบัน Net Short หนาแน่น (-43,524) สวนทางกับ USD ที่สถาบัน Net Long (+17,927) เม็ดเงินสถาบันหนุนทิศทางขาลงชัดเจน กฎของ Paul: 'มองหน้า SELL แน่นอน แต่ให้รอราคาเด้งขึ้นไปทดสอบแนวต้านก่อน แล้วค่อยกด Sell'",
+      "paul_rule": "หาจังหวะ Sell เมื่อราคาเด้งขึ้นมาแตะ EMA50 + ยืนยัน 3-Bar Bearish BOS",
       "base_flag": "🇳🇿",
       "quote_flag": "🇺🇸"
     },
@@ -22477,28 +22477,38 @@ window.COT_DATA = {
       "phase": "UPSIDE EXPANSION (ขาขึ้นได้เปรียบ)",
       "badge_color": "green",
       "confidence": "HIGH (Confluent 100%)",
-      "net_diff": 157055,
-      "base_cot_idx": 85.7,
-      "quote_cot_idx": 18.8,
-      "noncomm_net": 18371,
-      "comm_net": -20243,
-      "nonrept_net": 1872,
-      "noncomm_chg": 754,
-      "comm_chg": -717,
-      "nonrept_chg": -37,
-      "base_noncomm_net": 18371,
-      "base_comm_net": -20243,
-      "base_nonrept_net": 1872,
-      "base_noncomm_chg": 754,
-      "base_comm_chg": -717,
-      "base_nonrept_chg": -37,
-      "quote_noncomm_net": -138684,
-      "quote_comm_net": 146504,
-      "quote_nonrept_net": -7820,
-      "quote_noncomm_chg": -12595,
-      "quote_comm_chg": 12446,
-      "quote_nonrept_chg": 149,
+      "net_diff": 159400,
+      "base_cot_idx": 84.2,
+      "quote_cot_idx": 17.5,
+      "noncomm_net": 17927,
+      "comm_net": -19957,
+      "nonrept_net": 2030,
+      "noncomm_chg": -444,
+      "comm_chg": 286,
+      "nonrept_chg": 158,
+      "base_noncomm_net": 17927,
+      "base_comm_net": -19957,
+      "base_nonrept_net": 2030,
+      "base_noncomm_chg": -444,
+      "base_comm_chg": 286,
+      "base_nonrept_chg": 158,
+      "quote_noncomm_net": -141473,
+      "quote_comm_net": 150089,
+      "quote_nonrept_net": -8616,
+      "quote_noncomm_chg": -2789,
+      "quote_comm_chg": 3585,
+      "quote_nonrept_chg": -796,
       "base_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -22528,19 +22538,19 @@ window.COT_DATA = {
           "nonrept_net": 2322,
           "nonrept_chg": 272,
           "cot_idx": 82.7
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 11746,
-          "noncomm_chg": -756,
-          "comm_net": -13796,
-          "comm_chg": 819,
-          "nonrept_net": 2050,
-          "nonrept_chg": -63,
-          "cot_idx": 62.8
         }
       ],
       "quote_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -141473,
+          "noncomm_chg": -2789,
+          "comm_net": 150089,
+          "comm_chg": 3585,
+          "nonrept_net": -8616,
+          "nonrept_chg": -796,
+          "cot_idx": 17.5
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -138684,
@@ -22570,19 +22580,19 @@ window.COT_DATA = {
           "nonrept_net": -7158,
           "nonrept_chg": 1616,
           "cot_idx": 26.5
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -105031,
-          "noncomm_chg": -39936,
-          "comm_net": 113805,
-          "comm_chg": 37371,
-          "nonrept_net": -8774,
-          "nonrept_chg": 2565,
-          "cot_idx": 34.4
         }
       ],
       "base_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -23092,19 +23102,19 @@ window.COT_DATA = {
           "nonrept_net": -9,
           "nonrept_chg": 558,
           "cot_idx": 38.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -3831,
-          "noncomm_chg": 129,
-          "comm_net": 4398,
-          "comm_chg": -190,
-          "nonrept_net": -567,
-          "nonrept_chg": 61,
-          "cot_idx": 37.7
         }
       ],
       "quote_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -141473,
+          "noncomm_chg": -2789,
+          "comm_net": 150089,
+          "comm_chg": 3585,
+          "nonrept_net": -8616,
+          "nonrept_chg": -796,
+          "cot_idx": 17.5
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -138684,
@@ -23614,19 +23624,9 @@ window.COT_DATA = {
           "nonrept_net": -3565,
           "nonrept_chg": -8088,
           "cot_idx": 98.6
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -40585,
-          "noncomm_chg": -74,
-          "comm_net": 36062,
-          "comm_chg": -26,
-          "nonrept_net": 4523,
-          "nonrept_chg": 100,
-          "cot_idx": 99.9
         }
       ],
-      "rationale": "ภาพรวม USD สถาบัน Net Long (+18,371) สวนทางกับ CAD ที่ Net Short (-138,684) เม็ดเงินสถาบันหนุนทิศทางขาขึ้น กฎของ Paul: 'มองหน้า BUY แน่นอน แต่ให้รอราคาย่อตัวลงมาแตะแนวรับก่อน แล้วค่อยกด Buy'",
+      "rationale": "ภาพรวม USD สถาบัน Net Long (+17,927) สวนทางกับ CAD ที่ Net Short (-141,473) เม็ดเงินสถาบันหนุนทิศทางขาขึ้น กฎของ Paul: 'มองหน้า BUY แน่นอน แต่ให้รอราคาย่อตัวลงมาแตะแนวรับก่อน แล้วค่อยกด Buy'",
       "paul_rule": "รอราคาย่อตัวลงมาแตะ EMA50 + ยืนยัน 3-Bar Bullish BOS แล้วค่อย Buy",
       "base_flag": "🇺🇸",
       "quote_flag": "🇨🇦"
@@ -23636,32 +23636,42 @@ window.COT_DATA = {
       "base": "USD",
       "quote": "CHF",
       "macro_bias": "BULLISH",
-      "recommendation": "🟢 โฟกัสหน้า BUY : ⏳ รอย่อแตะแนวรับ (BUY ON DIPS)",
-      "phase": "UPSIDE EXPANSION (ขาขึ้นได้เปรียบ)",
-      "badge_color": "green",
-      "confidence": "HIGH (Confluent 100%)",
-      "net_diff": 39949,
-      "base_cot_idx": 85.7,
-      "quote_cot_idx": 55.4,
-      "noncomm_net": 18371,
-      "comm_net": -20243,
-      "nonrept_net": 1872,
-      "noncomm_chg": 754,
-      "comm_chg": -717,
-      "nonrept_chg": -37,
-      "base_noncomm_net": 18371,
-      "base_comm_net": -20243,
-      "base_nonrept_net": 1872,
-      "base_noncomm_chg": 754,
-      "base_comm_chg": -717,
-      "base_nonrept_chg": -37,
-      "quote_noncomm_net": -21578,
-      "quote_comm_net": 32523,
-      "quote_nonrept_net": -10945,
-      "quote_noncomm_chg": -738,
-      "quote_comm_chg": 2024,
-      "quote_nonrept_chg": -1286,
+      "recommendation": "🟢 โฟกัสหน้า BUY : ⏳ รอจังหวะย่อตัว (WAIT FOR PULLBACK)",
+      "phase": "MOMENTUM CHOP (กำลังสะสมพลัง)",
+      "badge_color": "amber",
+      "confidence": "MODERATE",
+      "net_diff": 38288,
+      "base_cot_idx": 84.2,
+      "quote_cot_idx": 58.5,
+      "noncomm_net": 17927,
+      "comm_net": -19957,
+      "nonrept_net": 2030,
+      "noncomm_chg": -444,
+      "comm_chg": 286,
+      "nonrept_chg": 158,
+      "base_noncomm_net": 17927,
+      "base_comm_net": -19957,
+      "base_nonrept_net": 2030,
+      "base_noncomm_chg": -444,
+      "base_comm_chg": 286,
+      "base_nonrept_chg": 158,
+      "quote_noncomm_net": -20361,
+      "quote_comm_net": 31747,
+      "quote_nonrept_net": -11386,
+      "quote_noncomm_chg": 1217,
+      "quote_comm_chg": -776,
+      "quote_nonrept_chg": -441,
       "base_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -23691,19 +23701,19 @@ window.COT_DATA = {
           "nonrept_net": 2322,
           "nonrept_chg": 272,
           "cot_idx": 82.7
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": 11746,
-          "noncomm_chg": -756,
-          "comm_net": -13796,
-          "comm_chg": 819,
-          "nonrept_net": 2050,
-          "nonrept_chg": -63,
-          "cot_idx": 62.8
         }
       ],
       "quote_weekly_changes_4w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -20361,
+          "noncomm_chg": 1217,
+          "comm_net": 31747,
+          "comm_chg": -776,
+          "nonrept_net": -11386,
+          "nonrept_chg": -441,
+          "cot_idx": 58.5
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -21578,
@@ -23733,19 +23743,19 @@ window.COT_DATA = {
           "nonrept_net": -10790,
           "nonrept_chg": 2794,
           "cot_idx": 51.0
-        },
-        {
-          "date": "2026-12-08",
-          "noncomm_net": -20487,
-          "noncomm_chg": -12235,
-          "comm_net": 34071,
-          "comm_chg": 16817,
-          "nonrept_net": -13584,
-          "nonrept_chg": -4582,
-          "cot_idx": 59.0
         }
       ],
       "base_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": 17927,
+          "noncomm_chg": -444,
+          "comm_net": -19957,
+          "comm_chg": 286,
+          "nonrept_net": 2030,
+          "nonrept_chg": 158,
+          "cot_idx": 84.2
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": 18371,
@@ -24255,19 +24265,19 @@ window.COT_DATA = {
           "nonrept_net": -9,
           "nonrept_chg": 558,
           "cot_idx": 38.0
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -3831,
-          "noncomm_chg": 129,
-          "comm_net": 4398,
-          "comm_chg": -190,
-          "nonrept_net": -567,
-          "nonrept_chg": 61,
-          "cot_idx": 37.7
         }
       ],
       "quote_weekly_changes_52w": [
+        {
+          "date": "2026-12-28",
+          "noncomm_net": -20361,
+          "noncomm_chg": 1217,
+          "comm_net": 31747,
+          "comm_chg": -776,
+          "nonrept_net": -11386,
+          "nonrept_chg": -441,
+          "cot_idx": 58.5
+        },
         {
           "date": "2026-12-21",
           "noncomm_net": -21578,
@@ -24777,20 +24787,10 @@ window.COT_DATA = {
           "nonrept_net": -3771,
           "nonrept_chg": -2640,
           "cot_idx": 3.3
-        },
-        {
-          "date": "2026-01-06",
-          "noncomm_net": -40266,
-          "noncomm_chg": 3932,
-          "comm_net": 41397,
-          "comm_chg": -972,
-          "nonrept_net": -1131,
-          "nonrept_chg": -2960,
-          "cot_idx": 16.3
         }
       ],
-      "rationale": "ภาพรวม USD สถาบัน Net Long (+18,371) สวนทางกับ CHF ที่ Net Short (-21,578) เม็ดเงินสถาบันหนุนทิศทางขาขึ้น กฎของ Paul: 'มองหน้า BUY แน่นอน แต่ให้รอราคาย่อตัวลงมาแตะแนวรับก่อน แล้วค่อยกด Buy'",
-      "paul_rule": "รอราคาย่อตัวลงมาแตะ EMA50 + ยืนยัน 3-Bar Bullish BOS แล้วค่อย Buy",
+      "rationale": "โมเมนตัมของทั้งสองฝั่งยังสูสีกัน แม้เทรนด์ใหญ่จะได้เปรียบแต่ต้องรอการย่อตัวที่ชัดเจน",
+      "paul_rule": "รอสัญญาณ Price Action กลับตัวที่แนวรับ",
       "base_flag": "🇺🇸",
       "quote_flag": "🇨🇭"
     }
