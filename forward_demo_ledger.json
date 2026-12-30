@@ -6,17 +6,17 @@
   "currency": "USD",
   "initial_balance": 100000.0,
   "current_balance": 104515.0,
-  "current_equity": 104515.0,
-  "floating_pnl_usd": 0.0,
-  "net_profit_usd": 4515.0,
-  "net_return_pct": 4.52,
-  "high_water_mark": 104515.0,
+  "current_equity": 104598.33,
+  "floating_pnl_usd": 83.33,
+  "net_profit_usd": 4598.33,
+  "net_return_pct": 4.6,
+  "high_water_mark": 104598.33,
   "max_drawdown_pct": 1.63,
   "risk_per_trade_pct": 0.75,
   "risk_per_trade_usd": 750.0,
   "fee_per_trade_r": 0.04,
   "started_at_utc": "2026-11-27T01:56:11.542763+00:00",
-  "last_updated_utc": "2026-12-29T22:08:36.916808+00:00",
+  "last_updated_utc": "2026-12-30T05:59:26.316791+00:00",
   "ftmo_rules": {
     "max_daily_loss_pct": 5.0,
     "max_total_loss_pct": 10.0,
@@ -57,9 +57,9 @@
       "atr_mult": 1.5,
       "stage": "OPEN",
       "units_remaining": 1.0,
-      "current_price": 1.273,
-      "floating_r": 0.0,
-      "floating_usd": 0.0
+      "current_price": 1.2726,
+      "floating_r": 0.11,
+      "floating_usd": 83.33
     }
   ],
   "closed_trades": [
