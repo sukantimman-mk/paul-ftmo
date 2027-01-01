@@ -6,23 +6,23 @@
   "currency": "USD",
   "initial_balance": 100000.0,
   "current_balance": 104515.0,
-  "current_equity": 105181.67,
-  "floating_pnl_usd": 666.67,
-  "net_profit_usd": 5181.67,
-  "net_return_pct": 5.18,
-  "high_water_mark": 105265.0,
+  "current_equity": 105536.84,
+  "floating_pnl_usd": 1021.84,
+  "net_profit_usd": 5536.84,
+  "net_return_pct": 5.54,
+  "high_water_mark": 105536.84,
   "max_drawdown_pct": 1.63,
   "risk_per_trade_pct": 0.75,
   "risk_per_trade_usd": 750.0,
   "fee_per_trade_r": 0.04,
   "started_at_utc": "2026-11-27T01:56:11.542763+00:00",
-  "last_updated_utc": "2026-12-31T16:17:50.904922+00:00",
+  "last_updated_utc": "2027-01-01T01:21:11.519736+00:00",
   "ftmo_rules": {
     "max_daily_loss_pct": 5.0,
     "max_total_loss_pct": 10.0,
     "profit_target_step1_pct": 10.0,
     "current_daily_drawdown_pct": 0.0,
-    "current_total_drawdown_pct": 0.08,
+    "current_total_drawdown_pct": 0.0,
     "status": "PASSING_HEALTHY"
   },
   "stats": {
@@ -46,7 +46,7 @@
       "entry": 1.273,
       "lots": 2.08,
       "sl": 1.2766,
-      "current_sl": 1.2766,
+      "current_sl": 1.2719,
       "initial_sl": 1.2766,
       "tp1": 1.2676,
       "lock1": 1.2719,
@@ -55,11 +55,13 @@
       "tp2": 1.2604,
       "risk_dist": 0.0036000000000000476,
       "atr_mult": 1.5,
-      "stage": "OPEN",
-      "units_remaining": 1.0,
-      "current_price": 1.2698,
-      "floating_r": 0.89,
-      "floating_usd": 666.67
+      "stage": "STAGE_1",
+      "units_remaining": 0.5,
+      "current_price": 1.2677,
+      "floating_r": 1.49,
+      "floating_usd": 1114.58,
+      "tp1_hit_time": "2027-01-01T01:21:11.519605+00:00",
+      "realized_r_tp1": 0.75
     },
     {
       "ticket_id": "DEMO-1009",
@@ -81,9 +83,9 @@
       "atr_mult": 1.5,
       "stage": "OPEN",
       "units_remaining": 1.0,
-      "current_price": 162.796,
-      "floating_r": 0.0,
-      "floating_usd": 0.0
+      "current_price": 162.75,
+      "floating_r": -0.12,
+      "floating_usd": -92.74
     }
   ],
   "closed_trades": [
